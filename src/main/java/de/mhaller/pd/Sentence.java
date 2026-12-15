@@ -16,4 +16,19 @@ public class Sentence {
 		return months;
 	}
 
+
+
+	@Override
+	public boolean equals(Object obj) {
+		if (this == obj)
+			return true;
+		if (!(obj instanceof Sentence))
+			return false;
+		return months == ((Sentence) obj).months;
+	}
+
+	@Override
+	public int hashCode() {
+		return Integer.valueOf(months).hashCode();
+	}
 }

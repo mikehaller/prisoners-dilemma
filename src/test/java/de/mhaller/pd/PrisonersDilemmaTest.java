@@ -22,8 +22,10 @@ public class PrisonersDilemmaTest {
 		Game game = new Game(new Pair<Prisoner>(first, second));
 		Round round = game.deal();
 
-		assertEquals(Game.FREE, round.getSentence(first));
-		assertEquals(Game.FULL_CHARGE, round.getSentence(second));
+		// first stays silent, second rats out: the betrayer (second) goes free,
+		// the silent one (first) gets the full charge (see Round.firstRule).
+		assertEquals(Game.FULL_CHARGE, round.getSentence(first));
+		assertEquals(Game.FREE, round.getSentence(second));
 	}
 
 	@Test
@@ -34,8 +36,10 @@ public class PrisonersDilemmaTest {
 		Game game = new Game(new Pair<Prisoner>(first, second));
 		Round round = game.deal();
 
-		assertEquals(Game.FREE, round.getSentence(second));
-		assertEquals(Game.FULL_CHARGE, round.getSentence(first));
+		// first rats out, second stays silent: the betrayer (first) goes free,
+		// the silent one (second) gets the full charge.
+		assertEquals(Game.FREE, round.getSentence(first));
+		assertEquals(Game.FULL_CHARGE, round.getSentence(second));
 	}
 
 	@Test
