@@ -96,9 +96,10 @@ java -jar target/prisoners-dilemma-0.1.0.jar tournament --preset demo
 java -jar target/prisoners-dilemma-0.1.0.jar -v simulate TitForTat Pavlov --rounds 100
 ```
 
-Each command has its own options (`<command> --help`). Documented
-results of the benchmark can be found in
-[docs/BENCHMARK.md](docs/BENCHMARK.md).
+Each command has its own options (`<command> --help`); the full
+reference — every option, output format and exit code — is in
+[docs/cli.md](docs/cli.md). Documented results of the benchmark can
+be found in [docs/BENCHMARK.md](docs/BENCHMARK.md).
 
 ## Tournament
 

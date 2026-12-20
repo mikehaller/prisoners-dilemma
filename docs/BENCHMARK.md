@@ -3,6 +3,7 @@
 Game-theory benchmark of the iterated Prisoner's Dilemma strategies
 implemented in this project, run by the `benchmark` command of the
 command line interface (`de.mhaller.pd.cli.Cli`).
+The command reference is [cli.md](cli.md).
 
 ## Methodology
 
