@@ -1,36 +1,34 @@
 package de.mhaller.pd;
 
 /**
- * A prisoner that cooperates until the opponent has betrayed it at least
- * once, and defects for the rest of the game afterwards.
+ * A spiteful prisoner: it defects unless the opponent recently
+ * cooperated.
  *
  * <p>
- * Once burned, always burned: the first defection of the opponent is
- * remembered forever and switches this prisoner into permanent defection
- * mode.
+ * Concretely, it cooperates only in response to the opponent's last
+ * {@link Answer#Cooperate} and defects otherwise — including in the very
+ * first round, when there is no history yet. Unlike
+ * {@link PunisherPrisoner} it does not hold grudges forever: as soon as
+ * the opponent cooperates again, Spite forgives and cooperates too.
  * </p>
  *
  * @author Mike Haller
  */
 public class SpitePrisoner extends AbstractPrisoner {
 
-	private boolean betrayed = false;
-
 	/**
 	 * {@inheritDoc}
 	 *
 	 * <p>
-	 * Returns {@link Answer#Defect} from the round after the opponent's
-	 * first betrayal onwards, {@link Answer#Cooperate} otherwise.
+	 * Returns {@link Answer#Cooperate} if the opponent's last answer was
+	 * {@link Answer#Cooperate}, {@link Answer#Defect} otherwise.
 	 * </p>
 	 */
 	@Override
 	public Answer choice() {
-		if (getLastOpponentsAnswer() == Answer.Defect)
-			betrayed = true;
-		if (betrayed)
-			return Answer.Defect;
-		return Answer.Cooperate;
+		if (getLastOpponentsAnswer() == Answer.Cooperate)
+			return Answer.Cooperate;
+		return Answer.Defect;
 	}
 
 }

@@ -27,6 +27,33 @@ public class PrisonersDilemmaTest {
 	}
 
 	/**
+	 * Verifies that a {@link SpitePrisoner} defects unless the opponent
+	 * recently cooperated: it starts defensively, cooperates only in
+	 * response to the opponent's cooperation and forgives immediately.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testSpitePrisoner() throws Exception {
+		Prisoner p = new SpitePrisoner();
+
+		// No history yet: no recent cooperation, so it defects.
+		assertEquals(Answer.Defect, p.choice());
+
+		// The opponent cooperates: Spite forgives and cooperates.
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+
+		// The opponent defects again: Spite defects until it sees
+		// cooperation again.
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+	}
+
+	/**
 	 * Verifies that a {@link PunisherPrisoner} cooperates until the opponent
 	 * betrays it once, and defects for the rest of the game afterwards.
 	 *
