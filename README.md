@@ -86,6 +86,23 @@ java -Dpd.seed=42 -cp target/classes:target/test-classes de.mhaller.pd.Benchmark
 Pass `-Dpd.seed=<long>` for reproducible results. Documented results of
 the last seeded run can be found in [docs/BENCHMARK.md](docs/BENCHMARK.md).
 
+## Tournament
+
+The group-based tournament harness (see
+[docs/tournament.md](docs/tournament.md)) implements the spec in
+`src/test/java/de/mhaller/pd/tournament/`: groups of 2-5 prisoners with
+fixed strategies, cross-group pairwise games of ~200 iterations, the
+optional modifiers *Unknown Endgame*, *Noise*, *Evolutionary
+Elimination* and *Same-Strategy Exclusion*, sudden-death tie-breakers,
+individual podium and group winner. The demo run (all modifiers active)
+is `de.mhaller.pd.tournament.DemoTournament`:
+
+```sh
+mvn test-compile
+java -Dpd.seed=42 -cp target/classes:target/test-classes \
+     de.mhaller.pd.tournament.DemoTournament
+```
+
 ## License
 
 Apache License 2.0 — see [LICENSE](LICENSE).
