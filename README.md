@@ -44,6 +44,12 @@ under [docs/strategies/](docs/strategies/).
 Developed in **August 2012** by Mike Haller as a learning experiment in
 game theory and Java strategy patterns.
 
+Extended in **December 2026**: the project was revived and extended with
+additional strategies, a group tournament implementation and extensive
+documentation by a coding agent (pi.dev), running a local
+Qwen4-35b-a3b model on the basalt engine on a GeForce RTX 5060 Ti
+(16 GB VRAM).
+
 ## Building
 
 Requires Java 17+ and Maven:
