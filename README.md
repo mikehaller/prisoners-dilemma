@@ -1,9 +1,9 @@
 > **Historical note:** This project grew out of game-theory experiments
-> from 20+ years ago. It has since been revived and is actively
-> developed as an open-source project (see
-> [History](#history)); it remains a useful playground for learning
-> and research. Contributions and new strategies are welcome — see
-> [CONTRIBUTING.md](CONTRIBUTING.md).
+> from 20+ years ago. It was extended and cleaned up for publishing
+> (see [History](#history)), but carries no plans for continuous
+> development or maintenance; it may serve as a guinea pig for local
+> LLM workflow experiments. Contributions and new strategies are
+> welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 # Prisoner's Dilemma
 
