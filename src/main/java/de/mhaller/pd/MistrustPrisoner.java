@@ -1,7 +1,8 @@
 package de.mhaller.pd;
 
 /**
- * A prisoner that plays tit-for-tat but starts with a defection, i.e. it
+ * A prisoner that plays tit-for-tat but starts with a defection — the
+ * Suspicious Tit for Tat (STFT) of the strategy catalogs — i.e. it
  * distrusts the opponent from the very first round and mirrors its moves
  * afterwards.
  *

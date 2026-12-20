@@ -1,7 +1,8 @@
 package de.mhaller.pd;
 
 /**
- * A prisoner that always betrays, i.e. always defects.
+ * A prisoner that always betrays, i.e. always defects. Known as AllD
+ * (AllDefect) in the strategy catalogs of the literature.
  *
  * <p>
  * The risk-averse choice of the game: it can never be exploited, though it

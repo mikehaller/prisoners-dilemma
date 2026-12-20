@@ -30,15 +30,19 @@ import java.util.concurrent.atomic.AtomicInteger;
  * <p>
  * Pass {@code -Dpd.seed=<long>} to make the probabilistic strategies
  * ({@link RandomPrisoner}, {@link JossPrisoner}, {@link RtftPrisoner},
- * {@link GenerousTitForTatPrisoner}) deterministic.
+ * {@link GenerousTitForTatPrisoner} and {@link RemorsefulProberPrisoner})
+ * deterministic.
  * </p>
  *
  * <p>
  * Strategies in this run: AlwaysCooperate, AlwaysDefect, Random,
  * TitForTat, Mistrust, Spite, Pavlov, Prober, PerKind, PerNasty,
  * GoByMajority, Punisher, TwoTitsForTat, Tasaki, HardGoByMajority, Joss,
- * RTFT, GenerousTitForTat, Upset, LimitedGrudge and
- * GradualTitForTat. See
+ * RTFT, GenerousTitForTat, Upset, LimitedGrudge, GradualTitForTat, TTFT,
+ * HardMajority, RemorsefulProber, SoftGrudger, FirmButFair,
+ * ContriteTitForTat, HardTitForTat, AdaptiveTitForTat, Adaptive,
+ * APavlov, OmegaTitForTat, Handshake, Fortress3, Fortress4,
+ * CollectiveStrategy and Southampton. See
  * {@code docs/BENCHMARK.md} for documented results.
  * </p>
  *
@@ -82,6 +86,22 @@ public class BenchmarkTest {
 		strategies.add(UpsetPrisoner.class);
 		strategies.add(LimitedGrudgePrisoner.class);
 		strategies.add(GradualTitForTatPrisoner.class);
+		strategies.add(TtftPrisoner.class);
+		strategies.add(HardMajorityPrisoner.class);
+		strategies.add(RemorsefulProberPrisoner.class);
+		strategies.add(SoftGrudgerPrisoner.class);
+		strategies.add(FirmButFairPrisoner.class);
+		strategies.add(ContriteTitForTatPrisoner.class);
+		strategies.add(HardTitForTatPrisoner.class);
+		strategies.add(AdaptiveTitForTatPrisoner.class);
+		strategies.add(AdaptivePrisoner.class);
+		strategies.add(APavlovPrisoner.class);
+		strategies.add(OmegaTitForTatPrisoner.class);
+		strategies.add(HandshakePrisoner.class);
+		strategies.add(Fortress3Prisoner.class);
+		strategies.add(Fortress4Prisoner.class);
+		strategies.add(CollectiveStrategyPrisoner.class);
+		strategies.add(SouthamptonPrisoner.class);
 
 		Map<Object, AtomicInteger> sentences = new HashMap<Object, AtomicInteger>();
 

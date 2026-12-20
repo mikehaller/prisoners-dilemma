@@ -3,7 +3,8 @@ package de.mhaller.pd;
 import java.util.Stack;
 
 /**
- * A prisoner that starts with a probing sequence and then plays
+ * A prisoner that starts with a probing sequence (C, D, D here; some
+ * catalogs describe the Prober probing with D, C, C) and then plays
  * tit-for-tat, but exploits an opponent that has been cooperative for two
  * consecutive rounds with one final defection.
  *

@@ -506,4 +506,444 @@ public class PrisonersDilemmaTest {
 		assertEquals(Game.THREE_MONTH_SENTENCE, round.getSentence(defector2));
 	}
 
+
+	/**
+	 * Verifies the doubled retaliation of a {@link TtftPrisoner}: one
+	 * defection of the opponent is answered with two defections.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testTtftPrisoner() throws Exception {
+		Prisoner p = new TtftPrisoner();
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+	}
+
+	/**
+	 * Verifies the lifetime counting and tie-breaking of a
+	 * {@link HardMajorityPrisoner}: it opens with a defection and defects
+	 * on ties.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testHardMajorityPrisoner() throws Exception {
+		Prisoner p = new HardMajorityPrisoner();
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+	}
+
+	/**
+	 * Verifies the statistical behaviour of a
+	 * {@link RemorsefulProberPrisoner}: it mirrors defections and probes
+	 * the opponent's cooperation with the configured small probability.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testRemorsefulProberPrisoner() throws Exception {
+		Prisoner p = new RemorsefulProberPrisoner();
+
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+
+		int probes = 0;
+		int rounds = 10000;
+		for (int i = 0; i < rounds; i++) {
+			if (p.choice() == Answer.Defect)
+				probes++;
+			p.tellOpponentsResult(Answer.Cooperate);
+		}
+		assertTrue("probe rate too low: " + probes,
+				probes > rounds * 0.05);
+		assertTrue("probe rate too high: " + probes,
+				probes < rounds * 0.2);
+	}
+
+	/**
+	 * Verifies the punishment pattern of a {@link SoftGrudgerPrisoner}:
+	 * a betrayal is answered with four defections followed by two
+	 * cooperations.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testSoftGrudgerPrisoner() throws Exception {
+		Prisoner p = new SoftGrudgerPrisoner();
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, p.choice());
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+	}
+
+	/**
+	 * Verifies the literal firm-but-fair behaviour of a
+	 * {@link FirmButFairPrisoner}: it defects only after having been the
+	 * sucker, i.e. it alternates against a permanent defector.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testFirmButFairPrisoner() throws Exception {
+		Prisoner p = new FirmButFairPrisoner();
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+	}
+
+	/**
+	 * Verifies the apology of a {@link ContriteTitForTatPrisoner} after
+	 * receiving the temptation payoff: it keeps cooperating for two
+	 * rounds, even against a defection.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testContriteTitForTatPrisoner() throws Exception {
+		Prisoner p = new ContriteTitForTatPrisoner();
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+	}
+
+	/**
+	 * Verifies the strict window of a {@link HardTitForTatPrisoner}: any
+	 * defection within the last three moves causes a defection.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testHardTitForTatPrisoner() throws Exception {
+		Prisoner p = new HardTitForTatPrisoner();
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, p.choice());
+		// the defection is still inside the window of three:
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+	}
+
+	/**
+	 * Verifies the world variable of an {@link AdaptiveTitForTatPrisoner}
+	 * with the default adaptation rate.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testAdaptiveTitForTatPrisoner() throws Exception {
+		Prisoner p = new AdaptiveTitForTatPrisoner();
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+	}
+
+	/**
+	 * Verifies the fixed opening sequence and the score maximisation of
+	 * an {@link AdaptivePrisoner}: against a permanent cooperator it
+	 * exploits with defections after the opening.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testAdaptivePrisoner() throws Exception {
+		Prisoner p = new AdaptivePrisoner();
+		for (int i = 0; i < 6; i++) {
+			assertEquals(Answer.Cooperate, p.choice());
+			p.tellOpponentsResult(Answer.Cooperate);
+		}
+		for (int i = 0; i < 5; i++) {
+			assertEquals(Answer.Defect, p.choice());
+			p.tellOpponentsResult(Answer.Cooperate);
+		}
+		// Defection scored better than Cooperation so far: keep it.
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, p.choice());
+	}
+
+	/**
+	 * Verifies the opponent identification of an {@link APavlovPrisoner}
+	 * against a cooperative opponent and against a permanent defector.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testAPavlovPrisoner() throws Exception {
+		Prisoner cooperative = new APavlovPrisoner();
+		for (int i = 0; i < 8; i++) {
+			assertEquals(Answer.Cooperate, cooperative.choice());
+			cooperative.tellOpponentsResult(Answer.Cooperate);
+		}
+
+		Prisoner allD = new APavlovPrisoner();
+		assertEquals(Answer.Cooperate, allD.choice());
+		allD.tellOpponentsResult(Answer.Defect);
+		for (int i = 0; i < 7; i++) {
+			assertEquals(Answer.Defect, allD.choice());
+			allD.tellOpponentsResult(Answer.Defect);
+		}
+	}
+
+	/**
+	 * Verifies the randomness condemnation of an
+	 * {@link OmegaTitForTatPrisoner} and its deadlock recovery.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testOmegaTitForTatPrisoner() throws Exception {
+		Prisoner random = new OmegaTitForTatPrisoner(2);
+		assertEquals(Answer.Cooperate, random.choice());
+		random.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, random.choice());
+		random.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, random.choice());
+		random.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, random.choice());
+		random.tellOpponentsResult(Answer.Defect);
+		// condemned after too many move changes:
+		assertEquals(Answer.Defect, random.choice());
+		random.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, random.choice());
+
+		Prisoner deadlock = new OmegaTitForTatPrisoner(30);
+		assertEquals(Answer.Cooperate, deadlock.choice());
+		deadlock.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, deadlock.choice());
+		deadlock.tellOpponentsResult(Answer.Defect);
+		// mutual defection detected: one extra cooperation.
+		assertEquals(Answer.Cooperate, deadlock.choice());
+		deadlock.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, deadlock.choice());
+	}
+
+	/**
+	 * Verifies the kin recognition of a {@link HandshakePrisoner}.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testHandshakePrisoner() throws Exception {
+		Prisoner kin = new HandshakePrisoner();
+		assertEquals(Answer.Defect, kin.choice());
+		kin.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Cooperate, kin.choice());
+		kin.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, kin.choice());
+		kin.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, kin.choice());
+
+		Prisoner foreigner = new HandshakePrisoner();
+		assertEquals(Answer.Defect, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, foreigner.choice());
+	}
+
+	/**
+	 * Verifies the kin and non-kin behaviour of a
+	 * {@link Fortress3Prisoner}.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testFortress3Prisoner() throws Exception {
+		Prisoner kin = new Fortress3Prisoner();
+		assertEquals(Answer.Defect, kin.choice());
+		kin.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, kin.choice());
+		kin.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Cooperate, kin.choice());
+		kin.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, kin.choice());
+		kin.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, kin.choice());
+
+		Prisoner foreigner = new Fortress3Prisoner();
+		assertEquals(Answer.Defect, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Defect);
+		// two consecutive defections: the test cooperation.
+		assertEquals(Answer.Cooperate, foreigner.choice());
+	}
+
+	/**
+	 * Verifies the kin and non-kin behaviour of a
+	 * {@link Fortress4Prisoner}.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testFortress4Prisoner() throws Exception {
+		// kin: the opponent echoes the handshake D, D, D, C.
+		Prisoner kin = new Fortress4Prisoner();
+		assertEquals(Answer.Defect, kin.choice());
+		kin.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, kin.choice());
+		kin.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, kin.choice());
+		kin.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Cooperate, kin.choice());
+		kin.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, kin.choice());
+		kin.tellOpponentsResult(Answer.Defect);
+		// kin cooperation ends after the first defection.
+		assertEquals(Answer.Defect, kin.choice());
+
+		// foreigner: after its own handshake it defects until the
+		// opponent has defected three times in a row.
+		Prisoner foreigner = new Fortress4Prisoner();
+		assertEquals(Answer.Defect, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, foreigner.choice()); // handshake end
+		foreigner.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Defect);
+		// three consecutive defections: the test cooperation.
+		assertEquals(Answer.Cooperate, foreigner.choice());
+	}
+
+	/**
+	 * Verifies the kin recognition of a
+	 * {@link CollectiveStrategyPrisoner}.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testCollectiveStrategyPrisoner() throws Exception {
+		Prisoner kin = new CollectiveStrategyPrisoner();
+		assertEquals(Answer.Cooperate, kin.choice());
+		kin.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, kin.choice());
+		kin.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, kin.choice());
+		kin.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, kin.choice());
+
+		Prisoner foreigner = new CollectiveStrategyPrisoner();
+		assertEquals(Answer.Cooperate, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, foreigner.choice());
+		foreigner.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, foreigner.choice());
+	}
+
+	/**
+	 * Verifies the master and slave roles of a {@link SouthamptonPrisoner}
+	 * and the rejection of an empty handshake.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testSouthamptonPrisoner() throws Exception {
+		Prisoner master = new SouthamptonPrisoner();
+		assertEquals(Answer.Cooperate, master.choice());
+		master.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, master.choice());
+		master.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, master.choice());
+		master.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, master.choice());
+		master.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, master.choice());
+		master.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, master.choice());
+		master.tellOpponentsResult(Answer.Defect);
+		// recognized as kin, master role: defect forever.
+		assertEquals(Answer.Defect, master.choice());
+
+		Prisoner slave = new SouthamptonPrisoner(false,
+				SouthamptonPrisoner.DEFAULT_HANDSHAKE);
+		for (int i = 0; i < 5; i++) {
+			slave.choice();
+			slave.tellOpponentsResult(SouthamptonPrisoner.DEFAULT_HANDSHAKE[i]);
+		}
+		// recognized as kin, slave role: cooperate forever.
+		assertEquals(Answer.Cooperate, slave.choice());
+	}
+
+	/**
+	 * Verifies that an empty handshake sequence is rejected.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test(expected = IllegalArgumentException.class)
+	public void testSouthamptonInvalidHandshake() throws Exception {
+		new SouthamptonPrisoner(true, new Answer[0]);
+	}
 }

@@ -2,7 +2,9 @@ package de.mhaller.pd;
 
 /**
  * The anti-mirror ("Upset") strategy: it does the opposite of the
- * opponent's last move.
+ * opponent's last move. Known as Reverse Tit for Tat (RTFT) in the
+ * strategy catalogs of the literature; do not confuse the acronym with
+ * {@link RtftPrisoner} (Randomized Tit-for-Tat).
  *
  * <p>
  * It cooperates in the first round and afterwards always answers

@@ -6,6 +6,8 @@ import java.util.Random;
  * RTFT (Randomized Tit-for-Tat), one of the classic
  * <em>Strategenkollektive</em>: it plays
  * {@link TitForTatPrisoner} on odd rounds and a random answer on even
+ * rounds. Do not confuse this acronym with RTFT as <em>Reverse Tit for
+ * Tat</em> (our {@link UpsetPrisoner}) used in other strategy catalogs.
  * rounds.
  *
  * <p>

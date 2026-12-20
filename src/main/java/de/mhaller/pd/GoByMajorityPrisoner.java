@@ -3,7 +3,8 @@ package de.mhaller.pd;
 /**
  * A prisoner that cooperates if it has been exploited more often by the
  * opponent than it has exploited the opponent, and defects otherwise
- * (ties go to cooperation).
+ * (ties go to cooperation). Known as Soft Majority (SM) in the strategy
+ * catalogs of the literature.
  *
  * <p>
  * The running tally is simply the count of each answer the opponent has

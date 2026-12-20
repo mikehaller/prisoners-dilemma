@@ -1,7 +1,8 @@
 package de.mhaller.pd;
 
 /**
- * A prisoner that always stays silent, i.e. always cooperates.
+ * A prisoner that always stays silent, i.e. always cooperates. Known
+ * as AllC (AllCooperate) in the strategy catalogs of the literature.
  *
  * <p>
  * The purest (and most exploited) strategy of the game: against a permanent

@@ -3,7 +3,8 @@ package de.mhaller.pd;
 import java.util.Random;
 
 /**
- * The Joss strategy (JOSS): tit-for-tat with a sting.
+ * The Joss strategy (JOSS): tit-for-tat with a sting. Equivalent to
+ * the Naive Prober (NP) of the strategy catalogs of the literature.
  *
  * <p>
  * Like {@link TitForTatPrisoner} it retaliates against defection, but with

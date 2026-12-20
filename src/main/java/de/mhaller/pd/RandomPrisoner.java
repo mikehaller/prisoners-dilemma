@@ -4,7 +4,8 @@ import java.util.Random;
 
 /**
  * A prisoner that cooperates and defects with equal probability,
- * independently in every round.
+ * independently in every round. Known as RAND in the strategy catalogs
+ * of the literature; equivalently the ProbabilityCooperator with p = 0.5.
  *
  * <p>
  * By default the behaviour is non-deterministic. Set the system property

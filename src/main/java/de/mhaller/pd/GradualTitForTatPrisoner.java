@@ -1,7 +1,8 @@
 package de.mhaller.pd;
 
 /**
- * Gradual tit-for-tat (SEP: GrdTFT): tit-for-tat whose retaliation is
+ * Gradual tit-for-tat (SEP: GrdTFT, also known simply as Gradual):
+ * tit-for-tat whose retaliation is
  * gradual instead of immediate and permanent.
  *
  * <p>

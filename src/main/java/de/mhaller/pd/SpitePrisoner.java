@@ -4,7 +4,9 @@ import java.util.ArrayDeque;
 import java.util.Deque;
 
 /**
- * A spiteful prisoner with a forgiving window.
+ * A spiteful prisoner with a forgiving window. Its strict-polarity
+ * cousin is Hard Tit for Tat (HTFT), implemented by
+ * {@link HardTitForTatPrisoner}.
  *
  * <p>
  * Spite opens cooperatively (nice, like TitForTat) and then cooperates if
