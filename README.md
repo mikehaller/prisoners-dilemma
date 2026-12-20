@@ -8,6 +8,10 @@ A game-theory simulation of the classic **iterated Prisoner's Dilemma**,
 pitting multiple prisoner **strategies** against each other over many
 rounds and analyzing their effectiveness.
 
+For a general-audience introduction to the problem itself — with examples
+and no math required — see
+[docs/prisoners-dilemma.md](docs/prisoners-dilemma.md).
+
 ## Strategies Implemented
 
 | Strategy | Behavior |
