@@ -28,6 +28,14 @@ rounds and analyzing their effectiveness.
 | `GoByMajority` | Cooperates if the opponent has cooperated at least as often as it defected so far (ties go to cooperation) |
 | `Mistrust` | Like TitForTat but starts by defecting |
 | `Prober` | Probes with (cooperate, defect, defect), then plays TitForTat, betraying an opponent that cooperated twice in a row |
+| `TwoTitsForTat` | Like TitForTat but retaliates only after two consecutive defections |
+| `Tasaki` | Adaptive TitForTat: plays TitForTat, but permanently defects if the opponent defected in more than half of the first 10 rounds |
+| `HardGoByMajority` | Cooperates if a majority of the opponent's last 5 moves were cooperations; defects on ties |
+| `Joss` | TitForTat, but defects with 10% probability even after the opponent's cooperation |
+| `Rtft` | Randomized TitForTat: TitForTat on odd rounds, random on even rounds |
+| `GenerousTitForTat` | TitForTat, but cooperates with 10% probability even after being defected against |
+| `Upset` | Anti-mirror: always does the opposite of the opponent's last move |
+| `LimitedGrudge` | TitForTat, but serves 3 rounds of defection after each betrayal before forgiving |
 
 ## History
 

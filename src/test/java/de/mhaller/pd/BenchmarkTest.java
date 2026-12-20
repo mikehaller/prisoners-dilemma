@@ -28,14 +28,17 @@ import java.util.concurrent.atomic.AtomicInteger;
  * </pre>
  *
  * <p>
- * Pass {@code -Dpd.seed=<long>} to make {@link RandomPrisoner} — and hence
- * the whole benchmark — deterministic.
+ * Pass {@code -Dpd.seed=<long>} to make the probabilistic strategies
+ * ({@link RandomPrisoner}, {@link JossPrisoner}, {@link RtftPrisoner},
+ * {@link GenerousTitForTatPrisoner}) deterministic.
  * </p>
  *
  * <p>
- * Strategies in this run: AlwaysCooperate, AlwaysDefect, Random, TitForTat,
- * Mistrust, Spite, Pavlov, Prober, PerKind, PerNasty, GoByMajority and
- * Punisher. See {@code docs/BENCHMARK.md} for documented results.
+ * Strategies in this run: AlwaysCooperate, AlwaysDefect, Random,
+ * TitForTat, Mistrust, Spite, Pavlov, Prober, PerKind, PerNasty,
+ * GoByMajority, Punisher, TwoTitsForTat, Tasaki, HardGoByMajority, Joss,
+ * RTFT, GenerousTitForTat, Upset and LimitedGrudge. See
+ * {@code docs/BENCHMARK.md} for documented results.
  * </p>
  *
  * @author Mike Haller
@@ -69,6 +72,14 @@ public class BenchmarkTest {
 		strategies.add(PerNastyPrisoner.class);
 		strategies.add(GoByMajorityPrisoner.class);
 		strategies.add(PunisherPrisoner.class);
+		strategies.add(TwoTitsForTatPrisoner.class);
+		strategies.add(TasakiPrisoner.class);
+		strategies.add(HardGoByMajorityPrisoner.class);
+		strategies.add(JossPrisoner.class);
+		strategies.add(RtftPrisoner.class);
+		strategies.add(GenerousTitForTatPrisoner.class);
+		strategies.add(UpsetPrisoner.class);
+		strategies.add(LimitedGrudgePrisoner.class);
 
 		Map<Object, AtomicInteger> sentences = new HashMap<Object, AtomicInteger>();
 

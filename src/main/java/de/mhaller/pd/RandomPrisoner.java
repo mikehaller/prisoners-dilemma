@@ -16,25 +16,7 @@ import java.util.Random;
  */
 public class RandomPrisoner extends AbstractPrisoner{
 
-	/**
-	 * Set the system property "pd.seed" to make this strategy deterministic,
-	 * e.g. -Dpd.seed=42. Without it, behavior is non-deterministic.
-	 */
-	private final Random rnd = createRandom();
-
-	/**
-	 * Creates the random number generator for this prisoner: seeded from
-	 * the {@code pd.seed} system property if present, otherwise
-	 * non-deterministic.
-	 *
-	 * @return a seeded or unseeded {@link Random}
-	 * @throws NumberFormatException
-	 *             if {@code pd.seed} is not a parsable long
-	 */
-	private static Random createRandom() {
-		String seed = System.getProperty("pd.seed");
-		return seed != null ? new Random(Long.parseLong(seed)) : new Random();
-	}
+	private final Random rnd = Seeds.create();
 
 	/**
 	 * {@inheritDoc}

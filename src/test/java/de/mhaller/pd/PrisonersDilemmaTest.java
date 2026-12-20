@@ -1,6 +1,7 @@
 package de.mhaller.pd;
 
 import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertTrue;
 
 import org.junit.Test;
 
@@ -91,6 +92,236 @@ public class PrisonersDilemmaTest {
 	@Test(expected = IllegalArgumentException.class)
 	public void testSpitePrisonerInvalidWindow() throws Exception {
 		new SpitePrisoner(0);
+	}
+
+	/**
+	 * Verifies that a {@link TwoTitsForTatPrisoner} forgives a single
+	 * defection but retaliates against two in a row.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testTwoTitsForTatPrisoner() throws Exception {
+		Prisoner p = new TwoTitsForTatPrisoner();
+
+		assertEquals(Answer.Cooperate, p.choice());
+
+		// One defection is forgiven:
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Cooperate, p.choice());
+
+		// Two in a row are not:
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+
+		// But a cooperation resets the counter:
+		p.tellOpponentsResult(Answer.Cooperate);
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Cooperate, p.choice());
+	}
+
+	/**
+	 * Verifies that a {@link TasakiPrisoner} plays tit-for-tat against a
+	 * mostly-cooperative opponent and condemns a mostly-defecting one.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testTasakiPrisoner() throws Exception {
+		// Against a cooperator: never condemned.
+		Prisoner nice = new TasakiPrisoner();
+		Prisoner opponent = new AlwaysCooperatePrisoner();
+		Game game = new Game(new Pair<Prisoner>(nice, opponent));
+		for (int i = 0; i < 2 * TasakiPrisoner.OBSERVATION_ROUNDS; i++)
+			game.deal();
+		assertEquals(Answer.Cooperate, nice.choice());
+
+		// Against a defector: condemned after the observation phase.
+		Prisoner nasty = new TasakiPrisoner();
+		Game game2 = new Game(new Pair<Prisoner>(nasty, new AlwaysDefectPrisoner()));
+		for (int i = 0; i < TasakiPrisoner.OBSERVATION_ROUNDS; i++)
+			game2.deal();
+		assertEquals(Answer.Defect, nasty.choice());
+	}
+
+	/**
+	 * Verifies that a {@link HardGoByMajorityPrisoner} uses only the last
+	 * five opponent moves and defects on ties.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testHardGoByMajorityPrisoner() throws Exception {
+		Prisoner p = new HardGoByMajorityPrisoner();
+
+		// Empty window: cooperates.
+		assertEquals(Answer.Cooperate, p.choice());
+
+		// 3 cooperations vs 2 defections in the window: cooperates.
+		p.tellOpponentsResult(Answer.Cooperate);
+		p.tellOpponentsResult(Answer.Cooperate);
+		p.tellOpponentsResult(Answer.Cooperate);
+		p.tellOpponentsResult(Answer.Defect);
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Cooperate, p.choice());
+
+		// Another defection pushes the oldest cooperation out of the
+		// window: now 2 vs 3, so it defects.
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+	}
+
+	/**
+	 * Verifies that a {@link HardGoByMajorityPrisoner} defects on ties
+	 * (the "hard" part): with an even window, 50/50 goes to defection.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testHardGoByMajorityPrisonerTie() throws Exception {
+		Prisoner p = new HardGoByMajorityPrisoner(2);
+
+		p.tellOpponentsResult(Answer.Cooperate);
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+	}
+
+	/**
+	 * Verifies that a {@link UpsetPrisoner} answers the opposite of the
+	 * opponent's last move, starting with a cooperation.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testUpsetPrisoner() throws Exception {
+		Prisoner p = new UpsetPrisoner();
+
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Cooperate, p.choice());
+	}
+
+	/**
+	 * Verifies that a {@link LimitedGrudgePrisoner} serves a fixed grudge
+	 * of defections after a betrayal and cooperates again afterwards.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testLimitedGrudgePrisoner() throws Exception {
+		Prisoner p = new LimitedGrudgePrisoner(2);
+
+		assertEquals(Answer.Cooperate, p.choice());
+
+		// Betrayal: two rounds of grudge, then forgiveness.
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+	}
+
+	/**
+	 * Verifies the statistical behaviour of a {@link JossPrisoner}:
+	 * retaliation is certain, but the unprovoked defection rate is close
+	 * to {@link JossPrisoner#DEFECTION_PROBABILITY}.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testJossPrisoner() throws Exception {
+		Prisoner p = new JossPrisoner();
+
+		// Retaliation against defection is certain.
+		p.tellOpponentsResult(Answer.Defect);
+		for (int i = 0; i < 100; i++)
+			assertEquals(Answer.Defect, p.choice());
+
+		// After cooperation, roughly 10% of the answers are defections.
+		p.tellOpponentsResult(Answer.Cooperate);
+		int defections = 0;
+		int rounds = 10000;
+		for (int i = 0; i < rounds; i++) {
+			if (p.choice() == Answer.Defect)
+				defections++;
+			p.tellOpponentsResult(Answer.Cooperate);
+		}
+		assertTrue("unprovoked defection rate too low: " + defections,
+				defections > rounds * 0.05);
+		assertTrue("unprovoked defection rate too high: " + defections,
+				defections < rounds * 0.15);
+	}
+
+	/**
+	 * Verifies that a {@link RtftPrisoner} plays tit-for-tat on odd rounds.
+	 * (Even rounds are random and not asserted.)
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testRtftPrisoner() throws Exception {
+		Prisoner p = new RtftPrisoner();
+
+		// Round 1 (odd): cooperative opening.
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+
+		// Round 2 (even): random, skipped.
+		p.choice();
+		p.tellOpponentsResult(Answer.Cooperate);
+
+		// Round 3 (odd): mirrors the opponent's last answer (Cooperate).
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+
+		// Round 4 (even): random, skipped.
+		p.choice();
+		p.tellOpponentsResult(Answer.Defect);
+
+		// Round 5 (odd): mirrors (Defect).
+		assertEquals(Answer.Defect, p.choice());
+	}
+
+	/**
+	 * Verifies the statistical behaviour of a
+	 * {@link GenerousTitForTatPrisoner}: certain retaliation is softened by
+	 * an unearned cooperation rate close to
+	 * {@link GenerousTitForTatPrisoner#FORGIVENESS_PROBABILITY}.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testGenerousTitForTatPrisoner() throws Exception {
+		Prisoner p = new GenerousTitForTatPrisoner();
+
+		p.tellOpponentsResult(Answer.Cooperate);
+		for (int i = 0; i < 100; i++)
+			assertEquals(Answer.Cooperate, p.choice());
+
+		p.tellOpponentsResult(Answer.Defect);
+		int cooperations = 0;
+		int rounds = 10000;
+		for (int i = 0; i < rounds; i++) {
+			if (p.choice() == Answer.Cooperate)
+				cooperations++;
+			p.tellOpponentsResult(Answer.Defect);
+		}
+		assertTrue("unearned cooperation rate too low: " + cooperations,
+				cooperations > rounds * 0.05);
+		assertTrue("unearned cooperation rate too high: " + cooperations,
+				cooperations < rounds * 0.15);
 	}
 
 	/**
