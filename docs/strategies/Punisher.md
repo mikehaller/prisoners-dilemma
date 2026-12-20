@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Upset — only 16 months over 1,000 rounds
 - **Worst opponent:** AlwaysDefect — 3,009 months over 1,000 rounds
 
-
 ## Specialties
 
 - Fragile in noisy games: one accidental defection locks it into permanent retaliation forever (LimitedGrudge and SoftGrudger are the noise-tolerant variants).

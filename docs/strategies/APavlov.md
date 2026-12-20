@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Adaptive — only 30 months over 1,000 rounds
 - **Worst opponent:** Prober — 3,018 months over 1,000 rounds
 
-
 ## Specialties
 
 - Winner of the 2005 reprise of Axelrod’s tournament; ranked second in this field’s benchmark.

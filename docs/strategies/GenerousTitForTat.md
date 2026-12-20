@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AdaptiveTitForTat — only 1,000 months over 1,000 rounds
 - **Worst opponent:** Handshake — 8,928 months over 1,000 rounds
 
-
 ## Specialties
 
 - Its generosity is also exploitable: patient defectors learn that betraying eventually pays.

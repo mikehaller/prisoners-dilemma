@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** TitForTat — only 1,000 months over 1,000 rounds
 - **Worst opponent:** PerKind — 5,007 months over 1,000 rounds
 
-
 ## Specialties
 
 - Two differences from plain TFT: the retaliation string grows with each further defection, and it ends with an apology instead of waiting for the opponent to move first.

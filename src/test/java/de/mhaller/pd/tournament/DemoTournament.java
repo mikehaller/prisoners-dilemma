@@ -1,7 +1,6 @@
 package de.mhaller.pd.tournament;
 
 import de.mhaller.pd.AdaptiveTitForTatPrisoner;
-import de.mhaller.pd.AlwaysCooperatePrisoner;
 import de.mhaller.pd.AlwaysDefectPrisoner;
 import de.mhaller.pd.APavlovPrisoner;
 import de.mhaller.pd.GoByMajorityPrisoner;

@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** APavlov — only 1,000 months over 1,000 rounds
 - **Worst opponent:** AlwaysDefect — 7,500 months over 1,000 rounds
 
-
 ## Specialties
 
 - One of the classic "generous-ish" memory-one strategies; its fairness is also why persistent defectors can settle into mutual defection with it.

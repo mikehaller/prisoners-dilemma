@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 509 months over 1,000 rounds
 - **Worst opponent:** AlwaysDefect — 7,581 months over 1,000 rounds
 
-
 ## Specialties
 
 - The special case p = 0.5 of ProbabilityCooperator.

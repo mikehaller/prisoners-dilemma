@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Pavlov — only 1,000 months over 1,000 rounds
 - **Worst opponent:** PerKind — 5,007 months over 1,000 rounds
 
-
 ## Specialties
 
 - Naming note: do not confuse this with TwoTitsForTat (TFTT), the tolerant strategy that forgives a single defection. TTFT is the aggressive sibling.

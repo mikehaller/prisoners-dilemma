@@ -1,0 +1,28 @@
+#!/bin/sh
+# Pre-commit gate for the Prisoner's Dilemma repository:
+#   1. Checkstyle (Java lint)          - mvn checkstyle:check
+#   2. Javadoc doclint (all categories) - mvn javadoc:javadoc
+#   3. markdownlint (markdown lint)    - node_modules/.bin/markdownlint-cli2
+#
+# The portable toolchain lives in $HOME/tools (no root required); the
+# hook falls back to whatever is on PATH if JAVA_HOME/maven are set.
+set -e
+cd "$(git rev-parse --show-toplevel)"
+
+export JAVA_HOME="${JAVA_HOME:-$HOME/tools/jdk17}"
+export PATH="$JAVA_HOME/bin:$HOME/tools/apache-maven-3.9.16/bin:$PATH"
+
+echo "pre-commit: checkstyle (java lint)"
+mvn --batch-mode -q checkstyle:check
+
+echo "pre-commit: javadoc (doclint=all)"
+mvn --batch-mode -q javadoc:javadoc
+
+echo "pre-commit: markdownlint"
+if [ -x node_modules/.bin/markdownlint-cli2 ]; then
+	node_modules/.bin/markdownlint-cli2 "**/*.md" "#node_modules" "#target"
+else
+	echo "pre-commit: markdownlint-cli2 not installed (run npm install); skipped"
+fi
+
+echo "pre-commit: all checks passed"

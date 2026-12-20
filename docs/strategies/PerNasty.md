@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Spite — only 667 months over 1,000 rounds
 - **Worst opponent:** AlwaysDefect — 9,003 months over 1,000 rounds
 
-
 ## Specialties
 
 - Its periodic cooperation is what periodic-strategy hunters (e.g. APavlov’s Months-type rule) look for.

@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Upset — only 0 months over 1,000 rounds
 - **Worst opponent:** HardMajority — 3,000 months over 1,000 rounds
 
-
 ## Specialties
 
 - The risk-averse baseline of the game.

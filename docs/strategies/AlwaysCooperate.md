@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** SoftGrudger — only 1,000 months over 1,000 rounds
 - **Worst opponent:** AlwaysDefect — 12,000 months over 1,000 rounds
 
-
 ## Specialties
 
 - The most exploited strategy in the game: against AlwaysDefect it serves the full 12-month charge every round (12,000 months over 1,000 rounds).

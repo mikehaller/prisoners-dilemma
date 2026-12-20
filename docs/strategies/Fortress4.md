@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 1 months over 1,000 rounds
 - **Worst opponent:** HardMajority — 5,997 months over 1,000 rounds
 
-
 ## Specialties
 
 - Pairs naturally with Fortress3 in the same tournament (kin recognition is pairwise).

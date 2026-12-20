@@ -58,6 +58,35 @@ Requires Java 17+ and Maven:
 mvn package
 ```
 
+## Linting
+
+Three linters keep the sources and docs clean; all of them run
+automatically as a git pre-commit hook (see below):
+
+- **Java (Checkstyle)** — ruleset in
+  [config/checkstyle/checkstyle.xml](config/checkstyle/checkstyle.xml)
+  (unused/redundant/star imports, equals-hashCode pairs, switch
+  defaults, fall-through, trailing newlines). Bound to the `validate`
+  phase, so every `mvn verify` enforces it; standalone:
+  `mvn checkstyle:check`.
+- **Javadoc** — `maven-javadoc-plugin` with `doclint=all` and
+  `failOnError`; every public API must have complete, well-formed
+  documentation. Standalone: `mvn javadoc:javadoc`.
+- **Markdown (markdownlint-cli2)** — configuration in
+  [.markdownlint.json](.markdownlint.json). Install once with
+  `npm install`, then run `npm run lint:md`.
+
+### Pre-commit hook
+
+The repository ships a hook in [.githooks/pre-commit](.githooks/pre-commit)
+that runs all three linters (Checkstyle, Javadoc doclint,
+markdownlint) and refuses the commit on any violation. Enable it once
+per clone with:
+
+```sh
+git config core.hooksPath .githooks
+```
+
 ## Running
 
 Unit tests (game rules and strategy behaviour):

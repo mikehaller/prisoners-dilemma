@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** TwoTitsForTat — only 999 months over 1,000 rounds
 - **Worst opponent:** AdaptiveTitForTat — 6,000 months over 1,000 rounds
 
-
 ## Specialties
 
 - Sometimes called the Suspicious TFT in strategy catalogs.

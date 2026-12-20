@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Spite — only 1,000 months over 1,000 rounds
 - **Worst opponent:** PerKind — 8,004 months over 1,000 rounds
 
-
 ## Specialties
 
 - Naming trap: the SEP table also lists TTFT ("Two Tits for Tat") as the strategy that doubles its retaliation — that is Ttft in this repository. This class implements the tolerant TFTT.

@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** FirmButFair — only 1,000 months over 1,000 rounds
 - **Worst opponent:** Upset — 5,001 months over 1,000 rounds
 
-
 ## Specialties
 
 - Ties go to defection (GoByMajority: ties go to cooperation).

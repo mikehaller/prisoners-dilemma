@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 1 months over 1,000 rounds
 - **Worst opponent:** Random — 4,094 months over 1,000 rounds
 
-
 ## Specialties
 
 - The mixed (C, D) handshake distinguishes it from the all-defect openings of the Fortress family.

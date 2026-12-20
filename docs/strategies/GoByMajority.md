@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Pavlov — only 1,000 months over 1,000 rounds
 - **Worst opponent:** HardMajority — 6,000 months over 1,000 rounds
 
-
 ## Specialties
 
 - Lifetime counts make it slow to recover from early betrayals — HardGoByMajority is the windowed, faster variant.

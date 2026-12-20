@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 1 months over 1,000 rounds
 - **Worst opponent:** HardMajority — 7,500 months over 1,000 rounds
 
-
 ## Specialties
 
 - The probing cooperation is what separates it from pure AlwaysDefect-against-strangers.

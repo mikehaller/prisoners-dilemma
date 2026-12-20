@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** TwoTitsForTat — only 753 months over 1,000 rounds
 - **Worst opponent:** Fortress4 — 5,378 months over 1,000 rounds
 
-
 ## Specialties
 
 - Acronym warning: "RTFT" also stands for Reverse Tit for Tat in some catalogs — that is Upset in this repository, not this strategy.

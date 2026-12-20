@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Spite — only 1,000 months over 1,000 rounds
 - **Worst opponent:** AlwaysDefect — 3,009 months over 1,000 rounds
 
-
 ## Specialties
 
 - The bridge between Punisher (never forgives) and Spite (forgives within a window).

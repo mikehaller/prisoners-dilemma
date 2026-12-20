@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 2 months over 1,000 rounds
 - **Worst opponent:** AlwaysDefect — 3,018 months over 1,000 rounds
 
-
 ## Specialties
 
 - In this two-player simulation the master/slave role is configurable; the default no-arg constructor assigns a fixed role.

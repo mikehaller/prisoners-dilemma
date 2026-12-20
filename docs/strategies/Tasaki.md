@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Upset — only 48 months over 1,000 rounds
 - **Worst opponent:** HardMajority — 3,036 months over 1,000 rounds
 
-
 ## Specialties
 
 - A single early defection can condemn an otherwise cooperative opponent; the judgement is permanent.

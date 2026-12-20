@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 1,000 months over 1,000 rounds
 - **Worst opponent:** AlwaysDefect — 3,009 months over 1,000 rounds
 
-
 ## Specialties
 
 - The strict-polarity cousin of Spite: Spite cooperates while any recent move was cooperation; HTFT cooperates only while none was defection.

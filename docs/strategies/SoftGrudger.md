@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** HardTitForTat — only 1,000 months over 1,000 rounds
 - **Worst opponent:** AlwaysDefect — 5,997 months over 1,000 rounds
 
-
 ## Specialties
 
 - SGRIM = Soft GRIM: the noise-tolerant member of the GRIM family.

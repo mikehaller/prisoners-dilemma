@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 6 months over 1,000 rounds
 - **Worst opponent:** Punisher — 11,886 months over 1,000 rounds
 
-
 ## Specialties
 
 - Weakest against permanent retaliators: its exploratory defections are punished and remembered (its worst matchup is Punisher).

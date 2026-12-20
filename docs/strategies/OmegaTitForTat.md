@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Upset — only 256 months over 1,000 rounds
 - **Worst opponent:** AlwaysDefect — 7,500 months over 1,000 rounds
 
-
 ## Specialties
 
 - Finished second in the 2005 reprise tournament behind APavlov.

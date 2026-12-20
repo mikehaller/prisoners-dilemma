@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** SoftGrudger — only 1,000 months over 1,000 rounds
 - **Worst opponent:** PerKind — 7,995 months over 1,000 rounds
 
-
 ## Specialties
 
 - The apology is unconditional for its duration — plain TFT would retaliate immediately there.

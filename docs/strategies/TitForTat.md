@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** APavlov — only 1,000 months over 1,000 rounds
 - **Worst opponent:** Prober — 6,003 months over 1,000 rounds
 
-
 ## Specialties
 
 - The reference point for the four properties above — every later strategy is a variant, an improvement or a reaction to TFT.

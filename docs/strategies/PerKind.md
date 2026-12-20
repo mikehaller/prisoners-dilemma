@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 333 months over 1,000 rounds
 - **Worst opponent:** HardMajority — 5,997 months over 1,000 rounds
 
-
 ## Specialties
 
 - The mirror image is PerNasty, which plays (C, C, D).

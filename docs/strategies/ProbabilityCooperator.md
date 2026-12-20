@@ -25,7 +25,6 @@ default configuration (p = 0.5) would merely duplicate RandomPrisoner.
 Configure it with a constructor argument for a different p to give it a
 distinct role.
 
-
 ## Specialties
 
 - Not part of the benchmark: its default (p = 0.5) would merely duplicate RandomPrisoner.

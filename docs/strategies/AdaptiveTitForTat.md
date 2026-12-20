@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** APavlov — only 1,000 months over 1,000 rounds
 - **Worst opponent:** Mistrust — 6,000 months over 1,000 rounds
 
-
 ## Specialties
 
 - The adaptation rate controls how fast trust changes.

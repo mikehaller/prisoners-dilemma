@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Tasaki — only 1,000 months over 1,000 rounds
 - **Worst opponent:** PerKind — 8,327 months over 1,000 rounds
 
-
 ## Specialties
 
 - The strict-polarity cousin of HardTitForTat: Spite cooperates while any recent move was cooperation; HTFT cooperates only while no recent move was defection.

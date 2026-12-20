@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 926 months over 1,000 rounds
 - **Worst opponent:** HardMajority — 6,099 months over 1,000 rounds
 
-
 ## Specialties
 
 - Non-deterministic by default; set -Dpd.seed for reproducible behaviour.

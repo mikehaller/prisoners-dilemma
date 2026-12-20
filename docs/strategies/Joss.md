@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Spite — only 926 months over 1,000 rounds
 - **Worst opponent:** FirmButFair — 5,554 months over 1,000 rounds
 
-
 ## Specialties
 
 - Equivalent to the Naive Prober (NP) of the strategy catalogs.

@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 1 months over 1,000 rounds
 - **Worst opponent:** Mistrust — 5,994 months over 1,000 rounds
 
-
 ## Specialties
 
 - Variants exist that probe with (D, C, C) instead; the catalogue descriptions differ.

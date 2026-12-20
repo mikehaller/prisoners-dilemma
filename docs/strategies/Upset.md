@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 1 months over 1,000 rounds
 - **Worst opponent:** AlwaysDefect — 12,000 months over 1,000 rounds
 
-
 ## Specialties
 
 - Reverse Tit for Tat in strategy catalogs — do not confuse the acronym RTFT with Rtft (Randomized Tit-for-Tat).

@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 1 months over 1,000 rounds
 - **Worst opponent:** HardMajority — 3,009 months over 1,000 rounds
 
-
 ## Specialties
 
 - A mismatched handshake can never be undone by a coincidental later match (a deliberate design decision).

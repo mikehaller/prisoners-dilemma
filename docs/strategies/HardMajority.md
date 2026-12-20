@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** AlwaysCooperate — only 999 months over 1,000 rounds
 - **Worst opponent:** TitForTat — 6,000 months over 1,000 rounds
 
-
 ## Specialties
 
 - The hostile cousin of GoByMajority (Soft Majority): HM defects on ties and opens with defection; SM cooperates on ties and opens cooperatively.

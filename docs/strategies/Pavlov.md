@@ -29,7 +29,6 @@ matchups (self-play included).
 - **Best opponent:** Adaptive — only 48 months over 1,000 rounds
 - **Worst opponent:** AlwaysDefect — 7,500 months over 1,000 rounds
 
-
 ## Specialties
 
 - Also known as Tit-for-Tat-Tits-for-Tats.
