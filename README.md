@@ -10,7 +10,10 @@ rounds and analyzing their effectiveness.
 
 For a general-audience introduction to the problem itself — with examples
 and no math required — see
-[docs/prisoners-dilemma.md](docs/prisoners-dilemma.md).
+[docs/prisoners-dilemma.md](docs/prisoners-dilemma.md). The exact
+sentence matrix (1/3/0/12 months) and its mapping to the standard
+T, R, P, S notation is documented in
+[docs/payoff-matrix.md](docs/payoff-matrix.md).
 
 ## Strategies Implemented
 
