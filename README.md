@@ -17,49 +17,24 @@ T, R, P, S notation is documented in
 
 ## Strategies Implemented
 
-Every strategy is documented in detail (tactic, when it's best,
-benchmark performance, best and worst opponents) in the
-[strategy index](docs/strategies/README.md).
+The repository implements 38 strategies. The five top scorers of the
+[seed-42 benchmark](docs/BENCHMARK.md) (average months served per
+matchup, lower is better):
 
-| Strategy | Behavior |
-|----------|----------|
-| `AlwaysCooperate` | Always stays silent (AllC) |
-| `AlwaysDefect` | Always betrays (AllD) |
-| `TitForTat` | Cooperates first, then mirrors opponent's last move |
-| `Pavlov` | Win-stay, lose-shift |
-| `Random` | Cooperative 50% of the time (RAND); set `-Dpd.seed` to make it deterministic |
-| `Spite` | Cooperates first, then cooperates only if the opponent cooperated within a sliding window of its last 3 moves |
-| `PerKind` | Fixed cycle: defect, defect, cooperate, repeating |
-| `PerNasty` | Fixed cycle: cooperate, cooperate, defect, repeating |
-| `Punisher` | Cooperates until betrayed, then defects forever |
-| `GoByMajority` | Soft Majority (SM): cooperates if the opponent has cooperated at least as often as it defected so far (ties go to cooperation) |
-| `Mistrust` | Suspicious TitForTat (STFT): like TitForTat but starts by defecting |
-| `Prober` | Probes with (cooperate, defect, defect), then plays TitForTat, betraying an opponent that cooperated twice in a row |
-| `TwoTitsForTat` | Like TitForTat but retaliates only after two consecutive defections (TFTT) |
-| `Tasaki` | Adaptive TitForTat: plays TitForTat, but permanently defects if the opponent defected in more than half of the first 10 rounds |
-| `HardGoByMajority` | Cooperates if a majority of the opponent's last 5 moves were cooperations; defects on ties |
-| `Joss` | TitForTat, but defects with 10% probability even after the opponent's cooperation (Naive Prober, NP) |
-| `Rtft` | Randomized TitForTat: TitForTat on odd rounds, random on even rounds (not to be confused with Reverse TFT) |
-| `GenerousTitForTat` | TitForTat, but cooperates after a defection with the payoff-derived probability g = min(1-(T-R)/(R-S), (R-P)/(T-P)) = 2/3 |
-| `GradualTitForTat` | TitForTat whose punishment string grows with continued betrayals, followed by two apology rounds |
-| `Upset` | Anti-mirror: always does the opposite of the opponent's last move (Reverse TitForTat, RTFT) |
-| `LimitedGrudge` | TitForTat, but serves 3 rounds of defection after each betrayal before forgiving |
-| `Ttft` | Like TitForTat, but answers each defection with two retaliating defections (TTFT) |
-| `HardMajority` | Hard Majority (HM): defects first and on ties, cooperates only while the opponent's cooperations outnumber its defections (lifetime) |
-| `RemorsefulProber` | Like Joss (Naive Prober), but cooperates for two rounds after a probe that was punished |
-| `SoftGrudger` | Soft Grudger (SGRIM): like Punisher (GRIM), but punishes with the pattern D,D,D,D,C,C before resuming TitForTat |
-| `FirmButFair` | FBF: cooperates except after having been the sucker (memory-one S(1,0,1,1)) |
-| `ContriteTitForTat` | TFT that cooperates for two rounds after receiving the temptation payoff (noise recovery) |
-| `HardTitForTat` | Hard TitForTat (HTFT): defects if the opponent defected within its last 3 moves |
-| `AdaptiveTitForTat` | ATFT: estimates the opponent's cooperativeness with a continuously adapted world variable |
-| `Adaptive` | Opens with 6 cooperations and 5 defections, then plays the choice with the best average score so far |
-| `APavlov` | TFT for 6 rounds, then identifies and exploits the opponent type (2005 tournament winner) |
-| `OmegaTitForTat` | OTFT: TFT with deadlock recovery; switches to AllD if the opponent is too random (2005 runner-up) |
-| `Handshake` | Group strategy: opens D,C; cooperates forever against kin, defects forever otherwise |
-| `Fortress3` | Group strategy: recognizes kin by D,D,C; punishes non-kin |
-| `Fortress4` | Group strategy: recognizes kin by D,D,D,C; punishes non-kin |
-| `CollectiveStrategy` | Group strategy: opens C,D; then TFT against kin, AllD against non-kin |
-| `Southampton` | Southampton Group Strategy (SGS): master/slave roles after handshake recognition |
+| Rank | Strategy | Behavior | Avg months |
+|---:|----------|----------|---:|
+| 1 | `Punisher` | GRIM/Trigger: cooperates until betrayed once, then defects forever | 1,547.8 |
+| 2 | `APavlov` | TFT for 6 rounds, then identifies and exploits the opponent type (2005 Axelrod-tournament winner) | 1,552.2 |
+| 3 | `Tasaki` | Judges the opponent during an observation phase, then permanently defects if it proved unreliable | 1,558.4 |
+| 4 | `HardTitForTat` | HTFT: cooperates only while the opponent has not defected within its last 3 moves | 1,684.1 |
+| 5 | `LimitedGrudge` | TFT with a time-limited grudge: 3 rounds of defection after each betrayal | 1,684.1 |
+
+The well-known basics — `TitForTat`, `Pavlov`, `AlwaysCooperate`
+(AllC), `AlwaysDefect` (AllD), `GenerousTitForTat` — and every other
+strategy are documented with aliases, families, tactics and full
+benchmark performance in the
+[strategy index](docs/strategies/README.md), one page per strategy
+under [docs/strategies/](docs/strategies/).
 
 ## History
 
