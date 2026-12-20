@@ -8,8 +8,48 @@ import java.util.Map;
 import java.util.Map.Entry;
 import java.util.concurrent.atomic.AtomicInteger;
 
+/**
+ * Benchmark of all enabled {@link Prisoner} strategies.
+ *
+ * <p>
+ * Every strategy is played against every other strategy (including itself)
+ * for {@value #ROUNDS} rounds, and the total months of jail time served by
+ * the first prisoner is accumulated per matchup. The results are printed
+ * sorted by that total (ascending).
+ * </p>
+ *
+ * <p>
+ * Despite its name this class is not a JUnit test: it is executed via its
+ * {@code main} method, e.g.
+ * </p>
+ *
+ * <pre>
+ * java -Dpd.seed=42 -cp target/classes:target/test-classes de.mhaller.pd.BenchmarkTest
+ * </pre>
+ *
+ * <p>
+ * Pass {@code -Dpd.seed=<long>} to make {@link RandomPrisoner} — and hence
+ * the whole benchmark — deterministic. See {@code docs/BENCHMARK.md} for
+ * documented results.
+ * </p>
+ *
+ * @author Mike Haller
+ */
 public class BenchmarkTest {
 
+	/** Number of rounds played in each matchup. */
+	public static final int ROUNDS = 1000;
+
+	/**
+	 * Runs the benchmark: plays every ordered strategy pair for
+	 * {@value #ROUNDS} rounds and prints the accumulated months of the
+	 * first prisoner per matchup, sorted ascending.
+	 *
+	 * @param args
+	 *            unused
+	 * @throws Exception
+	 *             if a strategy class cannot be instantiated
+	 */
 	public static void main(String[] args) throws Exception {
 		List<Class<? extends Prisoner>> strategies = new ArrayList<Class<? extends Prisoner>>();
 		strategies.add(AlwaysCooperatePrisoner.class);
@@ -23,23 +63,23 @@ public class BenchmarkTest {
 		strategies.add(PerKindPrisoner.class);
 		strategies.add(PerNastyPrisoner.class);
 		strategies.add(GoByMajorityPrisoner.class);
-		
+
 //		strategies.add(PunisherPrisoner.class);
 
 		Map<Object, AtomicInteger> sentences = new HashMap<Object, AtomicInteger>();
 
-		// Kein Anfangsverdacht ^^
+		// Kein Anfangsverdacht ^^ (no initial suspicion: all prisoners start neutral)
 		for (Class<? extends Prisoner> first : strategies) {
 			for (Class<? extends Prisoner> second : strategies) {
 				Prisoner p1 = first.newInstance();
 				Prisoner p2 = second.newInstance();
 				Game game = new Game(new Pair<Prisoner>(p1, p2));
-				for (int i = 0; i < 1000; i++) {
+				for (int i = 0; i < ROUNDS; i++) {
 					Round round = game.deal();
-					
+
 					String key = p1.getClass().getSimpleName() + " vs " +p2.getClass().getSimpleName();
 					int val1 = round.getSentence(p1).months();
-					
+
 					record(sentences, key, val1 );
 				}
 			}
@@ -53,9 +93,20 @@ public class BenchmarkTest {
 
 	}
 
+	/**
+	 * Accumulates the given months into the total recorded for the given
+	 * matchup key, creating the total on first occurrence.
+	 *
+	 * @param sentences
+	 *            the accumulated totals per matchup
+	 * @param key
+	 *            the matchup, e.g. {@code "TitForTatPrisoner vs PavlovPrisoner"}
+	 * @param addValue
+	 *            the months served in the current round
+	 */
 	protected static void record(Map<Object, AtomicInteger> sentences, String key, int addValue) {
 		if (!sentences.containsKey(key))
-			sentences.put(key, new AtomicInteger());		
+			sentences.put(key, new AtomicInteger());
 		sentences.get(key).addAndGet(addValue);
 	}
 

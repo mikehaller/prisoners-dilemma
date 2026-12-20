@@ -4,8 +4,20 @@ import static org.junit.Assert.assertEquals;
 
 import org.junit.Test;
 
+/**
+ * Tests for the game rules and basic strategy behaviour.
+ *
+ * @author Mike Haller
+ */
 public class PrisonersDilemmaTest {
 
+	/**
+	 * Verifies that an {@link AlwaysCooperatePrisoner} cooperates in every
+	 * round, regardless of context.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
 	@Test
 	public void testAlwaysCooperatePrisoners() throws Exception {
 		Prisoner p = new AlwaysCooperatePrisoner();
@@ -14,6 +26,13 @@ public class PrisonersDilemmaTest {
 		}
 	}
 
+	/**
+	 * Verifies the first rule with the cooperator in the first position:
+	 * the silent one serves the full charge, the betrayer goes free.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
 	@Test
 	public void testFirstRuleCooperator() throws Exception {
 		Prisoner first = new AlwaysCooperatePrisoner();
@@ -28,6 +47,13 @@ public class PrisonersDilemmaTest {
 		assertEquals(Game.FREE, round.getSentence(second));
 	}
 
+	/**
+	 * Verifies the first rule with the defector in the first position:
+	 * the betrayer goes free, the silent one serves the full charge.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
 	@Test
 	public void testFirstRuleDefector() throws Exception {
 		Prisoner first = new AlwaysDefectPrisoner();
@@ -42,6 +68,13 @@ public class PrisonersDilemmaTest {
 		assertEquals(Game.FULL_CHARGE, round.getSentence(second));
 	}
 
+	/**
+	 * Verifies the second rule: if both prisoners stay silent, both receive
+	 * the minor charge of one month.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
 	@Test
 	public void testSecondRule() throws Exception {
 		Prisoner cooperator1 = new AlwaysCooperatePrisoner();
@@ -54,6 +87,13 @@ public class PrisonersDilemmaTest {
 		assertEquals(Game.MINOR_CHARGE, round.getSentence(cooperator2));
 	}
 
+	/**
+	 * Verifies the third rule: if both prisoners rat each other out, both
+	 * receive the three-month sentence.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
 	@Test
 	public void testThirdRule() throws Exception {
 		Prisoner defector1 = new AlwaysDefectPrisoner();

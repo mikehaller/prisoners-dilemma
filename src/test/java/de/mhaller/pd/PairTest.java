@@ -7,8 +7,20 @@ import java.util.NoSuchElementException;
 
 import org.junit.Test;
 
+/**
+ * Tests for {@link Pair}, especially its iteration contract.
+ *
+ * @author Mike Haller
+ */
 public class PairTest {
 
+	/**
+	 * Verifies that the iterator yields the elements in insertion order
+	 * exactly once and then throws {@link NoSuchElementException}.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
 	@Test
 	public void testIterable() throws Exception {
 		Object o1 = new Object();
