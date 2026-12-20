@@ -27,9 +27,10 @@ public class PrisonersDilemmaTest {
 	}
 
 	/**
-	 * Verifies that a {@link SpitePrisoner} defects unless the opponent
-	 * recently cooperated: it starts defensively, cooperates only in
-	 * response to the opponent's cooperation and forgives immediately.
+	 * Verifies the new {@link SpitePrisoner} semantics: cooperative opening,
+	 * defection while the opponent's recent answers are all defections,
+	 * forgiveness as soon as a cooperation appears within the window, and
+	 * the window sliding forwards.
 	 *
 	 * @throws Exception
 	 *             unexpected
@@ -38,19 +39,58 @@ public class PrisonersDilemmaTest {
 	public void testSpitePrisoner() throws Exception {
 		Prisoner p = new SpitePrisoner();
 
-		// No history yet: no recent cooperation, so it defects.
+		// Cooperative opening: no history yet.
+		assertEquals(Answer.Cooperate, p.choice());
+
+		// Opponent defects: Spite retaliates.
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
 		assertEquals(Answer.Defect, p.choice());
 
-		// The opponent cooperates: Spite forgives and cooperates.
+		// A cooperation inside the window earns forgiveness.
 		p.tellOpponentsResult(Answer.Cooperate);
 		assertEquals(Answer.Cooperate, p.choice());
 
-		// The opponent defects again: Spite defects until it sees
-		// cooperation again.
+		// The cooperation must not stay in the window forever: three more
+		// defections push it out and Spite returns to defecting.
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+	}
+
+	/**
+	 * Verifies that a {@link SpitePrisoner} with a window of one behaves
+	 * like a pure last-move mirror with a cooperative opening.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testSpitePrisonerWindowOne() throws Exception {
+		Prisoner p = new SpitePrisoner(1);
+
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
 		p.tellOpponentsResult(Answer.Defect);
 		assertEquals(Answer.Defect, p.choice());
 		p.tellOpponentsResult(Answer.Cooperate);
 		assertEquals(Answer.Cooperate, p.choice());
+	}
+
+	/**
+	 * Verifies that a non-positive window is rejected.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test(expected = IllegalArgumentException.class)
+	public void testSpitePrisonerInvalidWindow() throws Exception {
+		new SpitePrisoner(0);
 	}
 
 	/**

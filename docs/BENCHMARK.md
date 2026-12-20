@@ -37,41 +37,45 @@ Average months per matchup across all 12 opponents (seed 42):
 
 | Rank | Strategy | Avg months | Worst game |
 |---|---|---:|---:|
-| 1 | Punisher | 1,794.2 | 3,009 |
-| 2 | AlwaysDefect | 2,246.8 | 3,000 |
-| 3 | GoByMajority | 2,871.8 | 6,000 |
-| 4 | Pavlov | 2,969.9 | 7,500 |
-| 5 | TitForTat | 3,287.7 | 6,003 |
-| 6 | Prober | 3,535.6 | 5,994 |
-| 7 | PerKind | 4,089.0 | 5,997 |
-| 8 | Random | 4,090.6 | 7,581 |
-| 9 | Mistrust | 4,118.6 | 6,000 |
-| 9 | Spite | 4,118.6 | 6,000 |
-| 11 | AlwaysCooperate | 4,201.0 | 12,000 |
-| 12 | PerNasty | 4,661.8 | 9,003 |
+| 1 | Punisher | 1,627.0 | 3,009 |
+| 2 | AlwaysDefect | 2,246.5 | 3,000 |
+| 3 | GoByMajority | 2,455.1 | 6,000 |
+| 4 | Spite | 2,501.2 | 8,327 |
+| 5 | Pavlov | 2,636.0 | 7,500 |
+| 6 | TitForTat | 2,871.0 | 6,003 |
+| 7 | Prober | 3,120.3 | 5,994 |
+| 8 | PerKind | 3,701.4 | 5,997 |
+| 9 | Random | 3,857.3 | 7,581 |
+| 10 | Mistrust | 3,952.7 | 6,000 |
+| 11 | AlwaysCooperate | 4,200.1 | 12,000 |
+| 12 | PerNasty | 4,355.6 | 9,003 |
 
 ## Observations
 
-- **Punisher** is now the best average performer (1,794.2): "cooperate
-  until betrayed once, then defect forever" earns the forgiveness of the
+- **Punisher** is the best average performer (1,627.0): "cooperate until
+  betrayed once, then defect forever" earns the forgiveness of the
   reactive strategies without ever being farmed.
 - **AlwaysDefect** has the best worst case (never more than 3,000 months
   in any single game) and the second-best average — the classic
   risk-averse choice.
-- **Spite and Mistrust tie** (4,118.6, identical rows): as described in
-  the README ("defects unless opponent recently cooperated"), Spite
-  defects in the first round and afterwards mirrors the opponent's last
-  move — exactly `MistrustPrisoner`'s behavior. The two implementations
-  are behaviorally indistinguishable.
+- **Spite** (cooperative opening, forgives any cooperation within a
+  sliding window of the last 3 opponent moves, configurable) is the best
+  *reactive* strategy at rank 4 — but its worst game (8,327 against
+  AlwaysDefect after the initial cooperation) shows the price of a nice
+  opening in a hostile field.
+- Spite, Mistrust and TitForTat are now genuinely distinct strategies:
+  Spite combines a cooperative opening with a multi-move forgiveness
+  window, Mistrust opens with a defection and mirrors, and TitForTat
+  opens cooperatively and mirrors.
 - **AlwaysCooperate** is the field's punching bag: it serves the full
   12,000-month theoretical maximum against a permanent defector (its
   mirror image, AlwaysDefectPrisoner, serves 0).
 - **PerNasty** wins the single cheapest matchup (667 months vs
   GoByMajority) but is the worst strategy on average — a reminder that
   best-case rankings are meaningless without variance.
-- Mutual games among the reactive strategies (TitForTat, Pavlov, GoByMajority)
-  converge to exactly 1,000 months: both prisoners alternately exploit and
-  retaliate to a stable rhythm.
+- Mutual games among the reactive strategies (TitForTat, Pavlov,
+  GoByMajority) converge to exactly 1,000 months: both prisoners
+  alternately exploit and retaliate to a stable rhythm.
 - The benchmark only records the *first* prisoner's sentence; because
   every ordered pair (A,B) and (B,A) is played, the summary table above
   fairly aggregates both perspectives.
@@ -83,16 +87,19 @@ Average months per matchup across all 12 opponents (seed 42):
 | AlwaysDefectPrisoner | AlwaysCooperatePrisoner |
 | ProberPrisoner | AlwaysCooperatePrisoner |
 | PerKindPrisoner | AlwaysCooperatePrisoner |
+| PerKindPrisoner | SpitePrisoner |
 | RandomPrisoner | AlwaysCooperatePrisoner |
 | PerNastyPrisoner | GoByMajorityPrisoner |
+| PerNastyPrisoner | SpitePrisoner |
 | PerNastyPrisoner | AlwaysCooperatePrisoner |
 | MistrustPrisoner | AlwaysCooperatePrisoner |
-| SpitePrisoner | AlwaysCooperatePrisoner |
 | AlwaysDefectPrisoner | PerNastyPrisoner |
 | TitForTatPrisoner | PavlovPrisoner |
+| PunisherPrisoner | SpitePrisoner |
 | GoByMajorityPrisoner | PunisherPrisoner |
 | GoByMajorityPrisoner | GoByMajorityPrisoner |
 | PavlovPrisoner | GoByMajorityPrisoner |
+| SpitePrisoner | PavlovPrisoner |
 | PunisherPrisoner | TitForTatPrisoner |
 | TitForTatPrisoner | AlwaysCooperatePrisoner |
 | PavlovPrisoner | PunisherPrisoner |
@@ -103,23 +110,36 @@ Average months per matchup across all 12 opponents (seed 42):
 | GoByMajorityPrisoner | TitForTatPrisoner |
 | GoByMajorityPrisoner | AlwaysCooperatePrisoner |
 | AlwaysCooperatePrisoner | PavlovPrisoner |
+| SpitePrisoner | TitForTatPrisoner |
+| SpitePrisoner | AlwaysCooperatePrisoner |
+| PavlovPrisoner | SpitePrisoner |
+| GoByMajorityPrisoner | SpitePrisoner |
+| SpitePrisoner | PunisherPrisoner |
 | PunisherPrisoner | PavlovPrisoner |
 | PavlovPrisoner | PavlovPrisoner |
 | GoByMajorityPrisoner | PavlovPrisoner |
 | PunisherPrisoner | AlwaysCooperatePrisoner |
+| TitForTatPrisoner | SpitePrisoner |
 | TitForTatPrisoner | GoByMajorityPrisoner |
+| SpitePrisoner | SpitePrisoner |
 | AlwaysCooperatePrisoner | AlwaysCooperatePrisoner |
 | TitForTatPrisoner | TitForTatPrisoner |
 | AlwaysCooperatePrisoner | GoByMajorityPrisoner |
+| AlwaysCooperatePrisoner | SpitePrisoner |
 | AlwaysCooperatePrisoner | PunisherPrisoner |
+| SpitePrisoner | GoByMajorityPrisoner |
 | PunisherPrisoner | PunisherPrisoner |
 | PunisherPrisoner | GoByMajorityPrisoner |
 | ProberPrisoner | PavlovPrisoner |
 | ProberPrisoner | ProberPrisoner |
+| MistrustPrisoner | SpitePrisoner |
 | PunisherPrisoner | PerNastyPrisoner |
 | AlwaysCooperatePrisoner | MistrustPrisoner |
-| AlwaysCooperatePrisoner | SpitePrisoner |
+| ProberPrisoner | SpitePrisoner |
 | PavlovPrisoner | ProberPrisoner |
+| SpitePrisoner | MistrustPrisoner |
+| SpitePrisoner | ProberPrisoner |
+| RandomPrisoner | SpitePrisoner |
 | PerKindPrisoner | PavlovPrisoner |
 | AlwaysDefectPrisoner | RandomPrisoner |
 | PunisherPrisoner | RandomPrisoner |
@@ -136,25 +156,20 @@ Average months per matchup across all 12 opponents (seed 42):
 | AlwaysDefectPrisoner | TitForTatPrisoner |
 | AlwaysDefectPrisoner | ProberPrisoner |
 | AlwaysDefectPrisoner | GoByMajorityPrisoner |
-| AlwaysDefectPrisoner | PunisherPrisoner |
-| SpitePrisoner | MistrustPrisoner |
-| AlwaysDefectPrisoner | AlwaysDefectPrisoner |
-| SpitePrisoner | AlwaysDefectPrisoner |
-| AlwaysDefectPrisoner | MistrustPrisoner |
-| SpitePrisoner | SpitePrisoner |
-| MistrustPrisoner | MistrustPrisoner |
 | AlwaysDefectPrisoner | SpitePrisoner |
+| AlwaysDefectPrisoner | PunisherPrisoner |
+| AlwaysDefectPrisoner | AlwaysDefectPrisoner |
+| AlwaysDefectPrisoner | MistrustPrisoner |
+| MistrustPrisoner | MistrustPrisoner |
 | MistrustPrisoner | AlwaysDefectPrisoner |
-| MistrustPrisoner | SpitePrisoner |
 | ProberPrisoner | GoByMajorityPrisoner |
-| PunisherPrisoner | SpitePrisoner |
 | PunisherPrisoner | ProberPrisoner |
 | PunisherPrisoner | MistrustPrisoner |
 | ProberPrisoner | PunisherPrisoner |
-| SpitePrisoner | PunisherPrisoner |
 | GoByMajorityPrisoner | ProberPrisoner |
 | MistrustPrisoner | PunisherPrisoner |
 | GoByMajorityPrisoner | AlwaysDefectPrisoner |
+| SpitePrisoner | AlwaysDefectPrisoner |
 | PunisherPrisoner | AlwaysDefectPrisoner |
 | ProberPrisoner | AlwaysDefectPrisoner |
 | TitForTatPrisoner | AlwaysDefectPrisoner |
@@ -166,18 +181,15 @@ Average months per matchup across all 12 opponents (seed 42):
 | ProberPrisoner | RandomPrisoner |
 | MistrustPrisoner | RandomPrisoner |
 | RandomPrisoner | MistrustPrisoner |
-| SpitePrisoner | RandomPrisoner |
-| RandomPrisoner | SpitePrisoner |
 | TitForTatPrisoner | RandomPrisoner |
 | RandomPrisoner | PavlovPrisoner |
 | ProberPrisoner | PerNastyPrisoner |
-| SpitePrisoner | PerNastyPrisoner |
 | MistrustPrisoner | PerNastyPrisoner |
 | TitForTatPrisoner | PerNastyPrisoner |
 | PerNastyPrisoner | TitForTatPrisoner |
-| PerNastyPrisoner | SpitePrisoner |
 | PerNastyPrisoner | MistrustPrisoner |
 | PerNastyPrisoner | ProberPrisoner |
+| SpitePrisoner | PerNastyPrisoner |
 | GoByMajorityPrisoner | PerNastyPrisoner |
 | AlwaysCooperatePrisoner | PerNastyPrisoner |
 | PerNastyPrisoner | RandomPrisoner |
@@ -185,40 +197,32 @@ Average months per matchup across all 12 opponents (seed 42):
 | PerNastyPrisoner | PavlovPrisoner |
 | PerKindPrisoner | ProberPrisoner |
 | MistrustPrisoner | PavlovPrisoner |
-| SpitePrisoner | PavlovPrisoner |
 | PerKindPrisoner | TitForTatPrisoner |
 | PerKindPrisoner | MistrustPrisoner |
-| PerKindPrisoner | SpitePrisoner |
 | MistrustPrisoner | PerKindPrisoner |
-| SpitePrisoner | PerKindPrisoner |
 | ProberPrisoner | PerKindPrisoner |
 | TitForTatPrisoner | PerKindPrisoner |
-| PavlovPrisoner | SpitePrisoner |
 | PavlovPrisoner | MistrustPrisoner |
 | RandomPrisoner | PerKindPrisoner |
 | PavlovPrisoner | PerKindPrisoner |
+| SpitePrisoner | RandomPrisoner |
 | ProberPrisoner | TitForTatPrisoner |
 | ProberPrisoner | MistrustPrisoner |
 | MistrustPrisoner | ProberPrisoner |
 | PerKindPrisoner | GoByMajorityPrisoner |
-| SpitePrisoner | ProberPrisoner |
 | PerKindPrisoner | PunisherPrisoner |
-| ProberPrisoner | SpitePrisoner |
 | PerKindPrisoner | AlwaysDefectPrisoner |
 | TitForTatPrisoner | MistrustPrisoner |
 | MistrustPrisoner | TitForTatPrisoner |
-| SpitePrisoner | TitForTatPrisoner |
-| GoByMajorityPrisoner | SpitePrisoner |
 | GoByMajorityPrisoner | MistrustPrisoner |
-| TitForTatPrisoner | SpitePrisoner |
 | MistrustPrisoner | GoByMajorityPrisoner |
-| SpitePrisoner | GoByMajorityPrisoner |
 | TitForTatPrisoner | ProberPrisoner |
 | AlwaysCooperatePrisoner | RandomPrisoner |
 | PavlovPrisoner | AlwaysDefectPrisoner |
 | RandomPrisoner | PunisherPrisoner |
 | RandomPrisoner | AlwaysDefectPrisoner |
 | PerNastyPrisoner | PerKindPrisoner |
+| SpitePrisoner | PerKindPrisoner |
 | AlwaysCooperatePrisoner | PerKindPrisoner |
 | PerNastyPrisoner | PunisherPrisoner |
 | PerNastyPrisoner | AlwaysDefectPrisoner |
