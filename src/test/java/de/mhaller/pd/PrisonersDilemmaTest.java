@@ -27,6 +27,31 @@ public class PrisonersDilemmaTest {
 	}
 
 	/**
+	 * Verifies that a {@link PunisherPrisoner} cooperates until the opponent
+	 * betrays it once, and defects for the rest of the game afterwards.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testPunisherPrisoner() throws Exception {
+		Prisoner p = new PunisherPrisoner();
+
+		// Cooperates as long as the opponent never betrays.
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+
+		// The opponent betrays: from now on this prisoner defects forever.
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Defect, p.choice());
+	}
+
+	/**
 	 * Verifies the first rule with the cooperator in the first position:
 	 * the silent one serves the full charge, the betrayer goes free.
 	 *

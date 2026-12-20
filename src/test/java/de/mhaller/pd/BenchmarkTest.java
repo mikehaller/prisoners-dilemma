@@ -29,8 +29,13 @@ import java.util.concurrent.atomic.AtomicInteger;
  *
  * <p>
  * Pass {@code -Dpd.seed=<long>} to make {@link RandomPrisoner} — and hence
- * the whole benchmark — deterministic. See {@code docs/BENCHMARK.md} for
- * documented results.
+ * the whole benchmark — deterministic.
+ * </p>
+ *
+ * <p>
+ * Strategies in this run: AlwaysCooperate, AlwaysDefect, Random, TitForTat,
+ * Mistrust, Spite, Pavlov, Prober, PerKind, PerNasty, GoByMajority and
+ * Punisher. See {@code docs/BENCHMARK.md} for documented results.
  * </p>
  *
  * @author Mike Haller
@@ -63,8 +68,7 @@ public class BenchmarkTest {
 		strategies.add(PerKindPrisoner.class);
 		strategies.add(PerNastyPrisoner.class);
 		strategies.add(GoByMajorityPrisoner.class);
-
-//		strategies.add(PunisherPrisoner.class);
+		strategies.add(PunisherPrisoner.class);
 
 		Map<Object, AtomicInteger> sentences = new HashMap<Object, AtomicInteger>();
 
