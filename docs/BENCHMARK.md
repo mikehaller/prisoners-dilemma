@@ -27,7 +27,7 @@ The command reference is [cli.md](cli.md).
 
   ```sh
   mvn package
-  java -jar target/prisoners-dilemma-0.1.0.jar benchmark --seed 42
+  java -jar target/prisoners-dilemma-0.2.0.jar benchmark --seed 42
   ```
 
 ## Strategies in this run (37)

@@ -21,7 +21,7 @@ mvn verify     # tests + checkstyle + everything CI enforces
 Run the CLI after packaging:
 
 ```sh
-java -jar target/prisoners-dilemma-0.1.0.jar --help
+java -jar target/prisoners-dilemma-0.2.0.jar --help
 ```
 
 ## Linting

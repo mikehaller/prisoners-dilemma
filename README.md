@@ -1,6 +1,7 @@
-> **Archive notice:** This project is an archive of experiments from 20+ years
-> ago. It is not a mature project, is not maintained, and is provided as-is
-> for historical reference.
+> **Historical note:** This project grew out of game-theory experiments
+> from 20+ years ago and is published as-is, in the hope that it is
+> still useful for learning and research. Contributions and new
+> strategies are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 # Prisoner's Dilemma
 
@@ -76,7 +77,7 @@ The command line application is `de.mhaller.pd.cli.Cli`; after
 `mvn package` the built jar is executable:
 
 ```sh
-java -jar target/prisoners-dilemma-0.1.0.jar --help
+java -jar target/prisoners-dilemma-0.2.0.jar --help
 ```
 
 Global options `-h`/`--help`, `-v`/`--verbose` and `--version` are
@@ -87,13 +88,13 @@ be changed with `--seed`. Three commands are available:
 ```sh
 # round-robin benchmark: every strategy vs. every other strategy,
 # 1,000 rounds per matchup (see docs/BENCHMARK.md)
-java -jar target/prisoners-dilemma-0.1.0.jar benchmark --rounds 1000
+java -jar target/prisoners-dilemma-0.2.0.jar benchmark --rounds 1000
 
 # group-based tournament (see docs/tournament.md)
-java -jar target/prisoners-dilemma-0.1.0.jar tournament --preset demo
+java -jar target/prisoners-dilemma-0.2.0.jar tournament --preset demo
 
 # head-to-head duel of two strategies, verbose round transcript
-java -jar target/prisoners-dilemma-0.1.0.jar -v simulate TitForTat Pavlov --rounds 100
+java -jar target/prisoners-dilemma-0.2.0.jar -v simulate TitForTat Pavlov --rounds 100
 ```
 
 Each command has its own options (`<command> --help`); the full
@@ -119,11 +120,11 @@ alongside classic strategies):
 
 ```sh
 # demo lineup with all modifiers active
-java -jar target/prisoners-dilemma-0.1.0.jar tournament --preset demo \
+java -jar target/prisoners-dilemma-0.2.0.jar tournament --preset demo \
      --noise 0.05 --endgame --elimination --exclusion
 
 # kinship lineup, no modifiers (rule 2.1 default configuration)
-java -jar target/prisoners-dilemma-0.1.0.jar tournament --preset kinship
+java -jar target/prisoners-dilemma-0.2.0.jar tournament --preset kinship
 ```
 
 The kinship preset runs without modifiers by default: fixed

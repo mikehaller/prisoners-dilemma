@@ -14,7 +14,7 @@ answers:
 - **Defect** — rat out your partner and testify against them.
 
 The prosecutor's rules (implemented in
-[`Round.calculateSentences()`](../../src/main/java/de/mhaller/pd/Round.java))
+[`Round.calculateSentences()`](../src/main/java/de/mhaller/pd/Round.java))
 are:
 
 1. **Both stay silent.** The evidence is weak, so both receive only a
@@ -41,7 +41,7 @@ symmetric two-player game.
 ## Implementation
 
 The numbers are constants of
-[`Game`](../../src/main/java/de/mhaller/pd/Game.java):
+[`Game`](../src/main/java/de/mhaller/pd/Game.java):
 
 | Constant | Value | Applied when |
 |---|---:|---|
@@ -53,7 +53,7 @@ The numbers are constants of
 Each round, `Round.calculateSentences()` applies exactly one of the
 three rules (`firstRule` for the asymmetric case,
 `secondRuleBothSilent`, `thirdRule`) and stores the resulting
-[`Sentence`](../../src/main/java/de/mhaller/pd/Sentence.java) objects
+[`Sentence`](../src/main/java/de/mhaller/pd/Sentence.java) objects
 per prisoner; the benchmark and tournaments accumulate these months
 over 1,000 or 200 rounds respectively.
 
@@ -78,7 +78,7 @@ matrix becomes the familiar point scale:
 | S | cooperate vs. defect | 12 | −12 | 0 |
 
 The *tournament points* column is the scale used by the group
-tournament harness ([`Payoffs`](../../src/test/java/de/mhaller/pd/tournament/Payoffs.java)),
+tournament harness ([`Payoffs`](../src/main/java/de/mhaller/pd/tournament/Payoffs.java)),
 which prefers "higher is better" and maps the same ordering onto
 T = 5, R = 3, P = 1, S = 0. All three representations describe the
 identical game.

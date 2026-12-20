@@ -12,7 +12,7 @@ After `mvn package` the built jar is executable (the manifest
 declares `de.mhaller.pd.cli.Cli` as the main class):
 
 ```sh
-java -jar target/prisoners-dilemma-0.1.0.jar <command> [options]
+java -jar target/prisoners-dilemma-0.2.0.jar <command> [options]
 ```text
 
 From a development checkout the classes can be run directly, too:
@@ -26,12 +26,13 @@ Every invocation prints the application name and version as its first
 line, for example:
 
 ```text
-prisoners-dilemma 0.1.0
+prisoners-dilemma 0.2.0
 ```
 
-The version is taken from the jar manifest (`Implementation-Version`,
-set by the build) and falls back to the constant `0.1.0` when the
-classes run outside the jar.
+The version is the Maven project version: the jar manifest carries it
+as `Implementation-Version`, and a filtered resource
+(`pd-version.properties`) carries it for classpath runs as well, so
+the banner always matches the build that produced it.
 
 ## Global Options
 
@@ -91,7 +92,7 @@ The first line reports the configuration; then one line per matchup
 `StrategyA vs StrategyB<tab><tab>=> months`:
 
 ```text
-prisoners-dilemma 0.1.0
+prisoners-dilemma 0.2.0
 benchmark: 37 strategies, 20 rounds per matchup, seed 42
 AlwaysDefectPrisoner vs UpsetPrisoner		=> 0
 AlwaysDefectPrisoner vs AlwaysCooperatePrisoner		=> 0
@@ -159,7 +160,7 @@ the end: the final group standings (rule 6.2), the individual podium
 (rule 6.3), the tournament winner and the noise log (rule 9.3):
 
 ```text
-prisoners-dilemma 0.1.0
+prisoners-dilemma 0.2.0
 tournament: preset kinship, 20 iterations, noise 0.00, seed 42
 Tournament with 6 groups, 5 rounds, 20 iterations.
 
@@ -204,7 +205,7 @@ Two summary lines (total months and average per round) and the winner,
 or `winner: tie` on equal totals:
 
 ```text
-prisoners-dilemma 0.1.0
+prisoners-dilemma 0.2.0
 TitForTatPrisoner: 45 months (3.8 avg over 12 rounds)
 AlwaysDefectPrisoner: 33 months (2.8 avg over 12 rounds)
 winner: AlwaysDefectPrisoner
@@ -225,11 +226,11 @@ round   2: TitForTatPrisoner Defect, AlwaysDefectPrisoner Defect | months: TitFo
 
 ```sh
 # the classic: TitForTat against an exploiter
-java -jar target/prisoners-dilemma-0.1.0.jar simulate TitForTat AlwaysDefect --rounds 200
+java -jar target/prisoners-dilemma-0.2.0.jar simulate TitForTat AlwaysDefect --rounds 200
 
 # Southampton strategies recognising each other across groups is a
 # tournament question, but a duel shows the handshake behaviour:
-java -jar target/prisoners-dilemma-0.1.0.jar -v simulate Southampton Handshake --rounds 20
+java -jar target/prisoners-dilemma-0.2.0.jar -v simulate Southampton Handshake --rounds 20
 ```text
 
 ## Reproducibility

@@ -2,1377 +2,1378 @@
 
 Complete results of the strategy benchmark: seed 42, 1,000 rounds per
 matchup, every ordered pair of the 37 benchmarked strategies (1,369
-matchups). For methodology and the per-strategy summary see
+matchups), sorted ascending by months (lower is better). For
+methodology and the per-strategy summary see
 [BENCHMARK.md](BENCHMARK.md).
 
 | Matchup | Months (1,000 rounds, first prisoner) |
 |---|---:|
-| AlwaysDefectPrisoner | UpsetPrisoner |
-| AlwaysDefectPrisoner | AlwaysCooperatePrisoner |
-| Fortress3Prisoner | AlwaysCooperatePrisoner |
-| HandshakePrisoner | AlwaysCooperatePrisoner |
-| UpsetPrisoner | AlwaysCooperatePrisoner |
-| CollectiveStrategyPrisoner | AlwaysCooperatePrisoner |
-| Fortress4Prisoner | AlwaysCooperatePrisoner |
-| ProberPrisoner | AlwaysCooperatePrisoner |
-| SouthamptonPrisoner | AlwaysCooperatePrisoner |
-| Fortress3Prisoner | UpsetPrisoner |
-| HandshakePrisoner | UpsetPrisoner |
-| ProberPrisoner | UpsetPrisoner |
-| Fortress4Prisoner | UpsetPrisoner |
-| AdaptivePrisoner | AlwaysCooperatePrisoner |
-| SouthamptonPrisoner | UpsetPrisoner |
-| PunisherPrisoner | UpsetPrisoner |
-| APavlovPrisoner | AdaptivePrisoner |
-| PunisherPrisoner | AdaptivePrisoner |
-| PavlovPrisoner | AdaptivePrisoner |
-| TasakiPrisoner | UpsetPrisoner |
-| TasakiPrisoner | AdaptivePrisoner |
-| APavlovPrisoner | UpsetPrisoner |
-| AdaptivePrisoner | UpsetPrisoner |
-| OmegaTitForTatPrisoner | UpsetPrisoner |
-| OmegaTitForTatPrisoner | AdaptivePrisoner |
-| PerKindPrisoner | AlwaysCooperatePrisoner |
-| PerKindPrisoner | SpitePrisoner |
-| RandomPrisoner | AlwaysCooperatePrisoner |
-| PerNastyPrisoner | SpitePrisoner |
-| PerNastyPrisoner | AdaptiveTitForTatPrisoner |
-| PerNastyPrisoner | TwoTitsForTatPrisoner |
-| PerNastyPrisoner | AlwaysCooperatePrisoner |
-| PerNastyPrisoner | GoByMajorityPrisoner |
-| PerNastyPrisoner | HardGoByMajorityPrisoner |
-| PerNastyPrisoner | HardMajorityPrisoner |
-| RtftPrisoner | TwoTitsForTatPrisoner |
-| RtftPrisoner | SpitePrisoner |
-| RtftPrisoner | AlwaysCooperatePrisoner |
-| RtftPrisoner | GoByMajorityPrisoner |
-| RtftPrisoner | HardMajorityPrisoner |
-| RtftPrisoner | AdaptiveTitForTatPrisoner |
-| JossPrisoner | SpitePrisoner |
-| RemorsefulProberPrisoner | AlwaysCooperatePrisoner |
-| JossPrisoner | AlwaysCooperatePrisoner |
-| RemorsefulProberPrisoner | AdaptiveTitForTatPrisoner |
-| JossPrisoner | AdaptiveTitForTatPrisoner |
-| JossPrisoner | GoByMajorityPrisoner |
-| RemorsefulProberPrisoner | GoByMajorityPrisoner |
-| RemorsefulProberPrisoner | SpitePrisoner |
-| RemorsefulProberPrisoner | TwoTitsForTatPrisoner |
-| JossPrisoner | TwoTitsForTatPrisoner |
-| MistrustPrisoner | TwoTitsForTatPrisoner |
-| AlwaysDefectPrisoner | PerNastyPrisoner |
-| HardMajorityPrisoner | AlwaysCooperatePrisoner |
-| MistrustPrisoner | AlwaysCooperatePrisoner |
-| HardMajorityPrisoner | TwoTitsForTatPrisoner |
-| GradualTitForTatPrisoner | TitForTatPrisoner |
-| GenerousTitForTatPrisoner | AdaptiveTitForTatPrisoner |
-| FirmButFairPrisoner | APavlovPrisoner |
-| TasakiPrisoner | HardTitForTatPrisoner |
-| TitForTatPrisoner | APavlovPrisoner |
-| HardGoByMajorityPrisoner | FirmButFairPrisoner |
-| HardTitForTatPrisoner | AlwaysCooperatePrisoner |
-| TasakiPrisoner | GoByMajorityPrisoner |
-| GradualTitForTatPrisoner | TwoTitsForTatPrisoner |
-| FirmButFairPrisoner | LimitedGrudgePrisoner |
-| APavlovPrisoner | PavlovPrisoner |
-| TtftPrisoner | PavlovPrisoner |
-| PunisherPrisoner | TwoTitsForTatPrisoner |
-| PavlovPrisoner | OmegaTitForTatPrisoner |
-| GenerousTitForTatPrisoner | TitForTatPrisoner |
-| SoftGrudgerPrisoner | HardTitForTatPrisoner |
-| SpitePrisoner | TasakiPrisoner |
-| SpitePrisoner | GradualTitForTatPrisoner |
-| SoftGrudgerPrisoner | OmegaTitForTatPrisoner |
-| GenerousTitForTatPrisoner | TwoTitsForTatPrisoner |
-| TitForTatPrisoner | TwoTitsForTatPrisoner |
-| TtftPrisoner | TwoTitsForTatPrisoner |
-| TasakiPrisoner | SoftGrudgerPrisoner |
-| HardTitForTatPrisoner | ContriteTitForTatPrisoner |
-| LimitedGrudgePrisoner | SpitePrisoner |
-| ContriteTitForTatPrisoner | SoftGrudgerPrisoner |
-| HardTitForTatPrisoner | HardGoByMajorityPrisoner |
-| AdaptiveTitForTatPrisoner | APavlovPrisoner |
-| HardGoByMajorityPrisoner | PavlovPrisoner |
-| ContriteTitForTatPrisoner | TwoTitsForTatPrisoner |
-| GoByMajorityPrisoner | PavlovPrisoner |
-| GradualTitForTatPrisoner | GenerousTitForTatPrisoner |
-| TitForTatPrisoner | SpitePrisoner |
-| HardGoByMajorityPrisoner | TitForTatPrisoner |
-| TwoTitsForTatPrisoner | SpitePrisoner |
-| CollectiveStrategyPrisoner | PerNastyPrisoner |
-| GenerousTitForTatPrisoner | HardGoByMajorityPrisoner |
-| OmegaTitForTatPrisoner | TwoTitsForTatPrisoner |
-| AlwaysCooperatePrisoner | SoftGrudgerPrisoner |
-| OmegaTitForTatPrisoner | AdaptiveTitForTatPrisoner |
-| ContriteTitForTatPrisoner | OmegaTitForTatPrisoner |
-| HardTitForTatPrisoner | TasakiPrisoner |
-| TitForTatPrisoner | SoftGrudgerPrisoner |
-| SoftGrudgerPrisoner | GradualTitForTatPrisoner |
-| TtftPrisoner | SpitePrisoner |
-| GoByMajorityPrisoner | SoftGrudgerPrisoner |
-| AdaptiveTitForTatPrisoner | FirmButFairPrisoner |
-| TitForTatPrisoner | FirmButFairPrisoner |
-| ContriteTitForTatPrisoner | AdaptiveTitForTatPrisoner |
-| TtftPrisoner | APavlovPrisoner |
-| AdaptiveTitForTatPrisoner | GoByMajorityPrisoner |
-| SoftGrudgerPrisoner | TwoTitsForTatPrisoner |
-| LimitedGrudgePrisoner | GenerousTitForTatPrisoner |
-| TwoTitsForTatPrisoner | ContriteTitForTatPrisoner |
-| FirmButFairPrisoner | FirmButFairPrisoner |
-| HardGoByMajorityPrisoner | PunisherPrisoner |
-| GradualTitForTatPrisoner | HardTitForTatPrisoner |
-| PunisherPrisoner | SpitePrisoner |
-| GradualTitForTatPrisoner | OmegaTitForTatPrisoner |
-| TwoTitsForTatPrisoner | FirmButFairPrisoner |
-| TasakiPrisoner | TwoTitsForTatPrisoner |
-| APavlovPrisoner | GradualTitForTatPrisoner |
-| GoByMajorityPrisoner | HardGoByMajorityPrisoner |
-| PunisherPrisoner | GradualTitForTatPrisoner |
-| PunisherPrisoner | TitForTatPrisoner |
-| PunisherPrisoner | GenerousTitForTatPrisoner |
-| OmegaTitForTatPrisoner | HardGoByMajorityPrisoner |
-| SoftGrudgerPrisoner | AlwaysCooperatePrisoner |
-| TitForTatPrisoner | HardTitForTatPrisoner |
-| PunisherPrisoner | HardTitForTatPrisoner |
-| ContriteTitForTatPrisoner | GenerousTitForTatPrisoner |
-| HardTitForTatPrisoner | SpitePrisoner |
-| HardGoByMajorityPrisoner | LimitedGrudgePrisoner |
-| AdaptiveTitForTatPrisoner | SpitePrisoner |
-| AdaptiveTitForTatPrisoner | PavlovPrisoner |
-| APavlovPrisoner | APavlovPrisoner |
-| FirmButFairPrisoner | GoByMajorityPrisoner |
-| AdaptiveTitForTatPrisoner | HardGoByMajorityPrisoner |
-| PavlovPrisoner | SpitePrisoner |
-| SpitePrisoner | LimitedGrudgePrisoner |
-| GenerousTitForTatPrisoner | GenerousTitForTatPrisoner |
-| LimitedGrudgePrisoner | GoByMajorityPrisoner |
-| TasakiPrisoner | PavlovPrisoner |
-| TtftPrisoner | ContriteTitForTatPrisoner |
-| HardTitForTatPrisoner | PavlovPrisoner |
-| TasakiPrisoner | LimitedGrudgePrisoner |
-| GradualTitForTatPrisoner | HardGoByMajorityPrisoner |
-| PavlovPrisoner | GenerousTitForTatPrisoner |
-| FirmButFairPrisoner | HardGoByMajorityPrisoner |
-| PavlovPrisoner | PavlovPrisoner |
-| SoftGrudgerPrisoner | LimitedGrudgePrisoner |
-| SoftGrudgerPrisoner | GenerousTitForTatPrisoner |
-| TtftPrisoner | TitForTatPrisoner |
-| SoftGrudgerPrisoner | GoByMajorityPrisoner |
-| APavlovPrisoner | AlwaysCooperatePrisoner |
-| GoByMajorityPrisoner | ContriteTitForTatPrisoner |
-| AlwaysCooperatePrisoner | GenerousTitForTatPrisoner |
-| SpitePrisoner | FirmButFairPrisoner |
-| GenerousTitForTatPrisoner | APavlovPrisoner |
-| AlwaysCooperatePrisoner | SpitePrisoner |
-| GoByMajorityPrisoner | TasakiPrisoner |
-| LimitedGrudgePrisoner | HardTitForTatPrisoner |
-| AlwaysCooperatePrisoner | PunisherPrisoner |
-| GenerousTitForTatPrisoner | PavlovPrisoner |
-| HardGoByMajorityPrisoner | GenerousTitForTatPrisoner |
-| PunisherPrisoner | AdaptiveTitForTatPrisoner |
-| PavlovPrisoner | ContriteTitForTatPrisoner |
-| LimitedGrudgePrisoner | TitForTatPrisoner |
-| SpitePrisoner | SoftGrudgerPrisoner |
-| TwoTitsForTatPrisoner | GoByMajorityPrisoner |
-| TitForTatPrisoner | HardGoByMajorityPrisoner |
-| GoByMajorityPrisoner | TtftPrisoner |
-| SoftGrudgerPrisoner | AdaptiveTitForTatPrisoner |
-| GoByMajorityPrisoner | LimitedGrudgePrisoner |
-| OmegaTitForTatPrisoner | PunisherPrisoner |
-| Fortress4Prisoner | PerNastyPrisoner |
-| GoByMajorityPrisoner | AdaptiveTitForTatPrisoner |
-| PunisherPrisoner | TtftPrisoner |
-| GenerousTitForTatPrisoner | SoftGrudgerPrisoner |
-| TwoTitsForTatPrisoner | APavlovPrisoner |
-| AdaptiveTitForTatPrisoner | AlwaysCooperatePrisoner |
-| GoByMajorityPrisoner | TwoTitsForTatPrisoner |
-| HardGoByMajorityPrisoner | OmegaTitForTatPrisoner |
-| TasakiPrisoner | TtftPrisoner |
-| HardGoByMajorityPrisoner | GradualTitForTatPrisoner |
-| TitForTatPrisoner | LimitedGrudgePrisoner |
-| SoftGrudgerPrisoner | PavlovPrisoner |
-| OmegaTitForTatPrisoner | GoByMajorityPrisoner |
-| TasakiPrisoner | FirmButFairPrisoner |
-| TtftPrisoner | GradualTitForTatPrisoner |
-| PavlovPrisoner | TitForTatPrisoner |
-| ContriteTitForTatPrisoner | FirmButFairPrisoner |
-| GradualTitForTatPrisoner | SoftGrudgerPrisoner |
-| TwoTitsForTatPrisoner | PunisherPrisoner |
-| LimitedGrudgePrisoner | AlwaysCooperatePrisoner |
-| LimitedGrudgePrisoner | HardGoByMajorityPrisoner |
-| TasakiPrisoner | AlwaysCooperatePrisoner |
-| GradualTitForTatPrisoner | LimitedGrudgePrisoner |
-| TitForTatPrisoner | AdaptiveTitForTatPrisoner |
-| HardGoByMajorityPrisoner | TasakiPrisoner |
-| PavlovPrisoner | HardTitForTatPrisoner |
-| APavlovPrisoner | FirmButFairPrisoner |
-| OmegaTitForTatPrisoner | SoftGrudgerPrisoner |
-| GoByMajorityPrisoner | FirmButFairPrisoner |
-| GradualTitForTatPrisoner | PavlovPrisoner |
-| PunisherPrisoner | LimitedGrudgePrisoner |
-| TasakiPrisoner | AdaptiveTitForTatPrisoner |
-| TtftPrisoner | TasakiPrisoner |
-| AlwaysCooperatePrisoner | GradualTitForTatPrisoner |
-| AlwaysCooperatePrisoner | OmegaTitForTatPrisoner |
-| APavlovPrisoner | OmegaTitForTatPrisoner |
-| TtftPrisoner | TtftPrisoner |
-| TwoTitsForTatPrisoner | LimitedGrudgePrisoner |
-| GradualTitForTatPrisoner | AdaptiveTitForTatPrisoner |
-| LimitedGrudgePrisoner | TtftPrisoner |
-| SoftGrudgerPrisoner | FirmButFairPrisoner |
-| TasakiPrisoner | GenerousTitForTatPrisoner |
-| PavlovPrisoner | HardGoByMajorityPrisoner |
-| TasakiPrisoner | ContriteTitForTatPrisoner |
-| APavlovPrisoner | PunisherPrisoner |
-| TwoTitsForTatPrisoner | PavlovPrisoner |
-| ContriteTitForTatPrisoner | PavlovPrisoner |
-| LimitedGrudgePrisoner | TwoTitsForTatPrisoner |
-| HardGoByMajorityPrisoner | APavlovPrisoner |
-| GenerousTitForTatPrisoner | OmegaTitForTatPrisoner |
-| TwoTitsForTatPrisoner | OmegaTitForTatPrisoner |
-| ContriteTitForTatPrisoner | GoByMajorityPrisoner |
-| SpitePrisoner | PavlovPrisoner |
-| FirmButFairPrisoner | TitForTatPrisoner |
-| GradualTitForTatPrisoner | TtftPrisoner |
-| OmegaTitForTatPrisoner | OmegaTitForTatPrisoner |
-| TtftPrisoner | PunisherPrisoner |
-| TtftPrisoner | AlwaysCooperatePrisoner |
-| AlwaysCooperatePrisoner | FirmButFairPrisoner |
-| TitForTatPrisoner | PunisherPrisoner |
-| GoByMajorityPrisoner | TitForTatPrisoner |
-| SoftGrudgerPrisoner | TasakiPrisoner |
-| AdaptiveTitForTatPrisoner | ContriteTitForTatPrisoner |
-| GenerousTitForTatPrisoner | TasakiPrisoner |
-| PavlovPrisoner | LimitedGrudgePrisoner |
-| ContriteTitForTatPrisoner | TtftPrisoner |
-| GoByMajorityPrisoner | SpitePrisoner |
-| TasakiPrisoner | GradualTitForTatPrisoner |
-| APavlovPrisoner | TtftPrisoner |
-| ContriteTitForTatPrisoner | APavlovPrisoner |
-| PavlovPrisoner | TtftPrisoner |
-| LimitedGrudgePrisoner | LimitedGrudgePrisoner |
-| PunisherPrisoner | AlwaysCooperatePrisoner |
-| TitForTatPrisoner | ContriteTitForTatPrisoner |
-| LimitedGrudgePrisoner | FirmButFairPrisoner |
-| HardTitForTatPrisoner | APavlovPrisoner |
-| HardGoByMajorityPrisoner | TtftPrisoner |
-| GenerousTitForTatPrisoner | SpitePrisoner |
-| AdaptiveTitForTatPrisoner | AdaptiveTitForTatPrisoner |
-| TtftPrisoner | HardTitForTatPrisoner |
-| TwoTitsForTatPrisoner | AlwaysCooperatePrisoner |
-| TasakiPrisoner | TitForTatPrisoner |
-| ContriteTitForTatPrisoner | HardGoByMajorityPrisoner |
-| FirmButFairPrisoner | HardTitForTatPrisoner |
-| HardGoByMajorityPrisoner | SoftGrudgerPrisoner |
-| TwoTitsForTatPrisoner | HardGoByMajorityPrisoner |
-| TitForTatPrisoner | GenerousTitForTatPrisoner |
-| PunisherPrisoner | GoByMajorityPrisoner |
-| TasakiPrisoner | OmegaTitForTatPrisoner |
-| GenerousTitForTatPrisoner | HardTitForTatPrisoner |
-| GradualTitForTatPrisoner | APavlovPrisoner |
-| TitForTatPrisoner | PavlovPrisoner |
-| SpitePrisoner | HardGoByMajorityPrisoner |
-| AdaptiveTitForTatPrisoner | GenerousTitForTatPrisoner |
-| OmegaTitForTatPrisoner | TasakiPrisoner |
-| TasakiPrisoner | SpitePrisoner |
-| OmegaTitForTatPrisoner | FirmButFairPrisoner |
-| SoftGrudgerPrisoner | HardGoByMajorityPrisoner |
-| PavlovPrisoner | AlwaysCooperatePrisoner |
-| SoftGrudgerPrisoner | ContriteTitForTatPrisoner |
-| TwoTitsForTatPrisoner | TtftPrisoner |
-| HardTitForTatPrisoner | GenerousTitForTatPrisoner |
-| AlwaysCooperatePrisoner | TwoTitsForTatPrisoner |
-| HardGoByMajorityPrisoner | SpitePrisoner |
-| PunisherPrisoner | APavlovPrisoner |
-| GradualTitForTatPrisoner | TasakiPrisoner |
-| PavlovPrisoner | SoftGrudgerPrisoner |
-| SpitePrisoner | PunisherPrisoner |
-| HardTitForTatPrisoner | TitForTatPrisoner |
-| HardTitForTatPrisoner | GradualTitForTatPrisoner |
-| OmegaTitForTatPrisoner | AlwaysCooperatePrisoner |
-| HardTitForTatPrisoner | FirmButFairPrisoner |
-| APavlovPrisoner | HardTitForTatPrisoner |
-| FirmButFairPrisoner | TasakiPrisoner |
-| OmegaTitForTatPrisoner | TtftPrisoner |
-| LimitedGrudgePrisoner | OmegaTitForTatPrisoner |
-| TtftPrisoner | GenerousTitForTatPrisoner |
-| FirmButFairPrisoner | AdaptiveTitForTatPrisoner |
-| APavlovPrisoner | GenerousTitForTatPrisoner |
-| FirmButFairPrisoner | AlwaysCooperatePrisoner |
-| TwoTitsForTatPrisoner | TitForTatPrisoner |
-| ContriteTitForTatPrisoner | ContriteTitForTatPrisoner |
-| AdaptiveTitForTatPrisoner | HardTitForTatPrisoner |
-| OmegaTitForTatPrisoner | APavlovPrisoner |
-| TitForTatPrisoner | TitForTatPrisoner |
-| TwoTitsForTatPrisoner | TwoTitsForTatPrisoner |
-| GradualTitForTatPrisoner | SpitePrisoner |
-| HardTitForTatPrisoner | TwoTitsForTatPrisoner |
-| PunisherPrisoner | HardGoByMajorityPrisoner |
-| TitForTatPrisoner | OmegaTitForTatPrisoner |
-| GoByMajorityPrisoner | OmegaTitForTatPrisoner |
-| PunisherPrisoner | SoftGrudgerPrisoner |
-| HardTitForTatPrisoner | SoftGrudgerPrisoner |
-| GenerousTitForTatPrisoner | GradualTitForTatPrisoner |
-| TwoTitsForTatPrisoner | HardTitForTatPrisoner |
-| LimitedGrudgePrisoner | TasakiPrisoner |
-| SoftGrudgerPrisoner | SoftGrudgerPrisoner |
-| PavlovPrisoner | TwoTitsForTatPrisoner |
-| HardGoByMajorityPrisoner | AlwaysCooperatePrisoner |
-| TtftPrisoner | OmegaTitForTatPrisoner |
-| OmegaTitForTatPrisoner | LimitedGrudgePrisoner |
-| TitForTatPrisoner | GradualTitForTatPrisoner |
-| APavlovPrisoner | HardGoByMajorityPrisoner |
-| PavlovPrisoner | FirmButFairPrisoner |
-| OmegaTitForTatPrisoner | GradualTitForTatPrisoner |
-| GoByMajorityPrisoner | PunisherPrisoner |
-| GenerousTitForTatPrisoner | PunisherPrisoner |
-| FirmButFairPrisoner | PavlovPrisoner |
-| HardTitForTatPrisoner | HardTitForTatPrisoner |
-| AdaptiveTitForTatPrisoner | GradualTitForTatPrisoner |
-| GenerousTitForTatPrisoner | AlwaysCooperatePrisoner |
-| AlwaysCooperatePrisoner | ContriteTitForTatPrisoner |
-| GenerousTitForTatPrisoner | TtftPrisoner |
-| GradualTitForTatPrisoner | GradualTitForTatPrisoner |
-| AlwaysCooperatePrisoner | TtftPrisoner |
-| TtftPrisoner | SoftGrudgerPrisoner |
-| APavlovPrisoner | LimitedGrudgePrisoner |
-| GenerousTitForTatPrisoner | ContriteTitForTatPrisoner |
-| GoByMajorityPrisoner | GradualTitForTatPrisoner |
-| AlwaysCooperatePrisoner | PavlovPrisoner |
-| ContriteTitForTatPrisoner | SpitePrisoner |
-| PavlovPrisoner | AdaptiveTitForTatPrisoner |
-| OmegaTitForTatPrisoner | ContriteTitForTatPrisoner |
-| TasakiPrisoner | PunisherPrisoner |
-| GradualTitForTatPrisoner | ContriteTitForTatPrisoner |
-| PunisherPrisoner | OmegaTitForTatPrisoner |
-| FirmButFairPrisoner | TtftPrisoner |
-| HardGoByMajorityPrisoner | AdaptiveTitForTatPrisoner |
-| OmegaTitForTatPrisoner | PavlovPrisoner |
-| SoftGrudgerPrisoner | SpitePrisoner |
-| SpitePrisoner | TwoTitsForTatPrisoner |
-| PunisherPrisoner | PavlovPrisoner |
-| AdaptiveTitForTatPrisoner | TwoTitsForTatPrisoner |
-| ContriteTitForTatPrisoner | TasakiPrisoner |
-| SoftGrudgerPrisoner | TtftPrisoner |
-| AdaptiveTitForTatPrisoner | TitForTatPrisoner |
-| FirmButFairPrisoner | TwoTitsForTatPrisoner |
-| FirmButFairPrisoner | SoftGrudgerPrisoner |
-| GradualTitForTatPrisoner | AlwaysCooperatePrisoner |
-| AdaptiveTitForTatPrisoner | TtftPrisoner |
-| TwoTitsForTatPrisoner | AdaptiveTitForTatPrisoner |
-| HardGoByMajorityPrisoner | GoByMajorityPrisoner |
-| AlwaysCooperatePrisoner | APavlovPrisoner |
-| GoByMajorityPrisoner | GenerousTitForTatPrisoner |
-| FirmButFairPrisoner | OmegaTitForTatPrisoner |
-| PunisherPrisoner | ContriteTitForTatPrisoner |
-| FirmButFairPrisoner | GradualTitForTatPrisoner |
-| APavlovPrisoner | TwoTitsForTatPrisoner |
-| GenerousTitForTatPrisoner | LimitedGrudgePrisoner |
-| TtftPrisoner | GoByMajorityPrisoner |
-| HandshakePrisoner | PerNastyPrisoner |
-| TtftPrisoner | LimitedGrudgePrisoner |
-| HardTitForTatPrisoner | OmegaTitForTatPrisoner |
-| TwoTitsForTatPrisoner | TasakiPrisoner |
-| LimitedGrudgePrisoner | AdaptiveTitForTatPrisoner |
-| SpitePrisoner | APavlovPrisoner |
-| HardGoByMajorityPrisoner | ContriteTitForTatPrisoner |
-| HardGoByMajorityPrisoner | TwoTitsForTatPrisoner |
-| TwoTitsForTatPrisoner | GenerousTitForTatPrisoner |
-| AdaptiveTitForTatPrisoner | OmegaTitForTatPrisoner |
-| OmegaTitForTatPrisoner | GenerousTitForTatPrisoner |
-| APavlovPrisoner | SpitePrisoner |
-| OmegaTitForTatPrisoner | TitForTatPrisoner |
-| HardGoByMajorityPrisoner | HardTitForTatPrisoner |
-| APavlovPrisoner | AdaptiveTitForTatPrisoner |
-| SoftGrudgerPrisoner | PunisherPrisoner |
-| GoByMajorityPrisoner | GoByMajorityPrisoner |
-| PavlovPrisoner | TasakiPrisoner |
-| HardGoByMajorityPrisoner | HardGoByMajorityPrisoner |
-| TitForTatPrisoner | AlwaysCooperatePrisoner |
-| TtftPrisoner | HardGoByMajorityPrisoner |
-| PavlovPrisoner | PunisherPrisoner |
-| AdaptiveTitForTatPrisoner | LimitedGrudgePrisoner |
-| SpitePrisoner | ContriteTitForTatPrisoner |
-| AlwaysCooperatePrisoner | TitForTatPrisoner |
-| OmegaTitForTatPrisoner | HardTitForTatPrisoner |
-| GoByMajorityPrisoner | AlwaysCooperatePrisoner |
-| LimitedGrudgePrisoner | PunisherPrisoner |
-| LimitedGrudgePrisoner | PavlovPrisoner |
-| AlwaysCooperatePrisoner | AdaptiveTitForTatPrisoner |
-| TwoTitsForTatPrisoner | SoftGrudgerPrisoner |
-| HardTitForTatPrisoner | LimitedGrudgePrisoner |
-| SpitePrisoner | TitForTatPrisoner |
-| HardTitForTatPrisoner | GoByMajorityPrisoner |
-| LimitedGrudgePrisoner | ContriteTitForTatPrisoner |
-| LimitedGrudgePrisoner | GradualTitForTatPrisoner |
-| APavlovPrisoner | TitForTatPrisoner |
-| SpitePrisoner | HardTitForTatPrisoner |
-| GenerousTitForTatPrisoner | GoByMajorityPrisoner |
-| TtftPrisoner | FirmButFairPrisoner |
-| PavlovPrisoner | GradualTitForTatPrisoner |
-| SpitePrisoner | SpitePrisoner |
-| PunisherPrisoner | FirmButFairPrisoner |
-| APavlovPrisoner | ContriteTitForTatPrisoner |
-| APavlovPrisoner | SoftGrudgerPrisoner |
-| AdaptiveTitForTatPrisoner | SoftGrudgerPrisoner |
-| GradualTitForTatPrisoner | GoByMajorityPrisoner |
-| AlwaysCooperatePrisoner | HardTitForTatPrisoner |
-| SpitePrisoner | GoByMajorityPrisoner |
-| ContriteTitForTatPrisoner | HardTitForTatPrisoner |
-| AlwaysCooperatePrisoner | HardGoByMajorityPrisoner |
-| PunisherPrisoner | PunisherPrisoner |
-| TtftPrisoner | AdaptiveTitForTatPrisoner |
-| ContriteTitForTatPrisoner | LimitedGrudgePrisoner |
-| AlwaysCooperatePrisoner | LimitedGrudgePrisoner |
-| SoftGrudgerPrisoner | TitForTatPrisoner |
-| ContriteTitForTatPrisoner | PunisherPrisoner |
-| HardTitForTatPrisoner | PunisherPrisoner |
-| HardTitForTatPrisoner | TtftPrisoner |
-| PavlovPrisoner | GoByMajorityPrisoner |
-| ContriteTitForTatPrisoner | AlwaysCooperatePrisoner |
-| GoByMajorityPrisoner | APavlovPrisoner |
-| FirmButFairPrisoner | ContriteTitForTatPrisoner |
-| PunisherPrisoner | TasakiPrisoner |
-| ContriteTitForTatPrisoner | TitForTatPrisoner |
-| GradualTitForTatPrisoner | PunisherPrisoner |
-| TasakiPrisoner | HardGoByMajorityPrisoner |
-| TasakiPrisoner | APavlovPrisoner |
-| SpitePrisoner | AlwaysCooperatePrisoner |
-| SpitePrisoner | GenerousTitForTatPrisoner |
-| PavlovPrisoner | APavlovPrisoner |
-| TitForTatPrisoner | GoByMajorityPrisoner |
-| SpitePrisoner | AdaptiveTitForTatPrisoner |
-| APavlovPrisoner | TasakiPrisoner |
-| AlwaysCooperatePrisoner | AlwaysCooperatePrisoner |
-| GradualTitForTatPrisoner | FirmButFairPrisoner |
-| GenerousTitForTatPrisoner | FirmButFairPrisoner |
-| FirmButFairPrisoner | GenerousTitForTatPrisoner |
-| ContriteTitForTatPrisoner | GradualTitForTatPrisoner |
-| SoftGrudgerPrisoner | APavlovPrisoner |
-| LimitedGrudgePrisoner | APavlovPrisoner |
-| TitForTatPrisoner | TtftPrisoner |
-| AlwaysCooperatePrisoner | GoByMajorityPrisoner |
-| GoByMajorityPrisoner | HardTitForTatPrisoner |
-| AdaptiveTitForTatPrisoner | TasakiPrisoner |
-| AlwaysCooperatePrisoner | TasakiPrisoner |
-| OmegaTitForTatPrisoner | SpitePrisoner |
-| TitForTatPrisoner | TasakiPrisoner |
-| LimitedGrudgePrisoner | SoftGrudgerPrisoner |
-| APavlovPrisoner | GoByMajorityPrisoner |
-| FirmButFairPrisoner | SpitePrisoner |
-| FirmButFairPrisoner | PunisherPrisoner |
-| SpitePrisoner | OmegaTitForTatPrisoner |
-| HardTitForTatPrisoner | AdaptiveTitForTatPrisoner |
-| TwoTitsForTatPrisoner | GradualTitForTatPrisoner |
-| SpitePrisoner | TtftPrisoner |
-| TasakiPrisoner | TasakiPrisoner |
-| AdaptiveTitForTatPrisoner | PunisherPrisoner |
-| ProberPrisoner | OmegaTitForTatPrisoner |
-| ProberPrisoner | FirmButFairPrisoner |
-| ProberPrisoner | PavlovPrisoner |
-| HandshakePrisoner | HandshakePrisoner |
-| ProberPrisoner | ProberPrisoner |
-| Fortress3Prisoner | ProberPrisoner |
-| Fortress3Prisoner | Fortress3Prisoner |
-| ProberPrisoner | Fortress3Prisoner |
-| Fortress4Prisoner | Fortress4Prisoner |
-| Fortress3Prisoner | PerNastyPrisoner |
-| ProberPrisoner | TwoTitsForTatPrisoner |
-| HardMajorityPrisoner | ContriteTitForTatPrisoner |
-| MistrustPrisoner | GradualTitForTatPrisoner |
-| MistrustPrisoner | ContriteTitForTatPrisoner |
-| SouthamptonPrisoner | PerNastyPrisoner |
-| HardMajorityPrisoner | SpitePrisoner |
-| HardMajorityPrisoner | GradualTitForTatPrisoner |
-| MistrustPrisoner | SpitePrisoner |
-| HardTitForTatPrisoner | PerNastyPrisoner |
-| LimitedGrudgePrisoner | PerNastyPrisoner |
-| PunisherPrisoner | PerNastyPrisoner |
-| ProberPrisoner | SpitePrisoner |
-| AlwaysCooperatePrisoner | HardMajorityPrisoner |
-| TwoTitsForTatPrisoner | MistrustPrisoner |
-| ProberPrisoner | ContriteTitForTatPrisoner |
-| TwoTitsForTatPrisoner | HardMajorityPrisoner |
-| AlwaysCooperatePrisoner | MistrustPrisoner |
-| ProberPrisoner | GenerousTitForTatPrisoner |
-| ProberPrisoner | GradualTitForTatPrisoner |
-| OmegaTitForTatPrisoner | ProberPrisoner |
-| FirmButFairPrisoner | ProberPrisoner |
-| PavlovPrisoner | ProberPrisoner |
-| MistrustPrisoner | SoftGrudgerPrisoner |
-| ProberPrisoner | SoftGrudgerPrisoner |
-| HardMajorityPrisoner | GenerousTitForTatPrisoner |
-| MistrustPrisoner | GenerousTitForTatPrisoner |
-| APavlovPrisoner | PerNastyPrisoner |
-| AdaptivePrisoner | PerNastyPrisoner |
-| ContriteTitForTatPrisoner | MistrustPrisoner |
-| SpitePrisoner | MistrustPrisoner |
-| ContriteTitForTatPrisoner | HardMajorityPrisoner |
-| SpitePrisoner | HardMajorityPrisoner |
-| GradualTitForTatPrisoner | HardMajorityPrisoner |
-| GradualTitForTatPrisoner | MistrustPrisoner |
-| GradualTitForTatPrisoner | ProberPrisoner |
-| ContriteTitForTatPrisoner | ProberPrisoner |
-| GenerousTitForTatPrisoner | ProberPrisoner |
-| SpitePrisoner | ProberPrisoner |
-| CollectiveStrategyPrisoner | GenerousTitForTatPrisoner |
-| AlwaysDefectPrisoner | GenerousTitForTatPrisoner |
-| SoftGrudgerPrisoner | MistrustPrisoner |
-| SoftGrudgerPrisoner | ProberPrisoner |
-| GenerousTitForTatPrisoner | MistrustPrisoner |
-| GenerousTitForTatPrisoner | HardMajorityPrisoner |
-| TwoTitsForTatPrisoner | ProberPrisoner |
-| HandshakePrisoner | GenerousTitForTatPrisoner |
-| SouthamptonPrisoner | GenerousTitForTatPrisoner |
-| TasakiPrisoner | PerNastyPrisoner |
-| AdaptivePrisoner | GenerousTitForTatPrisoner |
-| Fortress4Prisoner | GenerousTitForTatPrisoner |
-| RemorsefulProberPrisoner | RemorsefulProberPrisoner |
-| OmegaTitForTatPrisoner | PerNastyPrisoner |
-| Fortress3Prisoner | GenerousTitForTatPrisoner |
-| RemorsefulProberPrisoner | GenerousTitForTatPrisoner |
-| JossPrisoner | GenerousTitForTatPrisoner |
-| RtftPrisoner | HardGoByMajorityPrisoner |
-| RandomPrisoner | SpitePrisoner |
-| PerKindPrisoner | PavlovPrisoner |
-| PerKindPrisoner | FirmButFairPrisoner |
-| PerKindPrisoner | UpsetPrisoner |
-| UpsetPrisoner | PavlovPrisoner |
-| UpsetPrisoner | FirmButFairPrisoner |
-| UpsetPrisoner | PerNastyPrisoner |
-| AdaptivePrisoner | FirmButFairPrisoner |
-| AlwaysDefectPrisoner | RandomPrisoner |
-| SouthamptonPrisoner | RandomPrisoner |
-| HandshakePrisoner | RandomPrisoner |
-| PunisherPrisoner | RandomPrisoner |
-| RemorsefulProberPrisoner | HardGoByMajorityPrisoner |
-| CollectiveStrategyPrisoner | PavlovPrisoner |
-| Fortress3Prisoner | OmegaTitForTatPrisoner |
-| CollectiveStrategyPrisoner | OmegaTitForTatPrisoner |
-| CollectiveStrategyPrisoner | FirmButFairPrisoner |
-| Fortress3Prisoner | PavlovPrisoner |
-| Fortress3Prisoner | FirmButFairPrisoner |
-| AlwaysDefectPrisoner | Fortress3Prisoner |
-| AlwaysDefectPrisoner | OmegaTitForTatPrisoner |
-| HardMajorityPrisoner | Fortress3Prisoner |
-| AlwaysDefectPrisoner | PavlovPrisoner |
-| AlwaysDefectPrisoner | FirmButFairPrisoner |
-| AdaptivePrisoner | RandomPrisoner |
-| Fortress4Prisoner | Fortress3Prisoner |
-| SouthamptonPrisoner | FirmButFairPrisoner |
-| SouthamptonPrisoner | OmegaTitForTatPrisoner |
-| HardMajorityPrisoner | PavlovPrisoner |
-| Fortress4Prisoner | OmegaTitForTatPrisoner |
-| HardTitForTatPrisoner | Fortress3Prisoner |
-| Fortress4Prisoner | PavlovPrisoner |
-| HandshakePrisoner | PavlovPrisoner |
-| HandshakePrisoner | OmegaTitForTatPrisoner |
-| LimitedGrudgePrisoner | Fortress3Prisoner |
-| PunisherPrisoner | Fortress3Prisoner |
-| CollectiveStrategyPrisoner | Fortress3Prisoner |
-| HandshakePrisoner | FirmButFairPrisoner |
-| Fortress4Prisoner | FirmButFairPrisoner |
-| SouthamptonPrisoner | PavlovPrisoner |
-| HandshakePrisoner | Fortress3Prisoner |
-| APavlovPrisoner | RandomPrisoner |
-| SouthamptonPrisoner | Fortress3Prisoner |
-| TasakiPrisoner | RandomPrisoner |
-| GoByMajorityPrisoner | Fortress3Prisoner |
-| TtftPrisoner | Fortress3Prisoner |
-| APavlovPrisoner | Fortress3Prisoner |
-| TasakiPrisoner | Fortress3Prisoner |
-| AdaptivePrisoner | Fortress3Prisoner |
-| UpsetPrisoner | GenerousTitForTatPrisoner |
-| RemorsefulProberPrisoner | ContriteTitForTatPrisoner |
-| RtftPrisoner | GenerousTitForTatPrisoner |
-| AdaptivePrisoner | AdaptivePrisoner |
-| PerNastyPrisoner | PerNastyPrisoner |
-| OmegaTitForTatPrisoner | RandomPrisoner |
-| JossPrisoner | HardGoByMajorityPrisoner |
-| RandomPrisoner | GenerousTitForTatPrisoner |
-| JossPrisoner | SoftGrudgerPrisoner |
-| Fortress4Prisoner | RandomPrisoner |
-| RemorsefulProberPrisoner | SoftGrudgerPrisoner |
-| GoByMajorityPrisoner | JossPrisoner |
-| AdaptiveTitForTatPrisoner | RemorsefulProberPrisoner |
-| SpitePrisoner | JossPrisoner |
-| AlwaysCooperatePrisoner | RemorsefulProberPrisoner |
-| SpitePrisoner | RemorsefulProberPrisoner |
-| AlwaysCooperatePrisoner | JossPrisoner |
-| AdaptiveTitForTatPrisoner | JossPrisoner |
-| GoByMajorityPrisoner | RemorsefulProberPrisoner |
-| HardTitForTatPrisoner | AdaptivePrisoner |
-| LimitedGrudgePrisoner | AdaptivePrisoner |
-| SoftGrudgerPrisoner | AdaptivePrisoner |
-| TwoTitsForTatPrisoner | RemorsefulProberPrisoner |
-| TwoTitsForTatPrisoner | JossPrisoner |
-| HardMajorityPrisoner | AdaptivePrisoner |
-| PerNastyPrisoner | GenerousTitForTatPrisoner |
-| PerKindPrisoner | GenerousTitForTatPrisoner |
-| RandomPrisoner | RandomPrisoner |
-| RtftPrisoner | RtftPrisoner |
-| CollectiveStrategyPrisoner | SoftGrudgerPrisoner |
-| UpsetPrisoner | UpsetPrisoner |
-| AlwaysDefectPrisoner | PerKindPrisoner |
-| AlwaysDefectPrisoner | SoftGrudgerPrisoner |
-| HardMajorityPrisoner | Fortress4Prisoner |
-| AlwaysDefectPrisoner | Fortress4Prisoner |
-| HardMajorityPrisoner | PerKindPrisoner |
-| SouthamptonPrisoner | SoftGrudgerPrisoner |
-| GoByMajorityPrisoner | PerKindPrisoner |
-| PunisherPrisoner | Fortress4Prisoner |
-| PunisherPrisoner | PerKindPrisoner |
-| HandshakePrisoner | Fortress4Prisoner |
-| GoByMajorityPrisoner | Fortress4Prisoner |
-| HandshakePrisoner | SoftGrudgerPrisoner |
-| CollectiveStrategyPrisoner | Fortress4Prisoner |
-| CollectiveStrategyPrisoner | PerKindPrisoner |
-| LimitedGrudgePrisoner | PerKindPrisoner |
-| AdaptiveTitForTatPrisoner | PerKindPrisoner |
-| HardMajorityPrisoner | SoftGrudgerPrisoner |
-| HandshakePrisoner | PerKindPrisoner |
-| Fortress4Prisoner | PerKindPrisoner |
-| HardGoByMajorityPrisoner | PerKindPrisoner |
-| HardTitForTatPrisoner | PerKindPrisoner |
-| LimitedGrudgePrisoner | Fortress4Prisoner |
-| HardTitForTatPrisoner | Fortress4Prisoner |
-| SouthamptonPrisoner | PerKindPrisoner |
-| Fortress3Prisoner | PerKindPrisoner |
-| HardGoByMajorityPrisoner | Fortress4Prisoner |
-| AdaptiveTitForTatPrisoner | Fortress4Prisoner |
-| APavlovPrisoner | PerKindPrisoner |
-| SouthamptonPrisoner | Fortress4Prisoner |
-| APavlovPrisoner | Fortress4Prisoner |
-| TasakiPrisoner | Fortress4Prisoner |
-| TasakiPrisoner | PerKindPrisoner |
-| AdaptivePrisoner | PerKindPrisoner |
-| AdaptivePrisoner | Fortress4Prisoner |
-| LimitedGrudgePrisoner | RandomPrisoner |
-| HardTitForTatPrisoner | RandomPrisoner |
-| GenerousTitForTatPrisoner | RemorsefulProberPrisoner |
-| GenerousTitForTatPrisoner | JossPrisoner |
-| HardGoByMajorityPrisoner | RemorsefulProberPrisoner |
-| OmegaTitForTatPrisoner | PerKindPrisoner |
-| RandomPrisoner | TwoTitsForTatPrisoner |
-| Fortress3Prisoner | RandomPrisoner |
-| HandshakePrisoner | RtftPrisoner |
-| AlwaysDefectPrisoner | RtftPrisoner |
-| CollectiveStrategyPrisoner | RtftPrisoner |
-| APavlovPrisoner | RtftPrisoner |
-| AdaptivePrisoner | RtftPrisoner |
-| HardTitForTatPrisoner | RtftPrisoner |
-| PunisherPrisoner | RtftPrisoner |
-| HardGoByMajorityPrisoner | JossPrisoner |
-| LimitedGrudgePrisoner | RtftPrisoner |
-| SouthamptonPrisoner | RtftPrisoner |
-| TtftPrisoner | RtftPrisoner |
-| TasakiPrisoner | RtftPrisoner |
-| ContriteTitForTatPrisoner | RemorsefulProberPrisoner |
-| AdaptivePrisoner | SpitePrisoner |
-| OmegaTitForTatPrisoner | RtftPrisoner |
-| PerKindPrisoner | PerKindPrisoner |
-| SoftGrudgerPrisoner | RemorsefulProberPrisoner |
-| SoftGrudgerPrisoner | JossPrisoner |
-| AdaptivePrisoner | TwoTitsForTatPrisoner |
-| RemorsefulProberPrisoner | GradualTitForTatPrisoner |
-| JossPrisoner | AdaptivePrisoner |
-| Fortress4Prisoner | RtftPrisoner |
-| RtftPrisoner | GradualTitForTatPrisoner |
-| RtftPrisoner | ContriteTitForTatPrisoner |
-| UpsetPrisoner | SpitePrisoner |
-| SoftGrudgerPrisoner | PerNastyPrisoner |
-| SoftGrudgerPrisoner | UpsetPrisoner |
-| LimitedGrudgePrisoner | UpsetPrisoner |
-| HardTitForTatPrisoner | UpsetPrisoner |
-| GradualTitForTatPrisoner | RemorsefulProberPrisoner |
-| AdaptiveTitForTatPrisoner | Fortress3Prisoner |
-| RemorsefulProberPrisoner | AdaptivePrisoner |
-| AdaptivePrisoner | GoByMajorityPrisoner |
-| PavlovPrisoner | PerNastyPrisoner |
-| JossPrisoner | RemorsefulProberPrisoner |
-| JossPrisoner | ContriteTitForTatPrisoner |
-| JossPrisoner | GradualTitForTatPrisoner |
-| RandomPrisoner | GoByMajorityPrisoner |
-| RandomPrisoner | PerNastyPrisoner |
-| RemorsefulProberPrisoner | JossPrisoner |
-| ContriteTitForTatPrisoner | JossPrisoner |
-| GradualTitForTatPrisoner | JossPrisoner |
-| AdaptivePrisoner | AdaptiveTitForTatPrisoner |
-| JossPrisoner | JossPrisoner |
-| PunisherPrisoner | JossPrisoner |
-| TtftPrisoner | JossPrisoner |
-| RemorsefulProberPrisoner | HardTitForTatPrisoner |
-| JossPrisoner | HardTitForTatPrisoner |
-| RemorsefulProberPrisoner | TtftPrisoner |
-| HardTitForTatPrisoner | JossPrisoner |
-| HardTitForTatPrisoner | RemorsefulProberPrisoner |
-| RemorsefulProberPrisoner | PunisherPrisoner |
-| JossPrisoner | PunisherPrisoner |
-| TtftPrisoner | RemorsefulProberPrisoner |
-| LimitedGrudgePrisoner | RemorsefulProberPrisoner |
-| LimitedGrudgePrisoner | JossPrisoner |
-| PunisherPrisoner | RemorsefulProberPrisoner |
-| JossPrisoner | TtftPrisoner |
-| RemorsefulProberPrisoner | LimitedGrudgePrisoner |
-| JossPrisoner | LimitedGrudgePrisoner |
-| RemorsefulProberPrisoner | APavlovPrisoner |
-| APavlovPrisoner | JossPrisoner |
-| JossPrisoner | APavlovPrisoner |
-| APavlovPrisoner | RemorsefulProberPrisoner |
-| TtftPrisoner | AdaptivePrisoner |
-| RandomPrisoner | FirmButFairPrisoner |
-| ContriteTitForTatPrisoner | AdaptivePrisoner |
-| TitForTatPrisoner | AdaptivePrisoner |
-| AdaptivePrisoner | ContriteTitForTatPrisoner |
-| GradualTitForTatPrisoner | AdaptivePrisoner |
-| AdaptivePrisoner | TitForTatPrisoner |
-| AdaptivePrisoner | GradualTitForTatPrisoner |
-| AlwaysDefectPrisoner | AdaptivePrisoner |
-| ProberPrisoner | AdaptivePrisoner |
-| CollectiveStrategyPrisoner | AdaptivePrisoner |
-| HandshakePrisoner | AdaptivePrisoner |
-| SouthamptonPrisoner | SpitePrisoner |
-| SouthamptonPrisoner | AdaptivePrisoner |
-| AdaptivePrisoner | TtftPrisoner |
-| TasakiPrisoner | JossPrisoner |
-| JossPrisoner | TasakiPrisoner |
-| TasakiPrisoner | RemorsefulProberPrisoner |
-| RemorsefulProberPrisoner | TasakiPrisoner |
-| SouthamptonPrisoner | GoByMajorityPrisoner |
-| SouthamptonPrisoner | TwoTitsForTatPrisoner |
-| CollectiveStrategyPrisoner | SpitePrisoner |
-| HandshakePrisoner | TwoTitsForTatPrisoner |
-| CollectiveStrategyPrisoner | TwoTitsForTatPrisoner |
-| CollectiveStrategyPrisoner | GoByMajorityPrisoner |
-| AlwaysDefectPrisoner | SouthamptonPrisoner |
-| AlwaysDefectPrisoner | TwoTitsForTatPrisoner |
-| CollectiveStrategyPrisoner | TtftPrisoner |
-| CollectiveStrategyPrisoner | HardGoByMajorityPrisoner |
-| CollectiveStrategyPrisoner | ContriteTitForTatPrisoner |
-| CollectiveStrategyPrisoner | HardTitForTatPrisoner |
-| CollectiveStrategyPrisoner | TasakiPrisoner |
-| CollectiveStrategyPrisoner | LimitedGrudgePrisoner |
-| CollectiveStrategyPrisoner | PunisherPrisoner |
-| CollectiveStrategyPrisoner | AdaptiveTitForTatPrisoner |
-| CollectiveStrategyPrisoner | TitForTatPrisoner |
-| CollectiveStrategyPrisoner | RemorsefulProberPrisoner |
-| CollectiveStrategyPrisoner | GradualTitForTatPrisoner |
-| CollectiveStrategyPrisoner | APavlovPrisoner |
-| CollectiveStrategyPrisoner | JossPrisoner |
-| SouthamptonPrisoner | SouthamptonPrisoner |
-| AlwaysDefectPrisoner | TasakiPrisoner |
-| AlwaysDefectPrisoner | GradualTitForTatPrisoner |
-| HandshakePrisoner | SpitePrisoner |
-| AlwaysDefectPrisoner | TtftPrisoner |
-| AlwaysDefectPrisoner | GoByMajorityPrisoner |
-| AlwaysDefectPrisoner | SpitePrisoner |
-| AlwaysDefectPrisoner | TitForTatPrisoner |
-| AlwaysDefectPrisoner | ProberPrisoner |
-| AlwaysDefectPrisoner | JossPrisoner |
-| AlwaysDefectPrisoner | PunisherPrisoner |
-| AlwaysDefectPrisoner | HardGoByMajorityPrisoner |
-| AlwaysDefectPrisoner | LimitedGrudgePrisoner |
-| HardMajorityPrisoner | HandshakePrisoner |
-| AlwaysDefectPrisoner | CollectiveStrategyPrisoner |
-| AlwaysDefectPrisoner | ContriteTitForTatPrisoner |
-| HardMajorityPrisoner | ProberPrisoner |
-| AlwaysDefectPrisoner | RemorsefulProberPrisoner |
-| AlwaysDefectPrisoner | AdaptiveTitForTatPrisoner |
-| AlwaysDefectPrisoner | HandshakePrisoner |
-| AlwaysDefectPrisoner | HardTitForTatPrisoner |
-| AlwaysDefectPrisoner | APavlovPrisoner |
-| SouthamptonPrisoner | ContriteTitForTatPrisoner |
-| SouthamptonPrisoner | GradualTitForTatPrisoner |
-| CollectiveStrategyPrisoner | CollectiveStrategyPrisoner |
-| HandshakePrisoner | GradualTitForTatPrisoner |
-| AlwaysDefectPrisoner | HardMajorityPrisoner |
-| MistrustPrisoner | AlwaysDefectPrisoner |
-| HardMajorityPrisoner | AlwaysDefectPrisoner |
-| HandshakePrisoner | ContriteTitForTatPrisoner |
-| MistrustPrisoner | MistrustPrisoner |
-| AlwaysDefectPrisoner | AlwaysDefectPrisoner |
-| HardMajorityPrisoner | HardMajorityPrisoner |
-| MistrustPrisoner | HardMajorityPrisoner |
-| AlwaysDefectPrisoner | MistrustPrisoner |
-| HardMajorityPrisoner | MistrustPrisoner |
-| SouthamptonPrisoner | HardGoByMajorityPrisoner |
-| SouthamptonPrisoner | TasakiPrisoner |
-| SouthamptonPrisoner | AdaptiveTitForTatPrisoner |
-| SouthamptonPrisoner | JossPrisoner |
-| SouthamptonPrisoner | APavlovPrisoner |
-| Fortress4Prisoner | SpitePrisoner |
-| SouthamptonPrisoner | TitForTatPrisoner |
-| SouthamptonPrisoner | RemorsefulProberPrisoner |
-| HandshakePrisoner | TitForTatPrisoner |
-| HandshakePrisoner | APavlovPrisoner |
-| HandshakePrisoner | GoByMajorityPrisoner |
-| HandshakePrisoner | JossPrisoner |
-| HandshakePrisoner | AdaptiveTitForTatPrisoner |
-| HandshakePrisoner | RemorsefulProberPrisoner |
-| HandshakePrisoner | TasakiPrisoner |
-| HandshakePrisoner | SouthamptonPrisoner |
-| LimitedGrudgePrisoner | SouthamptonPrisoner |
-| ProberPrisoner | SouthamptonPrisoner |
-| SouthamptonPrisoner | CollectiveStrategyPrisoner |
-| TtftPrisoner | SouthamptonPrisoner |
-| SouthamptonPrisoner | LimitedGrudgePrisoner |
-| Fortress3Prisoner | SpitePrisoner |
-| PunisherPrisoner | SouthamptonPrisoner |
-| APavlovPrisoner | HardMajorityPrisoner |
-| HardTitForTatPrisoner | SouthamptonPrisoner |
-| SouthamptonPrisoner | HardTitForTatPrisoner |
-| SouthamptonPrisoner | ProberPrisoner |
-| SouthamptonPrisoner | TtftPrisoner |
-| CollectiveStrategyPrisoner | SouthamptonPrisoner |
-| SouthamptonPrisoner | PunisherPrisoner |
-| HandshakePrisoner | MistrustPrisoner |
-| HardMajorityPrisoner | TtftPrisoner |
-| LimitedGrudgePrisoner | ProberPrisoner |
-| MistrustPrisoner | HardGoByMajorityPrisoner |
-| HandshakePrisoner | ProberPrisoner |
-| PunisherPrisoner | HardMajorityPrisoner |
-| HardMajorityPrisoner | PunisherPrisoner |
-| PunisherPrisoner | HandshakePrisoner |
-| HardGoByMajorityPrisoner | HandshakePrisoner |
-| PunisherPrisoner | MistrustPrisoner |
-| LimitedGrudgePrisoner | HardMajorityPrisoner |
-| ProberPrisoner | GoByMajorityPrisoner |
-| ProberPrisoner | HandshakePrisoner |
-| HardMajorityPrisoner | HardGoByMajorityPrisoner |
-| MistrustPrisoner | HandshakePrisoner |
-| HardGoByMajorityPrisoner | MistrustPrisoner |
-| HardMajorityPrisoner | HardTitForTatPrisoner |
-| CollectiveStrategyPrisoner | ProberPrisoner |
-| CollectiveStrategyPrisoner | MistrustPrisoner |
-| MistrustPrisoner | CollectiveStrategyPrisoner |
-| HardGoByMajorityPrisoner | ProberPrisoner |
-| ProberPrisoner | HardTitForTatPrisoner |
-| TtftPrisoner | HandshakePrisoner |
-| HardTitForTatPrisoner | HandshakePrisoner |
-| MistrustPrisoner | LimitedGrudgePrisoner |
-| HandshakePrisoner | PunisherPrisoner |
-| LimitedGrudgePrisoner | HandshakePrisoner |
-| ProberPrisoner | HardGoByMajorityPrisoner |
-| ProberPrisoner | LimitedGrudgePrisoner |
-| HandshakePrisoner | HardGoByMajorityPrisoner |
-| HandshakePrisoner | TtftPrisoner |
-| TtftPrisoner | HardMajorityPrisoner |
-| HardTitForTatPrisoner | ProberPrisoner |
-| HardMajorityPrisoner | CollectiveStrategyPrisoner |
-| HandshakePrisoner | LimitedGrudgePrisoner |
-| HardGoByMajorityPrisoner | HardMajorityPrisoner |
-| HandshakePrisoner | HardTitForTatPrisoner |
-| MistrustPrisoner | HardTitForTatPrisoner |
-| TtftPrisoner | MistrustPrisoner |
-| HardTitForTatPrisoner | HardMajorityPrisoner |
-| CollectiveStrategyPrisoner | HandshakePrisoner |
-| GoByMajorityPrisoner | ProberPrisoner |
-| MistrustPrisoner | PunisherPrisoner |
-| HardTitForTatPrisoner | MistrustPrisoner |
-| LimitedGrudgePrisoner | MistrustPrisoner |
-| ProberPrisoner | AdaptiveTitForTatPrisoner |
-| MistrustPrisoner | TtftPrisoner |
-| HandshakePrisoner | CollectiveStrategyPrisoner |
-| ProberPrisoner | CollectiveStrategyPrisoner |
-| PunisherPrisoner | ProberPrisoner |
-| ProberPrisoner | PunisherPrisoner |
-| HardMajorityPrisoner | LimitedGrudgePrisoner |
-| CollectiveStrategyPrisoner | HardMajorityPrisoner |
-| AdaptiveTitForTatPrisoner | ProberPrisoner |
-| RemorsefulProberPrisoner | CollectiveStrategyPrisoner |
-| JossPrisoner | CollectiveStrategyPrisoner |
-| PunisherPrisoner | CollectiveStrategyPrisoner |
-| LimitedGrudgePrisoner | CollectiveStrategyPrisoner |
-| ContriteTitForTatPrisoner | CollectiveStrategyPrisoner |
-| GradualTitForTatPrisoner | CollectiveStrategyPrisoner |
-| AdaptiveTitForTatPrisoner | CollectiveStrategyPrisoner |
-| HardGoByMajorityPrisoner | CollectiveStrategyPrisoner |
-| APavlovPrisoner | CollectiveStrategyPrisoner |
-| TitForTatPrisoner | CollectiveStrategyPrisoner |
-| TasakiPrisoner | CollectiveStrategyPrisoner |
-| HardTitForTatPrisoner | CollectiveStrategyPrisoner |
-| TtftPrisoner | CollectiveStrategyPrisoner |
-| HardGoByMajorityPrisoner | AlwaysDefectPrisoner |
-| HandshakePrisoner | HardMajorityPrisoner |
-| TtftPrisoner | AlwaysDefectPrisoner |
-| ProberPrisoner | AlwaysDefectPrisoner |
-| GoByMajorityPrisoner | AlwaysDefectPrisoner |
-| SpitePrisoner | AlwaysDefectPrisoner |
-| RemorsefulProberPrisoner | AlwaysDefectPrisoner |
-| TitForTatPrisoner | AlwaysDefectPrisoner |
-| GradualTitForTatPrisoner | AlwaysDefectPrisoner |
-| APavlovPrisoner | AlwaysDefectPrisoner |
-| PunisherPrisoner | AlwaysDefectPrisoner |
-| HandshakePrisoner | AlwaysDefectPrisoner |
-| TasakiPrisoner | AlwaysDefectPrisoner |
-| ProberPrisoner | HardMajorityPrisoner |
-| LimitedGrudgePrisoner | AlwaysDefectPrisoner |
-| HardTitForTatPrisoner | AlwaysDefectPrisoner |
-| ContriteTitForTatPrisoner | AlwaysDefectPrisoner |
-| JossPrisoner | AlwaysDefectPrisoner |
-| AdaptiveTitForTatPrisoner | AlwaysDefectPrisoner |
-| CollectiveStrategyPrisoner | AlwaysDefectPrisoner |
-| ProberPrisoner | TtftPrisoner |
-| TtftPrisoner | ProberPrisoner |
-| MistrustPrisoner | SouthamptonPrisoner |
-| SouthamptonPrisoner | MistrustPrisoner |
-| HardMajorityPrisoner | SouthamptonPrisoner |
-| SouthamptonPrisoner | HardMajorityPrisoner |
-| TitForTatPrisoner | SouthamptonPrisoner |
-| HardGoByMajorityPrisoner | SouthamptonPrisoner |
-| AdaptiveTitForTatPrisoner | SouthamptonPrisoner |
-| APavlovPrisoner | SouthamptonPrisoner |
-| TasakiPrisoner | SouthamptonPrisoner |
-| RemorsefulProberPrisoner | SouthamptonPrisoner |
-| JossPrisoner | SouthamptonPrisoner |
-| APavlovPrisoner | HandshakePrisoner |
-| GoByMajorityPrisoner | HandshakePrisoner |
-| RemorsefulProberPrisoner | HandshakePrisoner |
-| TitForTatPrisoner | HandshakePrisoner |
-| TasakiPrisoner | HandshakePrisoner |
-| SouthamptonPrisoner | HandshakePrisoner |
-| AdaptiveTitForTatPrisoner | HandshakePrisoner |
-| JossPrisoner | HandshakePrisoner |
-| GoByMajorityPrisoner | CollectiveStrategyPrisoner |
-| APavlovPrisoner | MistrustPrisoner |
-| TwoTitsForTatPrisoner | CollectiveStrategyPrisoner |
-| MistrustPrisoner | APavlovPrisoner |
-| SouthamptonPrisoner | AlwaysDefectPrisoner |
-| TwoTitsForTatPrisoner | AlwaysDefectPrisoner |
-| HardGoByMajorityPrisoner | Fortress3Prisoner |
-| ProberPrisoner | APavlovPrisoner |
-| APavlovPrisoner | ProberPrisoner |
-| RandomPrisoner | HardMajorityPrisoner |
-| ContriteTitForTatPrisoner | SouthamptonPrisoner |
-| GradualTitForTatPrisoner | SouthamptonPrisoner |
-| GoByMajorityPrisoner | SouthamptonPrisoner |
-| TwoTitsForTatPrisoner | SouthamptonPrisoner |
-| ContriteTitForTatPrisoner | HandshakePrisoner |
-| GradualTitForTatPrisoner | HandshakePrisoner |
-| TwoTitsForTatPrisoner | HandshakePrisoner |
-| SpitePrisoner | CollectiveStrategyPrisoner |
-| ProberPrisoner | TasakiPrisoner |
-| TasakiPrisoner | ProberPrisoner |
-| SpitePrisoner | SouthamptonPrisoner |
-| AdaptivePrisoner | SouthamptonPrisoner |
-| SpitePrisoner | HandshakePrisoner |
-| AdaptivePrisoner | RemorsefulProberPrisoner |
-| TasakiPrisoner | HardMajorityPrisoner |
-| MistrustPrisoner | TasakiPrisoner |
-| HardMajorityPrisoner | TasakiPrisoner |
-| TasakiPrisoner | MistrustPrisoner |
-| AdaptivePrisoner | HandshakePrisoner |
-| AdaptivePrisoner | ProberPrisoner |
-| AdaptivePrisoner | CollectiveStrategyPrisoner |
-| JossPrisoner | OmegaTitForTatPrisoner |
-| OmegaTitForTatPrisoner | RemorsefulProberPrisoner |
-| OmegaTitForTatPrisoner | JossPrisoner |
-| RemorsefulProberPrisoner | OmegaTitForTatPrisoner |
-| HardMajorityPrisoner | APavlovPrisoner |
-| AdaptivePrisoner | AlwaysDefectPrisoner |
-| OmegaTitForTatPrisoner | MistrustPrisoner |
-| MistrustPrisoner | OmegaTitForTatPrisoner |
-| OmegaTitForTatPrisoner | HardMajorityPrisoner |
-| HardMajorityPrisoner | OmegaTitForTatPrisoner |
-| AdaptivePrisoner | MistrustPrisoner |
-| MistrustPrisoner | AdaptivePrisoner |
-| PerKindPrisoner | RandomPrisoner |
-| MistrustPrisoner | JossPrisoner |
-| JossPrisoner | ProberPrisoner |
-| ProberPrisoner | JossPrisoner |
-| JossPrisoner | MistrustPrisoner |
-| HardMajorityPrisoner | JossPrisoner |
-| JossPrisoner | HardMajorityPrisoner |
-| AdaptivePrisoner | JossPrisoner |
-| UpsetPrisoner | TwoTitsForTatPrisoner |
-| TtftPrisoner | RandomPrisoner |
-| JossPrisoner | TitForTatPrisoner |
-| TitForTatPrisoner | JossPrisoner |
-| AdaptivePrisoner | HardGoByMajorityPrisoner |
-| HardGoByMajorityPrisoner | AdaptivePrisoner |
-| RandomPrisoner | ContriteTitForTatPrisoner |
-| MistrustPrisoner | RtftPrisoner |
-| RtftPrisoner | FirmButFairPrisoner |
-| TitForTatPrisoner | RtftPrisoner |
-| RtftPrisoner | TitForTatPrisoner |
-| FirmButFairPrisoner | RtftPrisoner |
-| RtftPrisoner | MistrustPrisoner |
-| Fortress4Prisoner | TwoTitsForTatPrisoner |
-| Fortress4Prisoner | SoftGrudgerPrisoner |
-| Fortress4Prisoner | ContriteTitForTatPrisoner |
-| ContriteTitForTatPrisoner | RtftPrisoner |
-| GradualTitForTatPrisoner | RtftPrisoner |
-| RtftPrisoner | PerNastyPrisoner |
-| SoftGrudgerPrisoner | RandomPrisoner |
-| Fortress3Prisoner | TwoTitsForTatPrisoner |
-| Fortress3Prisoner | ContriteTitForTatPrisoner |
-| GenerousTitForTatPrisoner | RtftPrisoner |
-| SoftGrudgerPrisoner | Fortress3Prisoner |
-| HardGoByMajorityPrisoner | RtftPrisoner |
-| SoftGrudgerPrisoner | PerKindPrisoner |
-| PerKindPrisoner | SoftGrudgerPrisoner |
-| Fortress3Prisoner | SoftGrudgerPrisoner |
-| AdaptiveTitForTatPrisoner | RtftPrisoner |
-| HardMajorityPrisoner | RtftPrisoner |
-| TwoTitsForTatPrisoner | RtftPrisoner |
-| AlwaysCooperatePrisoner | RtftPrisoner |
-| SpitePrisoner | RtftPrisoner |
-| GoByMajorityPrisoner | RtftPrisoner |
-| TwoTitsForTatPrisoner | AdaptivePrisoner |
-| UpsetPrisoner | RandomPrisoner |
-| RandomPrisoner | GradualTitForTatPrisoner |
-| JossPrisoner | UpsetPrisoner |
-| AdaptivePrisoner | HardTitForTatPrisoner |
-| AdaptivePrisoner | LimitedGrudgePrisoner |
-| AdaptivePrisoner | SoftGrudgerPrisoner |
-| RandomPrisoner | AdaptiveTitForTatPrisoner |
-| RemorsefulProberPrisoner | UpsetPrisoner |
-| AdaptiveTitForTatPrisoner | AdaptivePrisoner |
-| ProberPrisoner | RemorsefulProberPrisoner |
-| MistrustPrisoner | RemorsefulProberPrisoner |
-| RemorsefulProberPrisoner | MistrustPrisoner |
-| RemorsefulProberPrisoner | ProberPrisoner |
-| PavlovPrisoner | RandomPrisoner |
-| PavlovPrisoner | RtftPrisoner |
-| JossPrisoner | RandomPrisoner |
-| UpsetPrisoner | RtftPrisoner |
-| RandomPrisoner | UpsetPrisoner |
-| CollectiveStrategyPrisoner | UpsetPrisoner |
-| AdaptiveTitForTatPrisoner | RandomPrisoner |
-| PerKindPrisoner | TwoTitsForTatPrisoner |
-| PerKindPrisoner | PerNastyPrisoner |
-| TtftPrisoner | PerNastyPrisoner |
-| PerKindPrisoner | ContriteTitForTatPrisoner |
-| UpsetPrisoner | TtftPrisoner |
-| GradualTitForTatPrisoner | UpsetPrisoner |
-| UpsetPrisoner | AdaptiveTitForTatPrisoner |
-| ContriteTitForTatPrisoner | UpsetPrisoner |
-| UpsetPrisoner | MistrustPrisoner |
-| TitForTatPrisoner | UpsetPrisoner |
-| UpsetPrisoner | GradualTitForTatPrisoner |
-| AdaptiveTitForTatPrisoner | UpsetPrisoner |
-| UpsetPrisoner | TitForTatPrisoner |
-| TtftPrisoner | UpsetPrisoner |
-| UpsetPrisoner | ContriteTitForTatPrisoner |
-| MistrustPrisoner | UpsetPrisoner |
-| UpsetPrisoner | CollectiveStrategyPrisoner |
-| RemorsefulProberPrisoner | PavlovPrisoner |
-| HardGoByMajorityPrisoner | RandomPrisoner |
-| RandomPrisoner | HardGoByMajorityPrisoner |
-| RtftPrisoner | RandomPrisoner |
-| RtftPrisoner | UpsetPrisoner |
-| RemorsefulProberPrisoner | RandomPrisoner |
-| PerKindPrisoner | RtftPrisoner |
-| UpsetPrisoner | RemorsefulProberPrisoner |
-| SoftGrudgerPrisoner | RtftPrisoner |
-| RandomPrisoner | TitForTatPrisoner |
-| RandomPrisoner | CollectiveStrategyPrisoner |
-| ProberPrisoner | RandomPrisoner |
-| RandomPrisoner | ProberPrisoner |
-| CollectiveStrategyPrisoner | RandomPrisoner |
-| RandomPrisoner | MistrustPrisoner |
-| MistrustPrisoner | RandomPrisoner |
-| TitForTatPrisoner | RandomPrisoner |
-| RandomPrisoner | PavlovPrisoner |
-| RemorsefulProberPrisoner | RtftPrisoner |
-| RtftPrisoner | RemorsefulProberPrisoner |
-| JossPrisoner | Fortress4Prisoner |
-| Fortress4Prisoner | RemorsefulProberPrisoner |
-| RemorsefulProberPrisoner | PerNastyPrisoner |
-| RandomPrisoner | RemorsefulProberPrisoner |
-| JossPrisoner | PerNastyPrisoner |
-| MistrustPrisoner | Fortress4Prisoner |
-| PavlovPrisoner | RemorsefulProberPrisoner |
-| Fortress4Prisoner | ProberPrisoner |
-| TtftPrisoner | Fortress4Prisoner |
-| Fortress4Prisoner | TitForTatPrisoner |
-| TitForTatPrisoner | Fortress4Prisoner |
-| Fortress4Prisoner | MistrustPrisoner |
-| Fortress4Prisoner | TtftPrisoner |
-| ProberPrisoner | Fortress4Prisoner |
-| UpsetPrisoner | JossPrisoner |
-| RandomPrisoner | RtftPrisoner |
-| RtftPrisoner | PavlovPrisoner |
-| Fortress4Prisoner | JossPrisoner |
-| RemorsefulProberPrisoner | Fortress4Prisoner |
-| RtftPrisoner | SoftGrudgerPrisoner |
-| ProberPrisoner | PerNastyPrisoner |
-| MistrustPrisoner | PerNastyPrisoner |
-| TitForTatPrisoner | PerNastyPrisoner |
-| FirmButFairPrisoner | PerNastyPrisoner |
-| PerNastyPrisoner | TitForTatPrisoner |
-| ContriteTitForTatPrisoner | PerNastyPrisoner |
-| PerNastyPrisoner | ContriteTitForTatPrisoner |
-| Fortress4Prisoner | GradualTitForTatPrisoner |
-| GradualTitForTatPrisoner | Fortress4Prisoner |
-| PerNastyPrisoner | GradualTitForTatPrisoner |
-| PerNastyPrisoner | FirmButFairPrisoner |
-| GradualTitForTatPrisoner | PerNastyPrisoner |
-| PerNastyPrisoner | MistrustPrisoner |
-| PerNastyPrisoner | ProberPrisoner |
-| GradualTitForTatPrisoner | RandomPrisoner |
-| RandomPrisoner | JossPrisoner |
-| PerNastyPrisoner | RemorsefulProberPrisoner |
-| JossPrisoner | RtftPrisoner |
-| RemorsefulProberPrisoner | FirmButFairPrisoner |
-| JossPrisoner | Fortress3Prisoner |
-| Fortress3Prisoner | RemorsefulProberPrisoner |
-| RemorsefulProberPrisoner | Fortress3Prisoner |
-| Fortress3Prisoner | RtftPrisoner |
-| MistrustPrisoner | Fortress3Prisoner |
-| TitForTatPrisoner | Fortress3Prisoner |
-| Fortress3Prisoner | TitForTatPrisoner |
-| Fortress3Prisoner | MistrustPrisoner |
-| ProberPrisoner | RtftPrisoner |
-| RtftPrisoner | ProberPrisoner |
-| RtftPrisoner | Fortress3Prisoner |
-| PerNastyPrisoner | RtftPrisoner |
-| RtftPrisoner | JossPrisoner |
-| GenerousTitForTatPrisoner | PerNastyPrisoner |
-| Fortress3Prisoner | JossPrisoner |
-| TitForTatPrisoner | RemorsefulProberPrisoner |
-| RemorsefulProberPrisoner | TitForTatPrisoner |
-| FirmButFairPrisoner | RemorsefulProberPrisoner |
-| UpsetPrisoner | GoByMajorityPrisoner |
-| UpsetPrisoner | HardMajorityPrisoner |
-| HardMajorityPrisoner | PerNastyPrisoner |
-| HardGoByMajorityPrisoner | PerNastyPrisoner |
-| AdaptiveTitForTatPrisoner | PerNastyPrisoner |
-| AlwaysCooperatePrisoner | PerNastyPrisoner |
-| GoByMajorityPrisoner | PerNastyPrisoner |
-| TwoTitsForTatPrisoner | PerNastyPrisoner |
-| SpitePrisoner | PerNastyPrisoner |
-| HardMajorityPrisoner | UpsetPrisoner |
-| GoByMajorityPrisoner | UpsetPrisoner |
-| ContriteTitForTatPrisoner | RandomPrisoner |
-| HardMajorityPrisoner | RandomPrisoner |
-| PerNastyPrisoner | JossPrisoner |
-| Fortress3Prisoner | GradualTitForTatPrisoner |
-| RandomPrisoner | SoftGrudgerPrisoner |
-| GradualTitForTatPrisoner | Fortress3Prisoner |
-| JossPrisoner | PavlovPrisoner |
-| PerKindPrisoner | RemorsefulProberPrisoner |
-| PerNastyPrisoner | RandomPrisoner |
-| GoByMajorityPrisoner | RandomPrisoner |
-| JossPrisoner | PerKindPrisoner |
-| PerNastyPrisoner | PavlovPrisoner |
-| FirmButFairPrisoner | RandomPrisoner |
-| GoByMajorityPrisoner | AdaptivePrisoner |
-| PerKindPrisoner | ProberPrisoner |
-| UpsetPrisoner | HardGoByMajorityPrisoner |
-| SpitePrisoner | AdaptivePrisoner |
-| MistrustPrisoner | PavlovPrisoner |
-| PerKindPrisoner | TitForTatPrisoner |
-| PerKindPrisoner | GradualTitForTatPrisoner |
-| PerKindPrisoner | TtftPrisoner |
-| PerKindPrisoner | MistrustPrisoner |
-| MistrustPrisoner | PerKindPrisoner |
-| ProberPrisoner | PerKindPrisoner |
-| HardGoByMajorityPrisoner | UpsetPrisoner |
-| GradualTitForTatPrisoner | PerKindPrisoner |
-| TitForTatPrisoner | PerKindPrisoner |
-| TtftPrisoner | PerKindPrisoner |
-| PavlovPrisoner | MistrustPrisoner |
-| PavlovPrisoner | JossPrisoner |
-| RemorsefulProberPrisoner | PerKindPrisoner |
-| PerKindPrisoner | JossPrisoner |
-| RtftPrisoner | PerKindPrisoner |
-| RtftPrisoner | OmegaTitForTatPrisoner |
-| RandomPrisoner | PerKindPrisoner |
-| RtftPrisoner | TasakiPrisoner |
-| RtftPrisoner | AdaptivePrisoner |
-| RtftPrisoner | TtftPrisoner |
-| RtftPrisoner | APavlovPrisoner |
-| RtftPrisoner | HardTitForTatPrisoner |
-| RtftPrisoner | PunisherPrisoner |
-| RtftPrisoner | LimitedGrudgePrisoner |
-| RtftPrisoner | SouthamptonPrisoner |
-| RtftPrisoner | CollectiveStrategyPrisoner |
-| RtftPrisoner | HandshakePrisoner |
-| RtftPrisoner | AlwaysDefectPrisoner |
-| FirmButFairPrisoner | AdaptivePrisoner |
-| PavlovPrisoner | UpsetPrisoner |
-| PerNastyPrisoner | UpsetPrisoner |
-| FirmButFairPrisoner | UpsetPrisoner |
-| UpsetPrisoner | PerKindPrisoner |
-| PavlovPrisoner | PerKindPrisoner |
-| FirmButFairPrisoner | PerKindPrisoner |
-| TwoTitsForTatPrisoner | RandomPrisoner |
-| RtftPrisoner | Fortress4Prisoner |
-| RandomPrisoner | TtftPrisoner |
-| ContriteTitForTatPrisoner | Fortress4Prisoner |
-| SoftGrudgerPrisoner | Fortress4Prisoner |
-| TwoTitsForTatPrisoner | Fortress4Prisoner |
-| JossPrisoner | FirmButFairPrisoner |
-| TwoTitsForTatPrisoner | UpsetPrisoner |
-| GenerousTitForTatPrisoner | RandomPrisoner |
-| HardMajorityPrisoner | RemorsefulProberPrisoner |
-| PerKindPrisoner | OmegaTitForTatPrisoner |
-| Fortress4Prisoner | AdaptivePrisoner |
-| PerKindPrisoner | AdaptivePrisoner |
-| SpitePrisoner | RandomPrisoner |
-| Fortress4Prisoner | TasakiPrisoner |
-| Fortress4Prisoner | APavlovPrisoner |
-| PerKindPrisoner | SouthamptonPrisoner |
-| PerKindPrisoner | Fortress3Prisoner |
-| PerKindPrisoner | TasakiPrisoner |
-| FirmButFairPrisoner | JossPrisoner |
-| ProberPrisoner | TitForTatPrisoner |
-| Fortress4Prisoner | SouthamptonPrisoner |
-| Fortress4Prisoner | AdaptiveTitForTatPrisoner |
-| Fortress4Prisoner | HardGoByMajorityPrisoner |
-| PerKindPrisoner | APavlovPrisoner |
-| SoftGrudgerPrisoner | SouthamptonPrisoner |
-| PerKindPrisoner | Fortress4Prisoner |
-| Fortress4Prisoner | HandshakePrisoner |
-| PerKindPrisoner | HandshakePrisoner |
-| Fortress4Prisoner | CollectiveStrategyPrisoner |
-| PerKindPrisoner | HardGoByMajorityPrisoner |
-| SoftGrudgerPrisoner | HandshakePrisoner |
-| PerKindPrisoner | GoByMajorityPrisoner |
-| PerKindPrisoner | CollectiveStrategyPrisoner |
-| Fortress4Prisoner | GoByMajorityPrisoner |
-| Fortress4Prisoner | HardTitForTatPrisoner |
-| PerKindPrisoner | LimitedGrudgePrisoner |
-| MistrustPrisoner | ProberPrisoner |
-| Fortress4Prisoner | PunisherPrisoner |
-| Fortress4Prisoner | LimitedGrudgePrisoner |
-| ProberPrisoner | MistrustPrisoner |
-| PerKindPrisoner | PunisherPrisoner |
-| SoftGrudgerPrisoner | HardMajorityPrisoner |
-| PerKindPrisoner | AdaptiveTitForTatPrisoner |
-| Fortress3Prisoner | HardGoByMajorityPrisoner |
-| PerKindPrisoner | HardTitForTatPrisoner |
-| SoftGrudgerPrisoner | CollectiveStrategyPrisoner |
-| Fortress4Prisoner | HardMajorityPrisoner |
-| Fortress4Prisoner | AlwaysDefectPrisoner |
-| SoftGrudgerPrisoner | AlwaysDefectPrisoner |
-| PerKindPrisoner | HardMajorityPrisoner |
-| PerKindPrisoner | AlwaysDefectPrisoner |
-| ContriteTitForTatPrisoner | Fortress3Prisoner |
-| MistrustPrisoner | AdaptiveTitForTatPrisoner |
-| AdaptiveTitForTatPrisoner | MistrustPrisoner |
-| FirmButFairPrisoner | MistrustPrisoner |
-| FirmButFairPrisoner | HardMajorityPrisoner |
-| GoByMajorityPrisoner | HardMajorityPrisoner |
-| TitForTatPrisoner | MistrustPrisoner |
-| GoByMajorityPrisoner | MistrustPrisoner |
-| TitForTatPrisoner | HardMajorityPrisoner |
-| HardMajorityPrisoner | TitForTatPrisoner |
-| HardMajorityPrisoner | GoByMajorityPrisoner |
-| MistrustPrisoner | GoByMajorityPrisoner |
-| MistrustPrisoner | TitForTatPrisoner |
-| MistrustPrisoner | FirmButFairPrisoner |
-| HardMajorityPrisoner | AdaptiveTitForTatPrisoner |
-| AdaptiveTitForTatPrisoner | HardMajorityPrisoner |
-| HardMajorityPrisoner | FirmButFairPrisoner |
-| TitForTatPrisoner | ProberPrisoner |
-| TwoTitsForTatPrisoner | Fortress3Prisoner |
-| RemorsefulProberPrisoner | HardMajorityPrisoner |
-| Fortress3Prisoner | AdaptiveTitForTatPrisoner |
-| AlwaysCooperatePrisoner | RandomPrisoner |
-| SpitePrisoner | Fortress4Prisoner |
-| RandomPrisoner | Fortress3Prisoner |
-| PerNastyPrisoner | SoftGrudgerPrisoner |
-| UpsetPrisoner | LimitedGrudgePrisoner |
-| UpsetPrisoner | HardTitForTatPrisoner |
-| UpsetPrisoner | SoftGrudgerPrisoner |
-| SpitePrisoner | UpsetPrisoner |
-| RandomPrisoner | HardTitForTatPrisoner |
-| RandomPrisoner | LimitedGrudgePrisoner |
-| AdaptivePrisoner | HardMajorityPrisoner |
-| SpitePrisoner | Fortress3Prisoner |
-| RandomPrisoner | Fortress4Prisoner |
-| GenerousTitForTatPrisoner | PerKindPrisoner |
-| RandomPrisoner | OmegaTitForTatPrisoner |
-| Fortress3Prisoner | AdaptivePrisoner |
-| GenerousTitForTatPrisoner | UpsetPrisoner |
-| Fortress3Prisoner | TasakiPrisoner |
-| Fortress3Prisoner | APavlovPrisoner |
-| Fortress3Prisoner | TtftPrisoner |
-| Fortress3Prisoner | SouthamptonPrisoner |
-| Fortress3Prisoner | Fortress4Prisoner |
-| Fortress3Prisoner | GoByMajorityPrisoner |
-| PavlovPrisoner | SouthamptonPrisoner |
-| Fortress3Prisoner | HandshakePrisoner |
-| FirmButFairPrisoner | SouthamptonPrisoner |
-| OmegaTitForTatPrisoner | SouthamptonPrisoner |
-| Fortress3Prisoner | PunisherPrisoner |
-| OmegaTitForTatPrisoner | HandshakePrisoner |
-| OmegaTitForTatPrisoner | Fortress4Prisoner |
-| FirmButFairPrisoner | HandshakePrisoner |
-| FirmButFairPrisoner | Fortress4Prisoner |
-| Fortress3Prisoner | HardTitForTatPrisoner |
-| PavlovPrisoner | HandshakePrisoner |
-| PavlovPrisoner | HardMajorityPrisoner |
-| PavlovPrisoner | Fortress4Prisoner |
-| Fortress3Prisoner | CollectiveStrategyPrisoner |
-| Fortress3Prisoner | LimitedGrudgePrisoner |
-| OmegaTitForTatPrisoner | CollectiveStrategyPrisoner |
-| FirmButFairPrisoner | Fortress3Prisoner |
-| PavlovPrisoner | Fortress3Prisoner |
-| FirmButFairPrisoner | CollectiveStrategyPrisoner |
-| PavlovPrisoner | CollectiveStrategyPrisoner |
-| OmegaTitForTatPrisoner | Fortress3Prisoner |
-| PavlovPrisoner | AlwaysDefectPrisoner |
-| Fortress3Prisoner | HardMajorityPrisoner |
-| Fortress3Prisoner | AlwaysDefectPrisoner |
-| FirmButFairPrisoner | AlwaysDefectPrisoner |
-| OmegaTitForTatPrisoner | AlwaysDefectPrisoner |
-| RandomPrisoner | APavlovPrisoner |
-| RandomPrisoner | AdaptivePrisoner |
-| RandomPrisoner | TasakiPrisoner |
-| RandomPrisoner | SouthamptonPrisoner |
-| RandomPrisoner | PunisherPrisoner |
-| RandomPrisoner | HandshakePrisoner |
-| RandomPrisoner | AlwaysDefectPrisoner |
-| PerNastyPrisoner | TtftPrisoner |
-| ContriteTitForTatPrisoner | PerKindPrisoner |
-| PerNastyPrisoner | PerKindPrisoner |
-| TwoTitsForTatPrisoner | PerKindPrisoner |
-| SpitePrisoner | PerKindPrisoner |
-| AlwaysCooperatePrisoner | PerKindPrisoner |
-| GenerousTitForTatPrisoner | Fortress3Prisoner |
-| GenerousTitForTatPrisoner | AdaptivePrisoner |
-| PerNastyPrisoner | OmegaTitForTatPrisoner |
-| GenerousTitForTatPrisoner | Fortress4Prisoner |
-| PerNastyPrisoner | TasakiPrisoner |
-| GenerousTitForTatPrisoner | SouthamptonPrisoner |
-| GenerousTitForTatPrisoner | CollectiveStrategyPrisoner |
-| GenerousTitForTatPrisoner | AlwaysDefectPrisoner |
-| GenerousTitForTatPrisoner | HandshakePrisoner |
-| PerNastyPrisoner | AdaptivePrisoner |
-| PerNastyPrisoner | APavlovPrisoner |
-| PerNastyPrisoner | LimitedGrudgePrisoner |
-| PerNastyPrisoner | HardTitForTatPrisoner |
-| PerNastyPrisoner | PunisherPrisoner |
-| PerNastyPrisoner | SouthamptonPrisoner |
-| PerNastyPrisoner | HandshakePrisoner |
-| PerNastyPrisoner | Fortress4Prisoner |
-| PerNastyPrisoner | CollectiveStrategyPrisoner |
-| PerNastyPrisoner | Fortress3Prisoner |
-| PerNastyPrisoner | AlwaysDefectPrisoner |
-| AdaptivePrisoner | OmegaTitForTatPrisoner |
-| UpsetPrisoner | OmegaTitForTatPrisoner |
-| AdaptivePrisoner | TasakiPrisoner |
-| AdaptivePrisoner | PavlovPrisoner |
-| AdaptivePrisoner | PunisherPrisoner |
-| AdaptivePrisoner | APavlovPrisoner |
-| UpsetPrisoner | APavlovPrisoner |
-| UpsetPrisoner | TasakiPrisoner |
-| UpsetPrisoner | AdaptivePrisoner |
-| AlwaysCooperatePrisoner | AdaptivePrisoner |
-| UpsetPrisoner | SouthamptonPrisoner |
-| UpsetPrisoner | PunisherPrisoner |
-| AlwaysCooperatePrisoner | SouthamptonPrisoner |
-| UpsetPrisoner | ProberPrisoner |
-| UpsetPrisoner | Fortress3Prisoner |
-| UpsetPrisoner | HandshakePrisoner |
-| UpsetPrisoner | Fortress4Prisoner |
-| AlwaysCooperatePrisoner | HandshakePrisoner |
-| AlwaysCooperatePrisoner | Fortress4Prisoner |
-| AlwaysCooperatePrisoner | Fortress3Prisoner |
-| AlwaysCooperatePrisoner | CollectiveStrategyPrisoner |
-| AlwaysCooperatePrisoner | UpsetPrisoner |
-| AlwaysCooperatePrisoner | ProberPrisoner |
-| UpsetPrisoner | AlwaysDefectPrisoner |
-| AlwaysCooperatePrisoner | AlwaysDefectPrisoner |
+| AlwaysDefectPrisoner vs UpsetPrisoner | 0 |
+| AlwaysDefectPrisoner vs AlwaysCooperatePrisoner | 0 |
+| Fortress3Prisoner vs AlwaysCooperatePrisoner | 1 |
+| HandshakePrisoner vs AlwaysCooperatePrisoner | 1 |
+| UpsetPrisoner vs AlwaysCooperatePrisoner | 1 |
+| CollectiveStrategyPrisoner vs AlwaysCooperatePrisoner | 1 |
+| Fortress4Prisoner vs AlwaysCooperatePrisoner | 1 |
+| ProberPrisoner vs AlwaysCooperatePrisoner | 1 |
+| SouthamptonPrisoner vs AlwaysCooperatePrisoner | 2 |
+| Fortress3Prisoner vs UpsetPrisoner | 4 |
+| HandshakePrisoner vs UpsetPrisoner | 4 |
+| ProberPrisoner vs UpsetPrisoner | 4 |
+| Fortress4Prisoner vs UpsetPrisoner | 4 |
+| AdaptivePrisoner vs AlwaysCooperatePrisoner | 6 |
+| SouthamptonPrisoner vs UpsetPrisoner | 8 |
+| PunisherPrisoner vs UpsetPrisoner | 16 |
+| APavlovPrisoner vs AdaptivePrisoner | 30 |
+| PunisherPrisoner vs AdaptivePrisoner | 30 |
+| PavlovPrisoner vs AdaptivePrisoner | 48 |
+| TasakiPrisoner vs UpsetPrisoner | 48 |
+| TasakiPrisoner vs AdaptivePrisoner | 55 |
+| APavlovPrisoner vs UpsetPrisoner | 60 |
+| AdaptivePrisoner vs UpsetPrisoner | 64 |
+| OmegaTitForTatPrisoner vs UpsetPrisoner | 256 |
+| OmegaTitForTatPrisoner vs AdaptivePrisoner | 291 |
+| PerKindPrisoner vs AlwaysCooperatePrisoner | 333 |
+| PerKindPrisoner vs SpitePrisoner | 347 |
+| RandomPrisoner vs AlwaysCooperatePrisoner | 509 |
+| PerNastyPrisoner vs SpitePrisoner | 667 |
+| PerNastyPrisoner vs AdaptiveTitForTatPrisoner | 667 |
+| PerNastyPrisoner vs TwoTitsForTatPrisoner | 667 |
+| PerNastyPrisoner vs AlwaysCooperatePrisoner | 667 |
+| PerNastyPrisoner vs GoByMajorityPrisoner | 667 |
+| PerNastyPrisoner vs HardGoByMajorityPrisoner | 667 |
+| PerNastyPrisoner vs HardMajorityPrisoner | 678 |
+| RtftPrisoner vs TwoTitsForTatPrisoner | 753 |
+| RtftPrisoner vs SpitePrisoner | 753 |
+| RtftPrisoner vs AlwaysCooperatePrisoner | 753 |
+| RtftPrisoner vs GoByMajorityPrisoner | 753 |
+| RtftPrisoner vs HardMajorityPrisoner | 764 |
+| RtftPrisoner vs AdaptiveTitForTatPrisoner | 852 |
+| JossPrisoner vs SpitePrisoner | 926 |
+| RemorsefulProberPrisoner vs AlwaysCooperatePrisoner | 926 |
+| JossPrisoner vs AlwaysCooperatePrisoner | 926 |
+| RemorsefulProberPrisoner vs AdaptiveTitForTatPrisoner | 926 |
+| JossPrisoner vs AdaptiveTitForTatPrisoner | 926 |
+| JossPrisoner vs GoByMajorityPrisoner | 926 |
+| RemorsefulProberPrisoner vs GoByMajorityPrisoner | 926 |
+| RemorsefulProberPrisoner vs SpitePrisoner | 926 |
+| RemorsefulProberPrisoner vs TwoTitsForTatPrisoner | 966 |
+| JossPrisoner vs TwoTitsForTatPrisoner | 966 |
+| MistrustPrisoner vs TwoTitsForTatPrisoner | 999 |
+| AlwaysDefectPrisoner vs PerNastyPrisoner | 999 |
+| HardMajorityPrisoner vs AlwaysCooperatePrisoner | 999 |
+| MistrustPrisoner vs AlwaysCooperatePrisoner | 999 |
+| HardMajorityPrisoner vs TwoTitsForTatPrisoner | 999 |
+| GradualTitForTatPrisoner vs TitForTatPrisoner | 1000 |
+| FirmButFairPrisoner vs APavlovPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| TasakiPrisoner vs HardTitForTatPrisoner | 1000 |
+| TitForTatPrisoner vs APavlovPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs FirmButFairPrisoner | 1000 |
+| HardTitForTatPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| TasakiPrisoner vs GoByMajorityPrisoner | 1000 |
+| APavlovPrisoner vs PavlovPrisoner | 1000 |
+| FirmButFairPrisoner vs LimitedGrudgePrisoner | 1000 |
+| GradualTitForTatPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| TtftPrisoner vs PavlovPrisoner | 1000 |
+| PunisherPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| PavlovPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| SoftGrudgerPrisoner vs HardTitForTatPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs TitForTatPrisoner | 1000 |
+| SpitePrisoner vs TasakiPrisoner | 1000 |
+| SpitePrisoner vs GradualTitForTatPrisoner | 1000 |
+| SoftGrudgerPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| TitForTatPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| TtftPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| TasakiPrisoner vs SoftGrudgerPrisoner | 1000 |
+| HardTitForTatPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| LimitedGrudgePrisoner vs SpitePrisoner | 1000 |
+| ContriteTitForTatPrisoner vs SoftGrudgerPrisoner | 1000 |
+| HardTitForTatPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs APavlovPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs PavlovPrisoner | 1000 |
+| GradualTitForTatPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| GoByMajorityPrisoner vs PavlovPrisoner | 1000 |
+| TitForTatPrisoner vs SpitePrisoner | 1000 |
+| HardGoByMajorityPrisoner vs TitForTatPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs SpitePrisoner | 1000 |
+| CollectiveStrategyPrisoner vs PerNastyPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs SoftGrudgerPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| HardTitForTatPrisoner vs TasakiPrisoner | 1000 |
+| TitForTatPrisoner vs SoftGrudgerPrisoner | 1000 |
+| SoftGrudgerPrisoner vs GradualTitForTatPrisoner | 1000 |
+| TtftPrisoner vs SpitePrisoner | 1000 |
+| GoByMajorityPrisoner vs SoftGrudgerPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs FirmButFairPrisoner | 1000 |
+| TitForTatPrisoner vs FirmButFairPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| TtftPrisoner vs APavlovPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs GoByMajorityPrisoner | 1000 |
+| SoftGrudgerPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| LimitedGrudgePrisoner vs GenerousTitForTatPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| FirmButFairPrisoner vs FirmButFairPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs PunisherPrisoner | 1000 |
+| GradualTitForTatPrisoner vs HardTitForTatPrisoner | 1000 |
+| PunisherPrisoner vs SpitePrisoner | 1000 |
+| GradualTitForTatPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs FirmButFairPrisoner | 1000 |
+| TasakiPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| APavlovPrisoner vs GradualTitForTatPrisoner | 1000 |
+| GoByMajorityPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| PunisherPrisoner vs GradualTitForTatPrisoner | 1000 |
+| PunisherPrisoner vs TitForTatPrisoner | 1000 |
+| PunisherPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| SoftGrudgerPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| HardTitForTatPrisoner vs SpitePrisoner | 1000 |
+| ContriteTitForTatPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| PunisherPrisoner vs HardTitForTatPrisoner | 1000 |
+| TitForTatPrisoner vs HardTitForTatPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs LimitedGrudgePrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs SpitePrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs PavlovPrisoner | 1000 |
+| APavlovPrisoner vs APavlovPrisoner | 1000 |
+| FirmButFairPrisoner vs GoByMajorityPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| PavlovPrisoner vs SpitePrisoner | 1000 |
+| SpitePrisoner vs LimitedGrudgePrisoner | 1000 |
+| GenerousTitForTatPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| LimitedGrudgePrisoner vs GoByMajorityPrisoner | 1000 |
+| TasakiPrisoner vs PavlovPrisoner | 1000 |
+| HardTitForTatPrisoner vs PavlovPrisoner | 1000 |
+| TtftPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| TasakiPrisoner vs LimitedGrudgePrisoner | 1000 |
+| GradualTitForTatPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| PavlovPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| FirmButFairPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| PavlovPrisoner vs PavlovPrisoner | 1000 |
+| SoftGrudgerPrisoner vs LimitedGrudgePrisoner | 1000 |
+| SoftGrudgerPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| TtftPrisoner vs TitForTatPrisoner | 1000 |
+| SoftGrudgerPrisoner vs GoByMajorityPrisoner | 1000 |
+| APavlovPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| GoByMajorityPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs GenerousTitForTatPrisoner | 1000 |
+| SpitePrisoner vs FirmButFairPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs APavlovPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs SpitePrisoner | 1000 |
+| GoByMajorityPrisoner vs TasakiPrisoner | 1000 |
+| LimitedGrudgePrisoner vs HardTitForTatPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs PavlovPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs PunisherPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| PunisherPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| PavlovPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| LimitedGrudgePrisoner vs TitForTatPrisoner | 1000 |
+| SpitePrisoner vs SoftGrudgerPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs GoByMajorityPrisoner | 1000 |
+| TitForTatPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| GoByMajorityPrisoner vs TtftPrisoner | 1000 |
+| SoftGrudgerPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| GoByMajorityPrisoner vs LimitedGrudgePrisoner | 1000 |
+| OmegaTitForTatPrisoner vs PunisherPrisoner | 1000 |
+| Fortress4Prisoner vs PerNastyPrisoner | 1000 |
+| GoByMajorityPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs SoftGrudgerPrisoner | 1000 |
+| PunisherPrisoner vs TtftPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs APavlovPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| GoByMajorityPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs GradualTitForTatPrisoner | 1000 |
+| TasakiPrisoner vs TtftPrisoner | 1000 |
+| SoftGrudgerPrisoner vs PavlovPrisoner | 1000 |
+| TitForTatPrisoner vs LimitedGrudgePrisoner | 1000 |
+| OmegaTitForTatPrisoner vs GoByMajorityPrisoner | 1000 |
+| TasakiPrisoner vs FirmButFairPrisoner | 1000 |
+| TtftPrisoner vs GradualTitForTatPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs FirmButFairPrisoner | 1000 |
+| PavlovPrisoner vs TitForTatPrisoner | 1000 |
+| GradualTitForTatPrisoner vs SoftGrudgerPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs PunisherPrisoner | 1000 |
+| LimitedGrudgePrisoner vs AlwaysCooperatePrisoner | 1000 |
+| LimitedGrudgePrisoner vs HardGoByMajorityPrisoner | 1000 |
+| TasakiPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| GradualTitForTatPrisoner vs LimitedGrudgePrisoner | 1000 |
+| TitForTatPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs TasakiPrisoner | 1000 |
+| PavlovPrisoner vs HardTitForTatPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs SoftGrudgerPrisoner | 1000 |
+| APavlovPrisoner vs FirmButFairPrisoner | 1000 |
+| GradualTitForTatPrisoner vs PavlovPrisoner | 1000 |
+| GoByMajorityPrisoner vs FirmButFairPrisoner | 1000 |
+| PunisherPrisoner vs LimitedGrudgePrisoner | 1000 |
+| TasakiPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| TtftPrisoner vs TasakiPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs OmegaTitForTatPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs GradualTitForTatPrisoner | 1000 |
+| APavlovPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| TtftPrisoner vs TtftPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs LimitedGrudgePrisoner | 1000 |
+| GradualTitForTatPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| LimitedGrudgePrisoner vs TtftPrisoner | 1000 |
+| SoftGrudgerPrisoner vs FirmButFairPrisoner | 1000 |
+| TasakiPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| PavlovPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| TasakiPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| APavlovPrisoner vs PunisherPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs PavlovPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs PavlovPrisoner | 1000 |
+| LimitedGrudgePrisoner vs TwoTitsForTatPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs APavlovPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs GoByMajorityPrisoner | 1000 |
+| SpitePrisoner vs PavlovPrisoner | 1000 |
+| FirmButFairPrisoner vs TitForTatPrisoner | 1000 |
+| GradualTitForTatPrisoner vs TtftPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| TtftPrisoner vs PunisherPrisoner | 1000 |
+| TtftPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| TitForTatPrisoner vs PunisherPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs FirmButFairPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| SoftGrudgerPrisoner vs TasakiPrisoner | 1000 |
+| GoByMajorityPrisoner vs TitForTatPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs TasakiPrisoner | 1000 |
+| PavlovPrisoner vs LimitedGrudgePrisoner | 1000 |
+| ContriteTitForTatPrisoner vs TtftPrisoner | 1000 |
+| GoByMajorityPrisoner vs SpitePrisoner | 1000 |
+| APavlovPrisoner vs TtftPrisoner | 1000 |
+| TasakiPrisoner vs GradualTitForTatPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs APavlovPrisoner | 1000 |
+| PavlovPrisoner vs TtftPrisoner | 1000 |
+| LimitedGrudgePrisoner vs LimitedGrudgePrisoner | 1000 |
+| PunisherPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| TitForTatPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| LimitedGrudgePrisoner vs FirmButFairPrisoner | 1000 |
+| HardTitForTatPrisoner vs APavlovPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs TtftPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs SpitePrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| TtftPrisoner vs HardTitForTatPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| ContriteTitForTatPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| TasakiPrisoner vs TitForTatPrisoner | 1000 |
+| FirmButFairPrisoner vs HardTitForTatPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs SoftGrudgerPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| TitForTatPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| PunisherPrisoner vs GoByMajorityPrisoner | 1000 |
+| TasakiPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs HardTitForTatPrisoner | 1000 |
+| GradualTitForTatPrisoner vs APavlovPrisoner | 1000 |
+| TitForTatPrisoner vs PavlovPrisoner | 1000 |
+| SpitePrisoner vs HardGoByMajorityPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs TasakiPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs FirmButFairPrisoner | 1000 |
+| TasakiPrisoner vs SpitePrisoner | 1000 |
+| SoftGrudgerPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| PavlovPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| SoftGrudgerPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs TtftPrisoner | 1000 |
+| HardTitForTatPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs TwoTitsForTatPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs SpitePrisoner | 1000 |
+| PunisherPrisoner vs APavlovPrisoner | 1000 |
+| GradualTitForTatPrisoner vs TasakiPrisoner | 1000 |
+| PavlovPrisoner vs SoftGrudgerPrisoner | 1000 |
+| SpitePrisoner vs PunisherPrisoner | 1000 |
+| HardTitForTatPrisoner vs TitForTatPrisoner | 1000 |
+| HardTitForTatPrisoner vs GradualTitForTatPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| HardTitForTatPrisoner vs FirmButFairPrisoner | 1000 |
+| APavlovPrisoner vs HardTitForTatPrisoner | 1000 |
+| FirmButFairPrisoner vs TasakiPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs TtftPrisoner | 1000 |
+| LimitedGrudgePrisoner vs OmegaTitForTatPrisoner | 1000 |
+| TtftPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| FirmButFairPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| APavlovPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| FirmButFairPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| TwoTitsForTatPrisoner vs TitForTatPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs HardTitForTatPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs APavlovPrisoner | 1000 |
+| TitForTatPrisoner vs TitForTatPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| GradualTitForTatPrisoner vs SpitePrisoner | 1000 |
+| HardTitForTatPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| PunisherPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| TitForTatPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| GoByMajorityPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| PunisherPrisoner vs SoftGrudgerPrisoner | 1000 |
+| HardTitForTatPrisoner vs SoftGrudgerPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs GradualTitForTatPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs HardTitForTatPrisoner | 1000 |
+| LimitedGrudgePrisoner vs TasakiPrisoner | 1000 |
+| SoftGrudgerPrisoner vs SoftGrudgerPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| PavlovPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| TtftPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs LimitedGrudgePrisoner | 1000 |
+| TitForTatPrisoner vs GradualTitForTatPrisoner | 1000 |
+| APavlovPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| PavlovPrisoner vs FirmButFairPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs GradualTitForTatPrisoner | 1000 |
+| GoByMajorityPrisoner vs PunisherPrisoner | 1000 |
+| FirmButFairPrisoner vs PavlovPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs PunisherPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs GradualTitForTatPrisoner | 1000 |
+| HardTitForTatPrisoner vs HardTitForTatPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| AlwaysCooperatePrisoner vs ContriteTitForTatPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs TtftPrisoner | 1000 |
+| GradualTitForTatPrisoner vs GradualTitForTatPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs TtftPrisoner | 1000 |
+| TtftPrisoner vs SoftGrudgerPrisoner | 1000 |
+| APavlovPrisoner vs LimitedGrudgePrisoner | 1000 |
+| GenerousTitForTatPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| GoByMajorityPrisoner vs GradualTitForTatPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs SpitePrisoner | 1000 |
+| AlwaysCooperatePrisoner vs PavlovPrisoner | 1000 |
+| PavlovPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| TasakiPrisoner vs PunisherPrisoner | 1000 |
+| GradualTitForTatPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| PunisherPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| FirmButFairPrisoner vs TtftPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs PavlovPrisoner | 1000 |
+| SoftGrudgerPrisoner vs SpitePrisoner | 1000 |
+| PunisherPrisoner vs PavlovPrisoner | 1000 |
+| SpitePrisoner vs TwoTitsForTatPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs TasakiPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs TitForTatPrisoner | 1000 |
+| SoftGrudgerPrisoner vs TtftPrisoner | 1000 |
+| FirmButFairPrisoner vs SoftGrudgerPrisoner | 1000 |
+| FirmButFairPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| GradualTitForTatPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs TtftPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs GoByMajorityPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs APavlovPrisoner | 1000 |
+| GoByMajorityPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| FirmButFairPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| FirmButFairPrisoner vs GradualTitForTatPrisoner | 1000 |
+| PunisherPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| APavlovPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs LimitedGrudgePrisoner | 1000 |
+| TtftPrisoner vs GoByMajorityPrisoner | 1000 |
+| HandshakePrisoner vs PerNastyPrisoner | 1000 |
+| TtftPrisoner vs LimitedGrudgePrisoner | 1000 |
+| HardTitForTatPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs TasakiPrisoner | 1000 |
+| LimitedGrudgePrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| SpitePrisoner vs APavlovPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs TwoTitsForTatPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs OmegaTitForTatPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| APavlovPrisoner vs SpitePrisoner | 1000 |
+| OmegaTitForTatPrisoner vs TitForTatPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs HardTitForTatPrisoner | 1000 |
+| APavlovPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| SoftGrudgerPrisoner vs PunisherPrisoner | 1000 |
+| GoByMajorityPrisoner vs GoByMajorityPrisoner | 1000 |
+| PavlovPrisoner vs TasakiPrisoner | 1000 |
+| HardGoByMajorityPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| TitForTatPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| TtftPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| PavlovPrisoner vs PunisherPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs LimitedGrudgePrisoner | 1000 |
+| SpitePrisoner vs ContriteTitForTatPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs TitForTatPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs HardTitForTatPrisoner | 1000 |
+| LimitedGrudgePrisoner vs PunisherPrisoner | 1000 |
+| GoByMajorityPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| LimitedGrudgePrisoner vs PavlovPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs SoftGrudgerPrisoner | 1000 |
+| HardTitForTatPrisoner vs LimitedGrudgePrisoner | 1000 |
+| SpitePrisoner vs TitForTatPrisoner | 1000 |
+| HardTitForTatPrisoner vs GoByMajorityPrisoner | 1000 |
+| LimitedGrudgePrisoner vs ContriteTitForTatPrisoner | 1000 |
+| LimitedGrudgePrisoner vs GradualTitForTatPrisoner | 1000 |
+| APavlovPrisoner vs TitForTatPrisoner | 1000 |
+| SpitePrisoner vs HardTitForTatPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs GoByMajorityPrisoner | 1000 |
+| TtftPrisoner vs FirmButFairPrisoner | 1000 |
+| PavlovPrisoner vs GradualTitForTatPrisoner | 1000 |
+| SpitePrisoner vs SpitePrisoner | 1000 |
+| PunisherPrisoner vs FirmButFairPrisoner | 1000 |
+| APavlovPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| APavlovPrisoner vs SoftGrudgerPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs SoftGrudgerPrisoner | 1000 |
+| GradualTitForTatPrisoner vs GoByMajorityPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs HardTitForTatPrisoner | 1000 |
+| SpitePrisoner vs GoByMajorityPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs HardTitForTatPrisoner | 1000 |
+| PunisherPrisoner vs PunisherPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs HardGoByMajorityPrisoner | 1000 |
+| TtftPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs LimitedGrudgePrisoner | 1000 |
+| AlwaysCooperatePrisoner vs LimitedGrudgePrisoner | 1000 |
+| ContriteTitForTatPrisoner vs PunisherPrisoner | 1000 |
+| SoftGrudgerPrisoner vs TitForTatPrisoner | 1000 |
+| HardTitForTatPrisoner vs PunisherPrisoner | 1000 |
+| HardTitForTatPrisoner vs TtftPrisoner | 1000 |
+| PavlovPrisoner vs GoByMajorityPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs AlwaysCooperatePrisoner | 1000 |
+| GoByMajorityPrisoner vs APavlovPrisoner | 1000 |
+| FirmButFairPrisoner vs ContriteTitForTatPrisoner | 1000 |
+| PunisherPrisoner vs TasakiPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs TitForTatPrisoner | 1000 |
+| GradualTitForTatPrisoner vs PunisherPrisoner | 1000 |
+| TasakiPrisoner vs HardGoByMajorityPrisoner | 1000 |
+| TasakiPrisoner vs APavlovPrisoner | 1000 |
+| SpitePrisoner vs AlwaysCooperatePrisoner | 1000 |
+| SpitePrisoner vs GenerousTitForTatPrisoner | 1000 |
+| PavlovPrisoner vs APavlovPrisoner | 1000 |
+| TitForTatPrisoner vs GoByMajorityPrisoner | 1000 |
+| SpitePrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| APavlovPrisoner vs TasakiPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs AlwaysCooperatePrisoner | 1000 |
+| GradualTitForTatPrisoner vs FirmButFairPrisoner | 1000 |
+| GenerousTitForTatPrisoner vs FirmButFairPrisoner | 1000 |
+| FirmButFairPrisoner vs GenerousTitForTatPrisoner | 1000 |
+| ContriteTitForTatPrisoner vs GradualTitForTatPrisoner | 1000 |
+| SoftGrudgerPrisoner vs APavlovPrisoner | 1000 |
+| LimitedGrudgePrisoner vs APavlovPrisoner | 1000 |
+| TitForTatPrisoner vs TtftPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs GoByMajorityPrisoner | 1000 |
+| GoByMajorityPrisoner vs HardTitForTatPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs TasakiPrisoner | 1000 |
+| AlwaysCooperatePrisoner vs TasakiPrisoner | 1000 |
+| OmegaTitForTatPrisoner vs SpitePrisoner | 1000 |
+| LimitedGrudgePrisoner vs SoftGrudgerPrisoner | 1000 |
+| TitForTatPrisoner vs TasakiPrisoner | 1000 |
+| APavlovPrisoner vs GoByMajorityPrisoner | 1000 |
+| FirmButFairPrisoner vs SpitePrisoner | 1000 |
+| FirmButFairPrisoner vs PunisherPrisoner | 1000 |
+| SpitePrisoner vs OmegaTitForTatPrisoner | 1000 |
+| HardTitForTatPrisoner vs AdaptiveTitForTatPrisoner | 1000 |
+| TwoTitsForTatPrisoner vs GradualTitForTatPrisoner | 1000 |
+| TasakiPrisoner vs TasakiPrisoner | 1000 |
+| SpitePrisoner vs TtftPrisoner | 1000 |
+| AdaptiveTitForTatPrisoner vs PunisherPrisoner | 1000 |
+| ProberPrisoner vs OmegaTitForTatPrisoner | 1001 |
+| ProberPrisoner vs FirmButFairPrisoner | 1001 |
+| ProberPrisoner vs PavlovPrisoner | 1001 |
+| HandshakePrisoner vs HandshakePrisoner | 1002 |
+| ProberPrisoner vs ProberPrisoner | 1004 |
+| Fortress3Prisoner vs ProberPrisoner | 1004 |
+| Fortress3Prisoner vs Fortress3Prisoner | 1004 |
+| ProberPrisoner vs Fortress3Prisoner | 1004 |
+| Fortress4Prisoner vs Fortress4Prisoner | 1006 |
+| Fortress3Prisoner vs PerNastyPrisoner | 1008 |
+| ProberPrisoner vs TwoTitsForTatPrisoner | 1008 |
+| HardMajorityPrisoner vs ContriteTitForTatPrisoner | 1009 |
+| MistrustPrisoner vs GradualTitForTatPrisoner | 1009 |
+| MistrustPrisoner vs ContriteTitForTatPrisoner | 1009 |
+| SouthamptonPrisoner vs PerNastyPrisoner | 1009 |
+| HardMajorityPrisoner vs SpitePrisoner | 1009 |
+| HardMajorityPrisoner vs GradualTitForTatPrisoner | 1009 |
+| MistrustPrisoner vs SpitePrisoner | 1009 |
+| HardTitForTatPrisoner vs PerNastyPrisoner | 1010 |
+| LimitedGrudgePrisoner vs PerNastyPrisoner | 1010 |
+| PunisherPrisoner vs PerNastyPrisoner | 1010 |
+| ProberPrisoner vs SpitePrisoner | 1011 |
+| AlwaysCooperatePrisoner vs HardMajorityPrisoner | 1011 |
+| TwoTitsForTatPrisoner vs MistrustPrisoner | 1011 |
+| ProberPrisoner vs ContriteTitForTatPrisoner | 1011 |
+| TwoTitsForTatPrisoner vs HardMajorityPrisoner | 1011 |
+| AlwaysCooperatePrisoner vs MistrustPrisoner | 1011 |
+| ProberPrisoner vs GenerousTitForTatPrisoner | 1011 |
+| ProberPrisoner vs GradualTitForTatPrisoner | 1011 |
+| OmegaTitForTatPrisoner vs ProberPrisoner | 1013 |
+| FirmButFairPrisoner vs ProberPrisoner | 1013 |
+| PavlovPrisoner vs ProberPrisoner | 1013 |
+| MistrustPrisoner vs SoftGrudgerPrisoner | 1015 |
+| ProberPrisoner vs SoftGrudgerPrisoner | 1015 |
+| HardMajorityPrisoner vs GenerousTitForTatPrisoner | 1019 |
+| MistrustPrisoner vs GenerousTitForTatPrisoner | 1019 |
+| APavlovPrisoner vs PerNastyPrisoner | 1020 |
+| AdaptivePrisoner vs PerNastyPrisoner | 1021 |
+| ContriteTitForTatPrisoner vs MistrustPrisoner | 1021 |
+| SpitePrisoner vs MistrustPrisoner | 1021 |
+| ContriteTitForTatPrisoner vs HardMajorityPrisoner | 1021 |
+| SpitePrisoner vs HardMajorityPrisoner | 1021 |
+| GradualTitForTatPrisoner vs HardMajorityPrisoner | 1021 |
+| GradualTitForTatPrisoner vs MistrustPrisoner | 1021 |
+| GradualTitForTatPrisoner vs ProberPrisoner | 1023 |
+| ContriteTitForTatPrisoner vs ProberPrisoner | 1023 |
+| GenerousTitForTatPrisoner vs ProberPrisoner | 1023 |
+| SpitePrisoner vs ProberPrisoner | 1023 |
+| CollectiveStrategyPrisoner vs GenerousTitForTatPrisoner | 1024 |
+| AlwaysDefectPrisoner vs GenerousTitForTatPrisoner | 1026 |
+| SoftGrudgerPrisoner vs MistrustPrisoner | 1027 |
+| SoftGrudgerPrisoner vs ProberPrisoner | 1027 |
+| GenerousTitForTatPrisoner vs MistrustPrisoner | 1031 |
+| GenerousTitForTatPrisoner vs HardMajorityPrisoner | 1031 |
+| TwoTitsForTatPrisoner vs ProberPrisoner | 1032 |
+| HandshakePrisoner vs GenerousTitForTatPrisoner | 1032 |
+| SouthamptonPrisoner vs GenerousTitForTatPrisoner | 1033 |
+| TasakiPrisoner vs PerNastyPrisoner | 1060 |
+| AdaptivePrisoner vs GenerousTitForTatPrisoner | 1064 |
+| Fortress4Prisoner vs GenerousTitForTatPrisoner | 1095 |
+| RemorsefulProberPrisoner vs RemorsefulProberPrisoner | 1126 |
+| OmegaTitForTatPrisoner vs PerNastyPrisoner | 1160 |
+| Fortress3Prisoner vs GenerousTitForTatPrisoner | 1176 |
+| RemorsefulProberPrisoner vs GenerousTitForTatPrisoner | 1241 |
+| JossPrisoner vs GenerousTitForTatPrisoner | 1250 |
+| RtftPrisoner vs HardGoByMajorityPrisoner | 1292 |
+| RandomPrisoner vs SpitePrisoner | 1303 |
+| PerKindPrisoner vs PavlovPrisoner | 1332 |
+| PerKindPrisoner vs FirmButFairPrisoner | 1332 |
+| PerKindPrisoner vs UpsetPrisoner | 1332 |
+| UpsetPrisoner vs PavlovPrisoner | 1333 |
+| UpsetPrisoner vs FirmButFairPrisoner | 1333 |
+| UpsetPrisoner vs PerNastyPrisoner | 1333 |
+| AdaptivePrisoner vs FirmButFairPrisoner | 1340 |
+| AlwaysDefectPrisoner vs RandomPrisoner | 1473 |
+| SouthamptonPrisoner vs RandomPrisoner | 1475 |
+| HandshakePrisoner vs RandomPrisoner | 1482 |
+| PunisherPrisoner vs RandomPrisoner | 1483 |
+| RemorsefulProberPrisoner vs HardGoByMajorityPrisoner | 1492 |
+| CollectiveStrategyPrisoner vs PavlovPrisoner | 1498 |
+| Fortress3Prisoner vs OmegaTitForTatPrisoner | 1498 |
+| CollectiveStrategyPrisoner vs OmegaTitForTatPrisoner | 1498 |
+| CollectiveStrategyPrisoner vs FirmButFairPrisoner | 1498 |
+| Fortress3Prisoner vs PavlovPrisoner | 1498 |
+| Fortress3Prisoner vs FirmButFairPrisoner | 1498 |
+| AlwaysDefectPrisoner vs Fortress3Prisoner | 1500 |
+| AlwaysDefectPrisoner vs OmegaTitForTatPrisoner | 1500 |
+| HardMajorityPrisoner vs Fortress3Prisoner | 1500 |
+| AlwaysDefectPrisoner vs PavlovPrisoner | 1500 |
+| AlwaysDefectPrisoner vs FirmButFairPrisoner | 1500 |
+| AdaptivePrisoner vs RandomPrisoner | 1503 |
+| Fortress4Prisoner vs Fortress3Prisoner | 1504 |
+| SouthamptonPrisoner vs FirmButFairPrisoner | 1507 |
+| SouthamptonPrisoner vs OmegaTitForTatPrisoner | 1507 |
+| HardMajorityPrisoner vs PavlovPrisoner | 1509 |
+| Fortress4Prisoner vs OmegaTitForTatPrisoner | 1509 |
+| HardTitForTatPrisoner vs Fortress3Prisoner | 1509 |
+| Fortress4Prisoner vs PavlovPrisoner | 1509 |
+| HandshakePrisoner vs PavlovPrisoner | 1509 |
+| HandshakePrisoner vs OmegaTitForTatPrisoner | 1509 |
+| LimitedGrudgePrisoner vs Fortress3Prisoner | 1509 |
+| PunisherPrisoner vs Fortress3Prisoner | 1509 |
+| CollectiveStrategyPrisoner vs Fortress3Prisoner | 1509 |
+| HandshakePrisoner vs FirmButFairPrisoner | 1509 |
+| Fortress4Prisoner vs FirmButFairPrisoner | 1509 |
+| SouthamptonPrisoner vs PavlovPrisoner | 1510 |
+| HandshakePrisoner vs Fortress3Prisoner | 1512 |
+| APavlovPrisoner vs RandomPrisoner | 1513 |
+| SouthamptonPrisoner vs Fortress3Prisoner | 1513 |
+| TasakiPrisoner vs RandomPrisoner | 1520 |
+| GoByMajorityPrisoner vs Fortress3Prisoner | 1521 |
+| TtftPrisoner vs Fortress3Prisoner | 1522 |
+| APavlovPrisoner vs Fortress3Prisoner | 1522 |
+| TasakiPrisoner vs Fortress3Prisoner | 1534 |
+| AdaptivePrisoner vs Fortress3Prisoner | 1555 |
+| UpsetPrisoner vs GenerousTitForTatPrisoner | 1572 |
+| RemorsefulProberPrisoner vs ContriteTitForTatPrisoner | 1579 |
+| RtftPrisoner vs GenerousTitForTatPrisoner | 1633 |
+| AdaptivePrisoner vs AdaptivePrisoner | 1662 |
+| PerNastyPrisoner vs PerNastyPrisoner | 1666 |
+| OmegaTitForTatPrisoner vs RandomPrisoner | 1675 |
+| JossPrisoner vs HardGoByMajorityPrisoner | 1692 |
+| RandomPrisoner vs GenerousTitForTatPrisoner | 1717 |
+| JossPrisoner vs SoftGrudgerPrisoner | 1738 |
+| Fortress4Prisoner vs RandomPrisoner | 1764 |
+| RemorsefulProberPrisoner vs SoftGrudgerPrisoner | 1792 |
+| GoByMajorityPrisoner vs JossPrisoner | 1814 |
+| AdaptiveTitForTatPrisoner vs RemorsefulProberPrisoner | 1814 |
+| SpitePrisoner vs JossPrisoner | 1814 |
+| AlwaysCooperatePrisoner vs RemorsefulProberPrisoner | 1814 |
+| SpitePrisoner vs RemorsefulProberPrisoner | 1814 |
+| AlwaysCooperatePrisoner vs JossPrisoner | 1814 |
+| AdaptiveTitForTatPrisoner vs JossPrisoner | 1814 |
+| GoByMajorityPrisoner vs RemorsefulProberPrisoner | 1814 |
+| HardTitForTatPrisoner vs AdaptivePrisoner | 1826 |
+| LimitedGrudgePrisoner vs AdaptivePrisoner | 1826 |
+| SoftGrudgerPrisoner vs AdaptivePrisoner | 1839 |
+| TwoTitsForTatPrisoner vs RemorsefulProberPrisoner | 1854 |
+| TwoTitsForTatPrisoner vs JossPrisoner | 1854 |
+| HardMajorityPrisoner vs AdaptivePrisoner | 1895 |
+| PerNastyPrisoner vs GenerousTitForTatPrisoner | 1899 |
+| PerKindPrisoner vs GenerousTitForTatPrisoner | 1953 |
+| RandomPrisoner vs RandomPrisoner | 1982 |
+| RtftPrisoner vs RtftPrisoner | 1988 |
+| CollectiveStrategyPrisoner vs SoftGrudgerPrisoner | 1999 |
+| UpsetPrisoner vs UpsetPrisoner | 2000 |
+| AlwaysDefectPrisoner vs PerKindPrisoner | 2001 |
+| AlwaysDefectPrisoner vs SoftGrudgerPrisoner | 2001 |
+| HardMajorityPrisoner vs Fortress4Prisoner | 2001 |
+| AlwaysDefectPrisoner vs Fortress4Prisoner | 2001 |
+| HardMajorityPrisoner vs PerKindPrisoner | 2001 |
+| SouthamptonPrisoner vs SoftGrudgerPrisoner | 2008 |
+| GoByMajorityPrisoner vs PerKindPrisoner | 2010 |
+| PunisherPrisoner vs Fortress4Prisoner | 2010 |
+| PunisherPrisoner vs PerKindPrisoner | 2010 |
+| HandshakePrisoner vs Fortress4Prisoner | 2010 |
+| GoByMajorityPrisoner vs Fortress4Prisoner | 2010 |
+| HandshakePrisoner vs SoftGrudgerPrisoner | 2010 |
+| CollectiveStrategyPrisoner vs Fortress4Prisoner | 2010 |
+| CollectiveStrategyPrisoner vs PerKindPrisoner | 2010 |
+| LimitedGrudgePrisoner vs PerKindPrisoner | 2010 |
+| AdaptiveTitForTatPrisoner vs PerKindPrisoner | 2010 |
+| HardMajorityPrisoner vs SoftGrudgerPrisoner | 2010 |
+| HandshakePrisoner vs PerKindPrisoner | 2010 |
+| Fortress4Prisoner vs PerKindPrisoner | 2010 |
+| HardGoByMajorityPrisoner vs PerKindPrisoner | 2010 |
+| HardTitForTatPrisoner vs PerKindPrisoner | 2010 |
+| HardTitForTatPrisoner vs Fortress4Prisoner | 2010 |
+| LimitedGrudgePrisoner vs Fortress4Prisoner | 2010 |
+| SouthamptonPrisoner vs PerKindPrisoner | 2011 |
+| Fortress3Prisoner vs PerKindPrisoner | 2011 |
+| HardGoByMajorityPrisoner vs Fortress4Prisoner | 2019 |
+| AdaptiveTitForTatPrisoner vs Fortress4Prisoner | 2019 |
+| APavlovPrisoner vs PerKindPrisoner | 2019 |
+| SouthamptonPrisoner vs Fortress4Prisoner | 2019 |
+| APavlovPrisoner vs Fortress4Prisoner | 2020 |
+| TasakiPrisoner vs Fortress4Prisoner | 2020 |
+| TasakiPrisoner vs PerKindPrisoner | 2037 |
+| AdaptivePrisoner vs PerKindPrisoner | 2039 |
+| AdaptivePrisoner vs Fortress4Prisoner | 2050 |
+| LimitedGrudgePrisoner vs RandomPrisoner | 2076 |
+| HardTitForTatPrisoner vs RandomPrisoner | 2076 |
+| GenerousTitForTatPrisoner vs RemorsefulProberPrisoner | 2093 |
+| GenerousTitForTatPrisoner vs JossPrisoner | 2114 |
+| HardGoByMajorityPrisoner vs RemorsefulProberPrisoner | 2140 |
+| OmegaTitForTatPrisoner vs PerKindPrisoner | 2161 |
+| RandomPrisoner vs TwoTitsForTatPrisoner | 2179 |
+| Fortress3Prisoner vs RandomPrisoner | 2204 |
+| HandshakePrisoner vs RtftPrisoner | 2236 |
+| AlwaysDefectPrisoner vs RtftPrisoner | 2238 |
+| CollectiveStrategyPrisoner vs RtftPrisoner | 2239 |
+| APavlovPrisoner vs RtftPrisoner | 2242 |
+| AdaptivePrisoner vs RtftPrisoner | 2243 |
+| HardTitForTatPrisoner vs RtftPrisoner | 2244 |
+| PunisherPrisoner vs RtftPrisoner | 2244 |
+| HardGoByMajorityPrisoner vs JossPrisoner | 2244 |
+| LimitedGrudgePrisoner vs RtftPrisoner | 2244 |
+| SouthamptonPrisoner vs RtftPrisoner | 2248 |
+| TtftPrisoner vs RtftPrisoner | 2253 |
+| TasakiPrisoner vs RtftPrisoner | 2269 |
+| ContriteTitForTatPrisoner vs RemorsefulProberPrisoner | 2287 |
+| AdaptivePrisoner vs SpitePrisoner | 2317 |
+| OmegaTitForTatPrisoner vs RtftPrisoner | 2321 |
+| PerKindPrisoner vs PerKindPrisoner | 2334 |
+| SoftGrudgerPrisoner vs RemorsefulProberPrisoner | 2368 |
+| SoftGrudgerPrisoner vs JossPrisoner | 2386 |
+| AdaptivePrisoner vs TwoTitsForTatPrisoner | 2432 |
+| RemorsefulProberPrisoner vs GradualTitForTatPrisoner | 2541 |
+| JossPrisoner vs AdaptivePrisoner | 2562 |
+| Fortress4Prisoner vs RtftPrisoner | 2642 |
+| RtftPrisoner vs GradualTitForTatPrisoner | 2645 |
+| RtftPrisoner vs ContriteTitForTatPrisoner | 2645 |
+| UpsetPrisoner vs SpitePrisoner | 2657 |
+| SoftGrudgerPrisoner vs PerNastyPrisoner | 2670 |
+| SoftGrudgerPrisoner vs UpsetPrisoner | 2672 |
+| LimitedGrudgePrisoner vs UpsetPrisoner | 2672 |
+| HardTitForTatPrisoner vs UpsetPrisoner | 2672 |
+| GradualTitForTatPrisoner vs RemorsefulProberPrisoner | 2673 |
+| AdaptiveTitForTatPrisoner vs Fortress3Prisoner | 2709 |
+| RemorsefulProberPrisoner vs AdaptivePrisoner | 2733 |
+| AdaptivePrisoner vs GoByMajorityPrisoner | 2807 |
+| PavlovPrisoner vs PerNastyPrisoner | 2836 |
+| JossPrisoner vs RemorsefulProberPrisoner | 2852 |
+| JossPrisoner vs ContriteTitForTatPrisoner | 2860 |
+| JossPrisoner vs GradualTitForTatPrisoner | 2860 |
+| RandomPrisoner vs GoByMajorityPrisoner | 2865 |
+| RandomPrisoner vs PerNastyPrisoner | 2868 |
+| RemorsefulProberPrisoner vs JossPrisoner | 2876 |
+| ContriteTitForTatPrisoner vs JossPrisoner | 2884 |
+| GradualTitForTatPrisoner vs JossPrisoner | 2884 |
+| AdaptivePrisoner vs AdaptiveTitForTatPrisoner | 2909 |
+| JossPrisoner vs JossPrisoner | 2950 |
+| PunisherPrisoner vs JossPrisoner | 2956 |
+| TtftPrisoner vs JossPrisoner | 2956 |
+| RemorsefulProberPrisoner vs HardTitForTatPrisoner | 2956 |
+| JossPrisoner vs HardTitForTatPrisoner | 2956 |
+| RemorsefulProberPrisoner vs TtftPrisoner | 2956 |
+| HardTitForTatPrisoner vs JossPrisoner | 2956 |
+| HardTitForTatPrisoner vs RemorsefulProberPrisoner | 2956 |
+| RemorsefulProberPrisoner vs PunisherPrisoner | 2956 |
+| JossPrisoner vs PunisherPrisoner | 2956 |
+| TtftPrisoner vs RemorsefulProberPrisoner | 2956 |
+| LimitedGrudgePrisoner vs RemorsefulProberPrisoner | 2956 |
+| LimitedGrudgePrisoner vs JossPrisoner | 2956 |
+| PunisherPrisoner vs RemorsefulProberPrisoner | 2956 |
+| JossPrisoner vs TtftPrisoner | 2956 |
+| RemorsefulProberPrisoner vs LimitedGrudgePrisoner | 2956 |
+| JossPrisoner vs LimitedGrudgePrisoner | 2956 |
+| RemorsefulProberPrisoner vs APavlovPrisoner | 2962 |
+| APavlovPrisoner vs JossPrisoner | 2962 |
+| JossPrisoner vs APavlovPrisoner | 2962 |
+| APavlovPrisoner vs RemorsefulProberPrisoner | 2962 |
+| TtftPrisoner vs AdaptivePrisoner | 2973 |
+| RandomPrisoner vs FirmButFairPrisoner | 2973 |
+| ContriteTitForTatPrisoner vs AdaptivePrisoner | 2974 |
+| TitForTatPrisoner vs AdaptivePrisoner | 2974 |
+| AdaptivePrisoner vs ContriteTitForTatPrisoner | 2974 |
+| GradualTitForTatPrisoner vs AdaptivePrisoner | 2974 |
+| AdaptivePrisoner vs TitForTatPrisoner | 2974 |
+| AdaptivePrisoner vs GradualTitForTatPrisoner | 2974 |
+| AlwaysDefectPrisoner vs AdaptivePrisoner | 2982 |
+| ProberPrisoner vs AdaptivePrisoner | 2983 |
+| CollectiveStrategyPrisoner vs AdaptivePrisoner | 2983 |
+| HandshakePrisoner vs AdaptivePrisoner | 2983 |
+| SouthamptonPrisoner vs SpitePrisoner | 2984 |
+| SouthamptonPrisoner vs AdaptivePrisoner | 2984 |
+| AdaptivePrisoner vs TtftPrisoner | 2985 |
+| TasakiPrisoner vs JossPrisoner | 2986 |
+| JossPrisoner vs TasakiPrisoner | 2986 |
+| TasakiPrisoner vs RemorsefulProberPrisoner | 2986 |
+| RemorsefulProberPrisoner vs TasakiPrisoner | 2986 |
+| SouthamptonPrisoner vs GoByMajorityPrisoner | 2987 |
+| SouthamptonPrisoner vs TwoTitsForTatPrisoner | 2987 |
+| CollectiveStrategyPrisoner vs SpitePrisoner | 2989 |
+| HandshakePrisoner vs TwoTitsForTatPrisoner | 2989 |
+| CollectiveStrategyPrisoner vs TwoTitsForTatPrisoner | 2992 |
+| CollectiveStrategyPrisoner vs GoByMajorityPrisoner | 2992 |
+| AlwaysDefectPrisoner vs SouthamptonPrisoner | 2994 |
+| AlwaysDefectPrisoner vs TwoTitsForTatPrisoner | 2994 |
+| CollectiveStrategyPrisoner vs TtftPrisoner | 2995 |
+| CollectiveStrategyPrisoner vs HardGoByMajorityPrisoner | 2995 |
+| CollectiveStrategyPrisoner vs ContriteTitForTatPrisoner | 2995 |
+| CollectiveStrategyPrisoner vs HardTitForTatPrisoner | 2995 |
+| CollectiveStrategyPrisoner vs TasakiPrisoner | 2995 |
+| CollectiveStrategyPrisoner vs LimitedGrudgePrisoner | 2995 |
+| CollectiveStrategyPrisoner vs PunisherPrisoner | 2995 |
+| CollectiveStrategyPrisoner vs AdaptiveTitForTatPrisoner | 2995 |
+| CollectiveStrategyPrisoner vs TitForTatPrisoner | 2995 |
+| CollectiveStrategyPrisoner vs RemorsefulProberPrisoner | 2995 |
+| CollectiveStrategyPrisoner vs GradualTitForTatPrisoner | 2995 |
+| CollectiveStrategyPrisoner vs APavlovPrisoner | 2995 |
+| CollectiveStrategyPrisoner vs JossPrisoner | 2995 |
+| SouthamptonPrisoner vs SouthamptonPrisoner | 2996 |
+| AlwaysDefectPrisoner vs TasakiPrisoner | 2997 |
+| AlwaysDefectPrisoner vs GradualTitForTatPrisoner | 2997 |
+| HandshakePrisoner vs SpitePrisoner | 2997 |
+| AlwaysDefectPrisoner vs TtftPrisoner | 2997 |
+| AlwaysDefectPrisoner vs GoByMajorityPrisoner | 2997 |
+| AlwaysDefectPrisoner vs SpitePrisoner | 2997 |
+| AlwaysDefectPrisoner vs TitForTatPrisoner | 2997 |
+| AlwaysDefectPrisoner vs ProberPrisoner | 2997 |
+| AlwaysDefectPrisoner vs JossPrisoner | 2997 |
+| AlwaysDefectPrisoner vs PunisherPrisoner | 2997 |
+| AlwaysDefectPrisoner vs HardGoByMajorityPrisoner | 2997 |
+| AlwaysDefectPrisoner vs LimitedGrudgePrisoner | 2997 |
+| HardMajorityPrisoner vs HandshakePrisoner | 2997 |
+| AlwaysDefectPrisoner vs CollectiveStrategyPrisoner | 2997 |
+| HardMajorityPrisoner vs ProberPrisoner | 2997 |
+| AlwaysDefectPrisoner vs ContriteTitForTatPrisoner | 2997 |
+| AlwaysDefectPrisoner vs RemorsefulProberPrisoner | 2997 |
+| AlwaysDefectPrisoner vs AdaptiveTitForTatPrisoner | 2997 |
+| AlwaysDefectPrisoner vs HandshakePrisoner | 2997 |
+| AlwaysDefectPrisoner vs HardTitForTatPrisoner | 2997 |
+| AlwaysDefectPrisoner vs APavlovPrisoner | 2997 |
+| SouthamptonPrisoner vs ContriteTitForTatPrisoner | 2998 |
+| SouthamptonPrisoner vs GradualTitForTatPrisoner | 2998 |
+| CollectiveStrategyPrisoner vs CollectiveStrategyPrisoner | 2998 |
+| HandshakePrisoner vs GradualTitForTatPrisoner | 3000 |
+| AlwaysDefectPrisoner vs HardMajorityPrisoner | 3000 |
+| MistrustPrisoner vs AlwaysDefectPrisoner | 3000 |
+| HardMajorityPrisoner vs AlwaysDefectPrisoner | 3000 |
+| HandshakePrisoner vs ContriteTitForTatPrisoner | 3000 |
+| MistrustPrisoner vs MistrustPrisoner | 3000 |
+| AlwaysDefectPrisoner vs AlwaysDefectPrisoner | 3000 |
+| HardMajorityPrisoner vs HardMajorityPrisoner | 3000 |
+| MistrustPrisoner vs HardMajorityPrisoner | 3000 |
+| AlwaysDefectPrisoner vs MistrustPrisoner | 3000 |
+| HardMajorityPrisoner vs MistrustPrisoner | 3000 |
+| SouthamptonPrisoner vs HardGoByMajorityPrisoner | 3001 |
+| SouthamptonPrisoner vs TasakiPrisoner | 3001 |
+| SouthamptonPrisoner vs AdaptiveTitForTatPrisoner | 3001 |
+| SouthamptonPrisoner vs JossPrisoner | 3001 |
+| SouthamptonPrisoner vs APavlovPrisoner | 3001 |
+| Fortress4Prisoner vs SpitePrisoner | 3001 |
+| SouthamptonPrisoner vs TitForTatPrisoner | 3001 |
+| SouthamptonPrisoner vs RemorsefulProberPrisoner | 3001 |
+| HandshakePrisoner vs TitForTatPrisoner | 3003 |
+| HandshakePrisoner vs APavlovPrisoner | 3003 |
+| HandshakePrisoner vs GoByMajorityPrisoner | 3003 |
+| HandshakePrisoner vs JossPrisoner | 3003 |
+| HandshakePrisoner vs AdaptiveTitForTatPrisoner | 3003 |
+| HandshakePrisoner vs RemorsefulProberPrisoner | 3003 |
+| HandshakePrisoner vs TasakiPrisoner | 3003 |
+| HandshakePrisoner vs SouthamptonPrisoner | 3003 |
+| LimitedGrudgePrisoner vs SouthamptonPrisoner | 3004 |
+| ProberPrisoner vs SouthamptonPrisoner | 3004 |
+| SouthamptonPrisoner vs CollectiveStrategyPrisoner | 3004 |
+| TtftPrisoner vs SouthamptonPrisoner | 3004 |
+| SouthamptonPrisoner vs LimitedGrudgePrisoner | 3004 |
+| Fortress3Prisoner vs SpitePrisoner | 3004 |
+| PunisherPrisoner vs SouthamptonPrisoner | 3004 |
+| APavlovPrisoner vs HardMajorityPrisoner | 3004 |
+| HardTitForTatPrisoner vs SouthamptonPrisoner | 3004 |
+| SouthamptonPrisoner vs HardTitForTatPrisoner | 3004 |
+| SouthamptonPrisoner vs ProberPrisoner | 3004 |
+| SouthamptonPrisoner vs TtftPrisoner | 3004 |
+| CollectiveStrategyPrisoner vs SouthamptonPrisoner | 3004 |
+| SouthamptonPrisoner vs PunisherPrisoner | 3004 |
+| HandshakePrisoner vs MistrustPrisoner | 3006 |
+| HardMajorityPrisoner vs TtftPrisoner | 3006 |
+| LimitedGrudgePrisoner vs ProberPrisoner | 3006 |
+| MistrustPrisoner vs HardGoByMajorityPrisoner | 3006 |
+| HandshakePrisoner vs ProberPrisoner | 3006 |
+| PunisherPrisoner vs HardMajorityPrisoner | 3006 |
+| HardMajorityPrisoner vs PunisherPrisoner | 3006 |
+| PunisherPrisoner vs HandshakePrisoner | 3006 |
+| HardGoByMajorityPrisoner vs HandshakePrisoner | 3006 |
+| PunisherPrisoner vs MistrustPrisoner | 3006 |
+| LimitedGrudgePrisoner vs HardMajorityPrisoner | 3006 |
+| ProberPrisoner vs GoByMajorityPrisoner | 3006 |
+| ProberPrisoner vs HandshakePrisoner | 3006 |
+| HardMajorityPrisoner vs HardGoByMajorityPrisoner | 3006 |
+| HardGoByMajorityPrisoner vs MistrustPrisoner | 3006 |
+| MistrustPrisoner vs HandshakePrisoner | 3006 |
+| HardMajorityPrisoner vs HardTitForTatPrisoner | 3006 |
+| CollectiveStrategyPrisoner vs ProberPrisoner | 3006 |
+| CollectiveStrategyPrisoner vs MistrustPrisoner | 3006 |
+| MistrustPrisoner vs CollectiveStrategyPrisoner | 3006 |
+| HardGoByMajorityPrisoner vs ProberPrisoner | 3006 |
+| ProberPrisoner vs HardTitForTatPrisoner | 3006 |
+| TtftPrisoner vs HandshakePrisoner | 3006 |
+| HardTitForTatPrisoner vs HandshakePrisoner | 3006 |
+| MistrustPrisoner vs LimitedGrudgePrisoner | 3006 |
+| HandshakePrisoner vs PunisherPrisoner | 3006 |
+| LimitedGrudgePrisoner vs HandshakePrisoner | 3006 |
+| ProberPrisoner vs HardGoByMajorityPrisoner | 3006 |
+| ProberPrisoner vs LimitedGrudgePrisoner | 3006 |
+| HandshakePrisoner vs HardGoByMajorityPrisoner | 3006 |
+| HandshakePrisoner vs TtftPrisoner | 3006 |
+| TtftPrisoner vs HardMajorityPrisoner | 3006 |
+| HardTitForTatPrisoner vs ProberPrisoner | 3006 |
+| HandshakePrisoner vs LimitedGrudgePrisoner | 3006 |
+| HardMajorityPrisoner vs CollectiveStrategyPrisoner | 3006 |
+| HardGoByMajorityPrisoner vs HardMajorityPrisoner | 3006 |
+| HandshakePrisoner vs HardTitForTatPrisoner | 3006 |
+| MistrustPrisoner vs HardTitForTatPrisoner | 3006 |
+| TtftPrisoner vs MistrustPrisoner | 3006 |
+| HardTitForTatPrisoner vs HardMajorityPrisoner | 3006 |
+| CollectiveStrategyPrisoner vs HandshakePrisoner | 3006 |
+| GoByMajorityPrisoner vs ProberPrisoner | 3006 |
+| MistrustPrisoner vs PunisherPrisoner | 3006 |
+| HardTitForTatPrisoner vs MistrustPrisoner | 3006 |
+| LimitedGrudgePrisoner vs MistrustPrisoner | 3006 |
+| ProberPrisoner vs AdaptiveTitForTatPrisoner | 3006 |
+| MistrustPrisoner vs TtftPrisoner | 3006 |
+| HandshakePrisoner vs CollectiveStrategyPrisoner | 3006 |
+| ProberPrisoner vs CollectiveStrategyPrisoner | 3006 |
+| PunisherPrisoner vs ProberPrisoner | 3006 |
+| ProberPrisoner vs PunisherPrisoner | 3006 |
+| HardMajorityPrisoner vs LimitedGrudgePrisoner | 3006 |
+| CollectiveStrategyPrisoner vs HardMajorityPrisoner | 3006 |
+| AdaptiveTitForTatPrisoner vs ProberPrisoner | 3006 |
+| RemorsefulProberPrisoner vs CollectiveStrategyPrisoner | 3007 |
+| JossPrisoner vs CollectiveStrategyPrisoner | 3007 |
+| PunisherPrisoner vs CollectiveStrategyPrisoner | 3007 |
+| LimitedGrudgePrisoner vs CollectiveStrategyPrisoner | 3007 |
+| ContriteTitForTatPrisoner vs CollectiveStrategyPrisoner | 3007 |
+| GradualTitForTatPrisoner vs CollectiveStrategyPrisoner | 3007 |
+| AdaptiveTitForTatPrisoner vs CollectiveStrategyPrisoner | 3007 |
+| HardGoByMajorityPrisoner vs CollectiveStrategyPrisoner | 3007 |
+| APavlovPrisoner vs CollectiveStrategyPrisoner | 3007 |
+| TitForTatPrisoner vs CollectiveStrategyPrisoner | 3007 |
+| TasakiPrisoner vs CollectiveStrategyPrisoner | 3007 |
+| HardTitForTatPrisoner vs CollectiveStrategyPrisoner | 3007 |
+| TtftPrisoner vs CollectiveStrategyPrisoner | 3007 |
+| HardGoByMajorityPrisoner vs AlwaysDefectPrisoner | 3009 |
+| HandshakePrisoner vs HardMajorityPrisoner | 3009 |
+| TtftPrisoner vs AlwaysDefectPrisoner | 3009 |
+| ProberPrisoner vs AlwaysDefectPrisoner | 3009 |
+| GoByMajorityPrisoner vs AlwaysDefectPrisoner | 3009 |
+| SpitePrisoner vs AlwaysDefectPrisoner | 3009 |
+| RemorsefulProberPrisoner vs AlwaysDefectPrisoner | 3009 |
+| TitForTatPrisoner vs AlwaysDefectPrisoner | 3009 |
+| GradualTitForTatPrisoner vs AlwaysDefectPrisoner | 3009 |
+| APavlovPrisoner vs AlwaysDefectPrisoner | 3009 |
+| PunisherPrisoner vs AlwaysDefectPrisoner | 3009 |
+| HandshakePrisoner vs AlwaysDefectPrisoner | 3009 |
+| TasakiPrisoner vs AlwaysDefectPrisoner | 3009 |
+| ProberPrisoner vs HardMajorityPrisoner | 3009 |
+| LimitedGrudgePrisoner vs AlwaysDefectPrisoner | 3009 |
+| HardTitForTatPrisoner vs AlwaysDefectPrisoner | 3009 |
+| ContriteTitForTatPrisoner vs AlwaysDefectPrisoner | 3009 |
+| JossPrisoner vs AlwaysDefectPrisoner | 3009 |
+| AdaptiveTitForTatPrisoner vs AlwaysDefectPrisoner | 3009 |
+| CollectiveStrategyPrisoner vs AlwaysDefectPrisoner | 3009 |
+| ProberPrisoner vs TtftPrisoner | 3012 |
+| TtftPrisoner vs ProberPrisoner | 3012 |
+| MistrustPrisoner vs SouthamptonPrisoner | 3012 |
+| SouthamptonPrisoner vs MistrustPrisoner | 3012 |
+| HardMajorityPrisoner vs SouthamptonPrisoner | 3012 |
+| SouthamptonPrisoner vs HardMajorityPrisoner | 3012 |
+| TitForTatPrisoner vs SouthamptonPrisoner | 3013 |
+| HardGoByMajorityPrisoner vs SouthamptonPrisoner | 3013 |
+| AdaptiveTitForTatPrisoner vs SouthamptonPrisoner | 3013 |
+| APavlovPrisoner vs SouthamptonPrisoner | 3013 |
+| TasakiPrisoner vs SouthamptonPrisoner | 3013 |
+| RemorsefulProberPrisoner vs SouthamptonPrisoner | 3013 |
+| JossPrisoner vs SouthamptonPrisoner | 3013 |
+| APavlovPrisoner vs HandshakePrisoner | 3015 |
+| GoByMajorityPrisoner vs HandshakePrisoner | 3015 |
+| RemorsefulProberPrisoner vs HandshakePrisoner | 3015 |
+| TitForTatPrisoner vs HandshakePrisoner | 3015 |
+| TasakiPrisoner vs HandshakePrisoner | 3015 |
+| SouthamptonPrisoner vs HandshakePrisoner | 3015 |
+| AdaptiveTitForTatPrisoner vs HandshakePrisoner | 3015 |
+| JossPrisoner vs HandshakePrisoner | 3015 |
+| GoByMajorityPrisoner vs CollectiveStrategyPrisoner | 3016 |
+| APavlovPrisoner vs MistrustPrisoner | 3016 |
+| TwoTitsForTatPrisoner vs CollectiveStrategyPrisoner | 3016 |
+| MistrustPrisoner vs APavlovPrisoner | 3016 |
+| SouthamptonPrisoner vs AlwaysDefectPrisoner | 3018 |
+| TwoTitsForTatPrisoner vs AlwaysDefectPrisoner | 3018 |
+| HardGoByMajorityPrisoner vs Fortress3Prisoner | 3018 |
+| ProberPrisoner vs APavlovPrisoner | 3018 |
+| APavlovPrisoner vs ProberPrisoner | 3018 |
+| RandomPrisoner vs HardMajorityPrisoner | 3021 |
+| ContriteTitForTatPrisoner vs SouthamptonPrisoner | 3022 |
+| GradualTitForTatPrisoner vs SouthamptonPrisoner | 3022 |
+| GoByMajorityPrisoner vs SouthamptonPrisoner | 3023 |
+| TwoTitsForTatPrisoner vs SouthamptonPrisoner | 3023 |
+| ContriteTitForTatPrisoner vs HandshakePrisoner | 3024 |
+| GradualTitForTatPrisoner vs HandshakePrisoner | 3024 |
+| TwoTitsForTatPrisoner vs HandshakePrisoner | 3025 |
+| SpitePrisoner vs CollectiveStrategyPrisoner | 3025 |
+| ProberPrisoner vs TasakiPrisoner | 3030 |
+| TasakiPrisoner vs ProberPrisoner | 3030 |
+| SpitePrisoner vs SouthamptonPrisoner | 3032 |
+| AdaptivePrisoner vs SouthamptonPrisoner | 3032 |
+| SpitePrisoner vs HandshakePrisoner | 3033 |
+| AdaptivePrisoner vs RemorsefulProberPrisoner | 3033 |
+| TasakiPrisoner vs HardMajorityPrisoner | 3036 |
+| MistrustPrisoner vs TasakiPrisoner | 3036 |
+| HardMajorityPrisoner vs TasakiPrisoner | 3036 |
+| TasakiPrisoner vs MistrustPrisoner | 3036 |
+| AdaptivePrisoner vs HandshakePrisoner | 3043 |
+| AdaptivePrisoner vs ProberPrisoner | 3043 |
+| AdaptivePrisoner vs CollectiveStrategyPrisoner | 3043 |
+| JossPrisoner vs OmegaTitForTatPrisoner | 3046 |
+| OmegaTitForTatPrisoner vs RemorsefulProberPrisoner | 3046 |
+| OmegaTitForTatPrisoner vs JossPrisoner | 3046 |
+| RemorsefulProberPrisoner vs OmegaTitForTatPrisoner | 3046 |
+| HardMajorityPrisoner vs APavlovPrisoner | 3052 |
+| AdaptivePrisoner vs AlwaysDefectPrisoner | 3054 |
+| OmegaTitForTatPrisoner vs MistrustPrisoner | 3096 |
+| MistrustPrisoner vs OmegaTitForTatPrisoner | 3096 |
+| OmegaTitForTatPrisoner vs HardMajorityPrisoner | 3096 |
+| HardMajorityPrisoner vs OmegaTitForTatPrisoner | 3096 |
+| AdaptivePrisoner vs MistrustPrisoner | 3108 |
+| MistrustPrisoner vs AdaptivePrisoner | 3108 |
+| PerKindPrisoner vs RandomPrisoner | 3110 |
+| MistrustPrisoner vs JossPrisoner | 3150 |
+| JossPrisoner vs ProberPrisoner | 3150 |
+| ProberPrisoner vs JossPrisoner | 3150 |
+| JossPrisoner vs MistrustPrisoner | 3150 |
+| HardMajorityPrisoner vs JossPrisoner | 3150 |
+| JossPrisoner vs HardMajorityPrisoner | 3150 |
+| AdaptivePrisoner vs JossPrisoner | 3162 |
+| UpsetPrisoner vs TwoTitsForTatPrisoner | 3200 |
+| TtftPrisoner vs RandomPrisoner | 3209 |
+| JossPrisoner vs TitForTatPrisoner | 3223 |
+| TitForTatPrisoner vs JossPrisoner | 3235 |
+| AdaptivePrisoner vs HardGoByMajorityPrisoner | 3241 |
+| HardGoByMajorityPrisoner vs AdaptivePrisoner | 3277 |
+| RandomPrisoner vs ContriteTitForTatPrisoner | 3353 |
+| MistrustPrisoner vs RtftPrisoner | 3469 |
+| RtftPrisoner vs FirmButFairPrisoner | 3470 |
+| TitForTatPrisoner vs RtftPrisoner | 3470 |
+| RtftPrisoner vs TitForTatPrisoner | 3470 |
+| FirmButFairPrisoner vs RtftPrisoner | 3470 |
+| RtftPrisoner vs MistrustPrisoner | 3481 |
+| Fortress4Prisoner vs TwoTitsForTatPrisoner | 3501 |
+| Fortress4Prisoner vs SoftGrudgerPrisoner | 3504 |
+| Fortress4Prisoner vs ContriteTitForTatPrisoner | 3505 |
+| ContriteTitForTatPrisoner vs RtftPrisoner | 3545 |
+| GradualTitForTatPrisoner vs RtftPrisoner | 3545 |
+| RtftPrisoner vs PerNastyPrisoner | 3586 |
+| SoftGrudgerPrisoner vs RandomPrisoner | 3593 |
+| Fortress3Prisoner vs TwoTitsForTatPrisoner | 3594 |
+| Fortress3Prisoner vs ContriteTitForTatPrisoner | 3598 |
+| GenerousTitForTatPrisoner vs RtftPrisoner | 3637 |
+| SoftGrudgerPrisoner vs Fortress3Prisoner | 3667 |
+| HardGoByMajorityPrisoner vs RtftPrisoner | 3668 |
+| SoftGrudgerPrisoner vs PerKindPrisoner | 3670 |
+| PerKindPrisoner vs SoftGrudgerPrisoner | 3670 |
+| Fortress3Prisoner vs SoftGrudgerPrisoner | 3679 |
+| AdaptiveTitForTatPrisoner vs RtftPrisoner | 3708 |
+| HardMajorityPrisoner vs RtftPrisoner | 3716 |
+| TwoTitsForTatPrisoner vs RtftPrisoner | 3717 |
+| AlwaysCooperatePrisoner vs RtftPrisoner | 3717 |
+| SpitePrisoner vs RtftPrisoner | 3717 |
+| GoByMajorityPrisoner vs RtftPrisoner | 3717 |
+| TwoTitsForTatPrisoner vs AdaptivePrisoner | 3752 |
+| UpsetPrisoner vs RandomPrisoner | 3772 |
+| RandomPrisoner vs GradualTitForTatPrisoner | 3782 |
+| JossPrisoner vs UpsetPrisoner | 3793 |
+| AdaptivePrisoner vs HardTitForTatPrisoner | 3794 |
+| AdaptivePrisoner vs LimitedGrudgePrisoner | 3794 |
+| AdaptivePrisoner vs SoftGrudgerPrisoner | 3795 |
+| RandomPrisoner vs AdaptiveTitForTatPrisoner | 3850 |
+| RemorsefulProberPrisoner vs UpsetPrisoner | 3860 |
+| AdaptiveTitForTatPrisoner vs AdaptivePrisoner | 3905 |
+| ProberPrisoner vs RemorsefulProberPrisoner | 3907 |
+| MistrustPrisoner vs RemorsefulProberPrisoner | 3916 |
+| RemorsefulProberPrisoner vs MistrustPrisoner | 3916 |
+| RemorsefulProberPrisoner vs ProberPrisoner | 3919 |
+| PavlovPrisoner vs RandomPrisoner | 3936 |
+| PavlovPrisoner vs RtftPrisoner | 3937 |
+| JossPrisoner vs RandomPrisoner | 3939 |
+| UpsetPrisoner vs RtftPrisoner | 3965 |
+| RandomPrisoner vs UpsetPrisoner | 3988 |
+| CollectiveStrategyPrisoner vs UpsetPrisoner | 3989 |
+| AdaptiveTitForTatPrisoner vs RandomPrisoner | 3994 |
+| PerKindPrisoner vs TwoTitsForTatPrisoner | 3996 |
+| PerKindPrisoner vs PerNastyPrisoner | 3996 |
+| TtftPrisoner vs PerNastyPrisoner | 3998 |
+| PerKindPrisoner vs ContriteTitForTatPrisoner | 3999 |
+| UpsetPrisoner vs TtftPrisoner | 4000 |
+| GradualTitForTatPrisoner vs UpsetPrisoner | 4000 |
+| UpsetPrisoner vs AdaptiveTitForTatPrisoner | 4000 |
+| ContriteTitForTatPrisoner vs UpsetPrisoner | 4000 |
+| UpsetPrisoner vs MistrustPrisoner | 4000 |
+| TitForTatPrisoner vs UpsetPrisoner | 4000 |
+| UpsetPrisoner vs GradualTitForTatPrisoner | 4000 |
+| AdaptiveTitForTatPrisoner vs UpsetPrisoner | 4000 |
+| UpsetPrisoner vs TitForTatPrisoner | 4000 |
+| TtftPrisoner vs UpsetPrisoner | 4000 |
+| UpsetPrisoner vs ContriteTitForTatPrisoner | 4000 |
+| MistrustPrisoner vs UpsetPrisoner | 4000 |
+| UpsetPrisoner vs CollectiveStrategyPrisoner | 4001 |
+| RemorsefulProberPrisoner vs PavlovPrisoner | 4002 |
+| HardGoByMajorityPrisoner vs RandomPrisoner | 4006 |
+| RandomPrisoner vs HardGoByMajorityPrisoner | 4006 |
+| RtftPrisoner vs RandomPrisoner | 4013 |
+| RtftPrisoner vs UpsetPrisoner | 4025 |
+| RemorsefulProberPrisoner vs RandomPrisoner | 4052 |
+| PerKindPrisoner vs RtftPrisoner | 4073 |
+| UpsetPrisoner vs RemorsefulProberPrisoner | 4076 |
+| SoftGrudgerPrisoner vs RtftPrisoner | 4088 |
+| RandomPrisoner vs TitForTatPrisoner | 4091 |
+| RandomPrisoner vs CollectiveStrategyPrisoner | 4094 |
+| ProberPrisoner vs RandomPrisoner | 4094 |
+| RandomPrisoner vs ProberPrisoner | 4094 |
+| CollectiveStrategyPrisoner vs RandomPrisoner | 4094 |
+| RandomPrisoner vs MistrustPrisoner | 4102 |
+| MistrustPrisoner vs RandomPrisoner | 4102 |
+| TitForTatPrisoner vs RandomPrisoner | 4103 |
+| RandomPrisoner vs PavlovPrisoner | 4104 |
+| RemorsefulProberPrisoner vs RtftPrisoner | 4107 |
+| RtftPrisoner vs RemorsefulProberPrisoner | 4119 |
+| JossPrisoner vs Fortress4Prisoner | 4123 |
+| Fortress4Prisoner vs RemorsefulProberPrisoner | 4132 |
+| RemorsefulProberPrisoner vs PerNastyPrisoner | 4135 |
+| RandomPrisoner vs RemorsefulProberPrisoner | 4172 |
+| JossPrisoner vs PerNastyPrisoner | 4183 |
+| MistrustPrisoner vs Fortress4Prisoner | 4189 |
+| PavlovPrisoner vs RemorsefulProberPrisoner | 4194 |
+| Fortress4Prisoner vs ProberPrisoner | 4197 |
+| TtftPrisoner vs Fortress4Prisoner | 4197 |
+| Fortress4Prisoner vs TitForTatPrisoner | 4198 |
+| TitForTatPrisoner vs Fortress4Prisoner | 4198 |
+| Fortress4Prisoner vs MistrustPrisoner | 4201 |
+| Fortress4Prisoner vs TtftPrisoner | 4209 |
+| ProberPrisoner vs Fortress4Prisoner | 4209 |
+| UpsetPrisoner vs JossPrisoner | 4213 |
+| RandomPrisoner vs RtftPrisoner | 4217 |
+| RtftPrisoner vs PavlovPrisoner | 4237 |
+| Fortress4Prisoner vs JossPrisoner | 4255 |
+| RemorsefulProberPrisoner vs Fortress4Prisoner | 4276 |
+| RtftPrisoner vs SoftGrudgerPrisoner | 4280 |
+| ProberPrisoner vs PerNastyPrisoner | 4328 |
+| MistrustPrisoner vs PerNastyPrisoner | 4329 |
+| TitForTatPrisoner vs PerNastyPrisoner | 4330 |
+| FirmButFairPrisoner vs PerNastyPrisoner | 4330 |
+| PerNastyPrisoner vs TitForTatPrisoner | 4330 |
+| ContriteTitForTatPrisoner vs PerNastyPrisoner | 4330 |
+| PerNastyPrisoner vs ContriteTitForTatPrisoner | 4330 |
+| Fortress4Prisoner vs GradualTitForTatPrisoner | 4330 |
+| GradualTitForTatPrisoner vs Fortress4Prisoner | 4330 |
+| PerNastyPrisoner vs GradualTitForTatPrisoner | 4330 |
+| PerNastyPrisoner vs FirmButFairPrisoner | 4330 |
+| GradualTitForTatPrisoner vs PerNastyPrisoner | 4330 |
+| PerNastyPrisoner vs MistrustPrisoner | 4341 |
+| PerNastyPrisoner vs ProberPrisoner | 4352 |
+| GradualTitForTatPrisoner vs RandomPrisoner | 4358 |
+| RandomPrisoner vs JossPrisoner | 4359 |
+| PerNastyPrisoner vs RemorsefulProberPrisoner | 4363 |
+| JossPrisoner vs RtftPrisoner | 4380 |
+| RemorsefulProberPrisoner vs FirmButFairPrisoner | 4390 |
+| JossPrisoner vs Fortress3Prisoner | 4414 |
+| Fortress3Prisoner vs RemorsefulProberPrisoner | 4427 |
+| RemorsefulProberPrisoner vs Fortress3Prisoner | 4439 |
+| Fortress3Prisoner vs RtftPrisoner | 4470 |
+| MistrustPrisoner vs Fortress3Prisoner | 4489 |
+| TitForTatPrisoner vs Fortress3Prisoner | 4498 |
+| Fortress3Prisoner vs TitForTatPrisoner | 4498 |
+| Fortress3Prisoner vs MistrustPrisoner | 4501 |
+| ProberPrisoner vs RtftPrisoner | 4506 |
+| RtftPrisoner vs ProberPrisoner | 4530 |
+| RtftPrisoner vs Fortress3Prisoner | 4542 |
+| PerNastyPrisoner vs RtftPrisoner | 4546 |
+| RtftPrisoner vs JossPrisoner | 4548 |
+| GenerousTitForTatPrisoner vs PerNastyPrisoner | 4551 |
+| Fortress3Prisoner vs JossPrisoner | 4582 |
+| TitForTatPrisoner vs RemorsefulProberPrisoner | 4610 |
+| RemorsefulProberPrisoner vs TitForTatPrisoner | 4610 |
+| FirmButFairPrisoner vs RemorsefulProberPrisoner | 4630 |
+| UpsetPrisoner vs GoByMajorityPrisoner | 4652 |
+| UpsetPrisoner vs HardMajorityPrisoner | 4661 |
+| HardMajorityPrisoner vs PerNastyPrisoner | 4662 |
+| HardGoByMajorityPrisoner vs PerNastyPrisoner | 4663 |
+| AdaptiveTitForTatPrisoner vs PerNastyPrisoner | 4663 |
+| AlwaysCooperatePrisoner vs PerNastyPrisoner | 4663 |
+| GoByMajorityPrisoner vs PerNastyPrisoner | 4663 |
+| TwoTitsForTatPrisoner vs PerNastyPrisoner | 4663 |
+| SpitePrisoner vs PerNastyPrisoner | 4663 |
+| HardMajorityPrisoner vs UpsetPrisoner | 4673 |
+| GoByMajorityPrisoner vs UpsetPrisoner | 4676 |
+| ContriteTitForTatPrisoner vs RandomPrisoner | 4685 |
+| HardMajorityPrisoner vs RandomPrisoner | 4689 |
+| PerNastyPrisoner vs JossPrisoner | 4699 |
+| Fortress3Prisoner vs GradualTitForTatPrisoner | 4705 |
+| RandomPrisoner vs SoftGrudgerPrisoner | 4709 |
+| GradualTitForTatPrisoner vs Fortress3Prisoner | 4717 |
+| JossPrisoner vs PavlovPrisoner | 4741 |
+| PerKindPrisoner vs RemorsefulProberPrisoner | 4742 |
+| PerNastyPrisoner vs RandomPrisoner | 4764 |
+| GoByMajorityPrisoner vs RandomPrisoner | 4773 |
+| JossPrisoner vs PerKindPrisoner | 4800 |
+| PerNastyPrisoner vs PavlovPrisoner | 4828 |
+| FirmButFairPrisoner vs RandomPrisoner | 4833 |
+| GoByMajorityPrisoner vs AdaptivePrisoner | 4883 |
+| PerKindPrisoner vs ProberPrisoner | 4987 |
+| UpsetPrisoner vs HardGoByMajorityPrisoner | 4989 |
+| SpitePrisoner vs AdaptivePrisoner | 4993 |
+| MistrustPrisoner vs PavlovPrisoner | 4995 |
+| PerKindPrisoner vs TitForTatPrisoner | 4995 |
+| PerKindPrisoner vs GradualTitForTatPrisoner | 4995 |
+| PerKindPrisoner vs TtftPrisoner | 4995 |
+| PerKindPrisoner vs MistrustPrisoner | 4998 |
+| MistrustPrisoner vs PerKindPrisoner | 4998 |
+| ProberPrisoner vs PerKindPrisoner | 4999 |
+| HardGoByMajorityPrisoner vs UpsetPrisoner | 5001 |
+| GradualTitForTatPrisoner vs PerKindPrisoner | 5007 |
+| TitForTatPrisoner vs PerKindPrisoner | 5007 |
+| TtftPrisoner vs PerKindPrisoner | 5007 |
+| PavlovPrisoner vs MistrustPrisoner | 5007 |
+| PavlovPrisoner vs JossPrisoner | 5017 |
+| RemorsefulProberPrisoner vs PerKindPrisoner | 5030 |
+| PerKindPrisoner vs JossPrisoner | 5064 |
+| RtftPrisoner vs PerKindPrisoner | 5117 |
+| RtftPrisoner vs OmegaTitForTatPrisoner | 5189 |
+| RandomPrisoner vs PerKindPrisoner | 5222 |
+| RtftPrisoner vs TasakiPrisoner | 5233 |
+| RtftPrisoner vs AdaptivePrisoner | 5255 |
+| RtftPrisoner vs TtftPrisoner | 5265 |
+| RtftPrisoner vs APavlovPrisoner | 5266 |
+| RtftPrisoner vs HardTitForTatPrisoner | 5268 |
+| RtftPrisoner vs PunisherPrisoner | 5268 |
+| RtftPrisoner vs LimitedGrudgePrisoner | 5268 |
+| RtftPrisoner vs SouthamptonPrisoner | 5272 |
+| RtftPrisoner vs CollectiveStrategyPrisoner | 5275 |
+| RtftPrisoner vs HandshakePrisoner | 5284 |
+| RtftPrisoner vs AlwaysDefectPrisoner | 5286 |
+| FirmButFairPrisoner vs AdaptivePrisoner | 5300 |
+| PavlovPrisoner vs UpsetPrisoner | 5329 |
+| PerNastyPrisoner vs UpsetPrisoner | 5329 |
+| FirmButFairPrisoner vs UpsetPrisoner | 5329 |
+| UpsetPrisoner vs PerKindPrisoner | 5340 |
+| PavlovPrisoner vs PerKindPrisoner | 5340 |
+| FirmButFairPrisoner vs PerKindPrisoner | 5340 |
+| TwoTitsForTatPrisoner vs RandomPrisoner | 5359 |
+| RtftPrisoner vs Fortress4Prisoner | 5378 |
+| RandomPrisoner vs TtftPrisoner | 5381 |
+| ContriteTitForTatPrisoner vs Fortress4Prisoner | 5485 |
+| SoftGrudgerPrisoner vs Fortress4Prisoner | 5496 |
+| TwoTitsForTatPrisoner vs Fortress4Prisoner | 5505 |
+| JossPrisoner vs FirmButFairPrisoner | 5554 |
+| TwoTitsForTatPrisoner vs UpsetPrisoner | 5600 |
+| GenerousTitForTatPrisoner vs RandomPrisoner | 5689 |
+| HardMajorityPrisoner vs RemorsefulProberPrisoner | 5703 |
+| PerKindPrisoner vs OmegaTitForTatPrisoner | 5773 |
+| Fortress4Prisoner vs AdaptivePrisoner | 5962 |
+| PerKindPrisoner vs AdaptivePrisoner | 5963 |
+| SpitePrisoner vs RandomPrisoner | 5971 |
+| Fortress4Prisoner vs TasakiPrisoner | 5980 |
+| Fortress4Prisoner vs APavlovPrisoner | 5980 |
+| PerKindPrisoner vs SouthamptonPrisoner | 5983 |
+| PerKindPrisoner vs Fortress3Prisoner | 5983 |
+| PerKindPrisoner vs TasakiPrisoner | 5985 |
+| FirmButFairPrisoner vs JossPrisoner | 5986 |
+| ProberPrisoner vs TitForTatPrisoner | 5991 |
+| Fortress4Prisoner vs SouthamptonPrisoner | 5991 |
+| Fortress4Prisoner vs AdaptiveTitForTatPrisoner | 5991 |
+| Fortress4Prisoner vs HardGoByMajorityPrisoner | 5991 |
+| PerKindPrisoner vs APavlovPrisoner | 5991 |
+| SoftGrudgerPrisoner vs SouthamptonPrisoner | 5992 |
+| Fortress4Prisoner vs HandshakePrisoner | 5994 |
+| PerKindPrisoner vs Fortress4Prisoner | 5994 |
+| PerKindPrisoner vs HandshakePrisoner | 5994 |
+| Fortress4Prisoner vs CollectiveStrategyPrisoner | 5994 |
+| PerKindPrisoner vs HardGoByMajorityPrisoner | 5994 |
+| SoftGrudgerPrisoner vs HandshakePrisoner | 5994 |
+| PerKindPrisoner vs GoByMajorityPrisoner | 5994 |
+| PerKindPrisoner vs CollectiveStrategyPrisoner | 5994 |
+| Fortress4Prisoner vs GoByMajorityPrisoner | 5994 |
+| Fortress4Prisoner vs HardTitForTatPrisoner | 5994 |
+| PerKindPrisoner vs LimitedGrudgePrisoner | 5994 |
+| MistrustPrisoner vs ProberPrisoner | 5994 |
+| Fortress4Prisoner vs PunisherPrisoner | 5994 |
+| Fortress4Prisoner vs LimitedGrudgePrisoner | 5994 |
+| ProberPrisoner vs MistrustPrisoner | 5994 |
+| PerKindPrisoner vs PunisherPrisoner | 5994 |
+| SoftGrudgerPrisoner vs HardMajorityPrisoner | 5994 |
+| PerKindPrisoner vs AdaptiveTitForTatPrisoner | 5994 |
+| Fortress3Prisoner vs HardGoByMajorityPrisoner | 5994 |
+| PerKindPrisoner vs HardTitForTatPrisoner | 5994 |
+| SoftGrudgerPrisoner vs CollectiveStrategyPrisoner | 5995 |
+| Fortress4Prisoner vs HardMajorityPrisoner | 5997 |
+| Fortress4Prisoner vs AlwaysDefectPrisoner | 5997 |
+| SoftGrudgerPrisoner vs AlwaysDefectPrisoner | 5997 |
+| PerKindPrisoner vs HardMajorityPrisoner | 5997 |
+| PerKindPrisoner vs AlwaysDefectPrisoner | 5997 |
+| ContriteTitForTatPrisoner vs Fortress3Prisoner | 5998 |
+| MistrustPrisoner vs AdaptiveTitForTatPrisoner | 6000 |
+| AdaptiveTitForTatPrisoner vs MistrustPrisoner | 6000 |
+| FirmButFairPrisoner vs MistrustPrisoner | 6000 |
+| FirmButFairPrisoner vs HardMajorityPrisoner | 6000 |
+| GoByMajorityPrisoner vs HardMajorityPrisoner | 6000 |
+| TitForTatPrisoner vs MistrustPrisoner | 6000 |
+| GoByMajorityPrisoner vs MistrustPrisoner | 6000 |
+| TitForTatPrisoner vs HardMajorityPrisoner | 6000 |
+| HardMajorityPrisoner vs TitForTatPrisoner | 6000 |
+| HardMajorityPrisoner vs GoByMajorityPrisoner | 6000 |
+| MistrustPrisoner vs GoByMajorityPrisoner | 6000 |
+| MistrustPrisoner vs TitForTatPrisoner | 6000 |
+| MistrustPrisoner vs FirmButFairPrisoner | 6000 |
+| HardMajorityPrisoner vs AdaptiveTitForTatPrisoner | 6000 |
+| AdaptiveTitForTatPrisoner vs HardMajorityPrisoner | 6000 |
+| HardMajorityPrisoner vs FirmButFairPrisoner | 6000 |
+| TitForTatPrisoner vs ProberPrisoner | 6003 |
+| TwoTitsForTatPrisoner vs Fortress3Prisoner | 6018 |
+| RemorsefulProberPrisoner vs HardMajorityPrisoner | 6099 |
+| Fortress3Prisoner vs AdaptiveTitForTatPrisoner | 6297 |
+| AlwaysCooperatePrisoner vs RandomPrisoner | 6401 |
+| SpitePrisoner vs Fortress4Prisoner | 6421 |
+| RandomPrisoner vs Fortress3Prisoner | 6452 |
+| PerNastyPrisoner vs SoftGrudgerPrisoner | 6654 |
+| UpsetPrisoner vs LimitedGrudgePrisoner | 6656 |
+| UpsetPrisoner vs HardTitForTatPrisoner | 6656 |
+| UpsetPrisoner vs SoftGrudgerPrisoner | 6656 |
+| SpitePrisoner vs UpsetPrisoner | 6677 |
+| RandomPrisoner vs HardTitForTatPrisoner | 6804 |
+| RandomPrisoner vs LimitedGrudgePrisoner | 6804 |
+| AdaptivePrisoner vs HardMajorityPrisoner | 6971 |
+| SpitePrisoner vs Fortress3Prisoner | 6988 |
+| RandomPrisoner vs Fortress4Prisoner | 7068 |
+| GenerousTitForTatPrisoner vs PerKindPrisoner | 7221 |
+| RandomPrisoner vs OmegaTitForTatPrisoner | 7375 |
+| Fortress3Prisoner vs AdaptivePrisoner | 7447 |
+| GenerousTitForTatPrisoner vs UpsetPrisoner | 7452 |
+| Fortress3Prisoner vs TasakiPrisoner | 7462 |
+| Fortress3Prisoner vs APavlovPrisoner | 7474 |
+| Fortress3Prisoner vs TtftPrisoner | 7474 |
+| Fortress3Prisoner vs SouthamptonPrisoner | 7477 |
+| Fortress3Prisoner vs Fortress4Prisoner | 7480 |
+| Fortress3Prisoner vs GoByMajorityPrisoner | 7485 |
+| PavlovPrisoner vs SouthamptonPrisoner | 7486 |
+| Fortress3Prisoner vs HandshakePrisoner | 7488 |
+| FirmButFairPrisoner vs SouthamptonPrisoner | 7495 |
+| OmegaTitForTatPrisoner vs SouthamptonPrisoner | 7495 |
+| Fortress3Prisoner vs PunisherPrisoner | 7497 |
+| OmegaTitForTatPrisoner vs HandshakePrisoner | 7497 |
+| OmegaTitForTatPrisoner vs Fortress4Prisoner | 7497 |
+| FirmButFairPrisoner vs HandshakePrisoner | 7497 |
+| FirmButFairPrisoner vs Fortress4Prisoner | 7497 |
+| Fortress3Prisoner vs HardTitForTatPrisoner | 7497 |
+| PavlovPrisoner vs HandshakePrisoner | 7497 |
+| PavlovPrisoner vs HardMajorityPrisoner | 7497 |
+| PavlovPrisoner vs Fortress4Prisoner | 7497 |
+| Fortress3Prisoner vs CollectiveStrategyPrisoner | 7497 |
+| Fortress3Prisoner vs LimitedGrudgePrisoner | 7497 |
+| OmegaTitForTatPrisoner vs CollectiveStrategyPrisoner | 7498 |
+| FirmButFairPrisoner vs Fortress3Prisoner | 7498 |
+| PavlovPrisoner vs Fortress3Prisoner | 7498 |
+| FirmButFairPrisoner vs CollectiveStrategyPrisoner | 7498 |
+| PavlovPrisoner vs CollectiveStrategyPrisoner | 7498 |
+| OmegaTitForTatPrisoner vs Fortress3Prisoner | 7498 |
+| PavlovPrisoner vs AlwaysDefectPrisoner | 7500 |
+| Fortress3Prisoner vs HardMajorityPrisoner | 7500 |
+| Fortress3Prisoner vs AlwaysDefectPrisoner | 7500 |
+| FirmButFairPrisoner vs AlwaysDefectPrisoner | 7500 |
+| OmegaTitForTatPrisoner vs AlwaysDefectPrisoner | 7500 |
+| RandomPrisoner vs APavlovPrisoner | 7525 |
+| RandomPrisoner vs AdaptivePrisoner | 7539 |
+| RandomPrisoner vs TasakiPrisoner | 7544 |
+| RandomPrisoner vs SouthamptonPrisoner | 7559 |
+| RandomPrisoner vs PunisherPrisoner | 7567 |
+| RandomPrisoner vs HandshakePrisoner | 7578 |
+| RandomPrisoner vs AlwaysDefectPrisoner | 7581 |
+| PerNastyPrisoner vs TtftPrisoner | 7982 |
+| ContriteTitForTatPrisoner vs PerKindPrisoner | 7995 |
+| PerNastyPrisoner vs PerKindPrisoner | 8004 |
+| TwoTitsForTatPrisoner vs PerKindPrisoner | 8004 |
+| SpitePrisoner vs PerKindPrisoner | 8327 |
+| AlwaysCooperatePrisoner vs PerKindPrisoner | 8337 |
+| GenerousTitForTatPrisoner vs Fortress3Prisoner | 8448 |
+| GenerousTitForTatPrisoner vs AdaptivePrisoner | 8576 |
+| PerNastyPrisoner vs OmegaTitForTatPrisoner | 8768 |
+| GenerousTitForTatPrisoner vs Fortress4Prisoner | 8859 |
+| PerNastyPrisoner vs TasakiPrisoner | 8908 |
+| GenerousTitForTatPrisoner vs SouthamptonPrisoner | 8917 |
+| GenerousTitForTatPrisoner vs CollectiveStrategyPrisoner | 8920 |
+| GenerousTitForTatPrisoner vs AlwaysDefectPrisoner | 8922 |
+| GenerousTitForTatPrisoner vs HandshakePrisoner | 8928 |
+| PerNastyPrisoner vs AdaptivePrisoner | 8953 |
+| PerNastyPrisoner vs APavlovPrisoner | 8964 |
+| PerNastyPrisoner vs LimitedGrudgePrisoner | 8978 |
+| PerNastyPrisoner vs HardTitForTatPrisoner | 8978 |
+| PerNastyPrisoner vs PunisherPrisoner | 8978 |
+| PerNastyPrisoner vs SouthamptonPrisoner | 8989 |
+| PerNastyPrisoner vs HandshakePrisoner | 8992 |
+| PerNastyPrisoner vs Fortress4Prisoner | 8992 |
+| PerNastyPrisoner vs CollectiveStrategyPrisoner | 8992 |
+| PerNastyPrisoner vs Fortress3Prisoner | 9000 |
+| PerNastyPrisoner vs AlwaysDefectPrisoner | 9003 |
+| AdaptivePrisoner vs OmegaTitForTatPrisoner | 11367 |
+| UpsetPrisoner vs OmegaTitForTatPrisoner | 11488 |
+| AdaptivePrisoner vs TasakiPrisoner | 11755 |
+| AdaptivePrisoner vs PavlovPrisoner | 11880 |
+| AdaptivePrisoner vs PunisherPrisoner | 11886 |
+| AdaptivePrisoner vs APavlovPrisoner | 11886 |
+| UpsetPrisoner vs APavlovPrisoner | 11892 |
+| UpsetPrisoner vs TasakiPrisoner | 11904 |
+| UpsetPrisoner vs AdaptivePrisoner | 11920 |
+| AlwaysCooperatePrisoner vs AdaptivePrisoner | 11934 |
+| UpsetPrisoner vs SouthamptonPrisoner | 11960 |
+| UpsetPrisoner vs PunisherPrisoner | 11968 |
+| AlwaysCooperatePrisoner vs SouthamptonPrisoner | 11978 |
+| UpsetPrisoner vs ProberPrisoner | 11980 |
+| UpsetPrisoner vs Fortress3Prisoner | 11980 |
+| UpsetPrisoner vs HandshakePrisoner | 11980 |
+| UpsetPrisoner vs Fortress4Prisoner | 11980 |
+| AlwaysCooperatePrisoner vs HandshakePrisoner | 11989 |
+| AlwaysCooperatePrisoner vs Fortress4Prisoner | 11989 |
+| AlwaysCooperatePrisoner vs Fortress3Prisoner | 11989 |
+| AlwaysCooperatePrisoner vs CollectiveStrategyPrisoner | 11989 |
+| AlwaysCooperatePrisoner vs UpsetPrisoner | 11989 |
+| AlwaysCooperatePrisoner vs ProberPrisoner | 11989 |
+| UpsetPrisoner vs AlwaysDefectPrisoner | 12000 |
+| AlwaysCooperatePrisoner vs AlwaysDefectPrisoner | 12000 |

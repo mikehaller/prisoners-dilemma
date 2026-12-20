@@ -1,7 +1,10 @@
 package de.mhaller.pd.cli;
 
+import java.io.IOException;
+import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Properties;
 
 /**
  * Command line interface of the Prisoner's Dilemma simulation.
@@ -32,7 +35,7 @@ import java.util.List;
  * </p>
  *
  * <pre>
- * java -jar target/prisoners-dilemma-0.1.0.jar benchmark --rounds 500
+ * java -jar target/prisoners-dilemma-0.2.0.jar benchmark --rounds 500
  * </pre>
  *
  * @author Mike Haller
@@ -42,8 +45,8 @@ public final class Cli {
 	/** The application name, printed at startup. */
 	public static final String NAME = "prisoners-dilemma";
 
-	/** Version used when no implementation version is available (classpath run). */
-	private static final String FALLBACK_VERSION = "0.1.0";
+	/** Version used when neither the manifest nor the build resource carries one. */
+	private static final String FALLBACK_VERSION = "dev";
 
 	/** Exit code for usage errors. */
 	private static final int EXIT_USAGE = 1;
@@ -57,11 +60,32 @@ public final class Cli {
 
 	/**
 	 * @return the application version: the implementation version from the
-	 *         jar manifest when present, otherwise the fallback constant
+	 *         jar manifest, else the filtered build resource
+	 *         {@code /pd-version.properties}, else {@link #FALLBACK_VERSION}
 	 */
 	public static String version() {
 		String version = Cli.class.getPackage().getImplementationVersion();
+		if (version == null || version.isEmpty())
+			version = buildResourceVersion();
 		return version != null ? version : FALLBACK_VERSION;
+	}
+
+	/**
+	 * @return the version from the filtered build resource, or
+	 *         {@code null} when the resource is absent or unreadable
+	 */
+	private static String buildResourceVersion() {
+		try (InputStream in = Cli.class
+				.getResourceAsStream("/pd-version.properties")) {
+			if (in == null)
+				return null;
+			Properties properties = new Properties();
+			properties.load(in);
+			String version = properties.getProperty("version");
+			return version == null || version.isEmpty() ? null : version;
+		} catch (IOException e) {
+			return null;
+		}
 	}
 
 	/**
