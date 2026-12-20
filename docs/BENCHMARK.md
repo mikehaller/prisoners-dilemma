@@ -27,60 +27,64 @@ implemented in this project, run by `de.mhaller.pd.BenchmarkTest`.
   java -Dpd.seed=42 -cp target/classes:target/test-classes de.mhaller.pd.BenchmarkTest
   ```
 
-## Strategies in this run (20)
+## Strategies in this run (21)
 
 AlwaysCooperate, AlwaysDefect, Random, TitForTat, Mistrust, Spite,
 Pavlov, Prober, PerKind, PerNasty, GoByMajority, Punisher,
 TwoTitsForTat, Tasaki, HardGoByMajority, Joss, Rtft,
-GenerousTitForTat, Upset, LimitedGrudge.
+GenerousTitForTat, Upset, LimitedGrudge, GradualTitForTat.
+
+Not benchmarked: `ProbabilityCooperator` (SEP: Cp) — its default
+p = 0.5 would merely duplicate Random.
 
 ## Per-strategy summary
 
-Average months per matchup across all 20 opponents (seed 42):
+Average months per matchup across all 21 opponents (seed 42):
 
 | Rank | Strategy | Avg months | Worst game |
 |---|---|---:|---:|
-| 1 | Punisher | 1,487.0 | 3,009 |
-| 2 | Tasaki | 1,499.8 | 3,036 |
-| 3 | LimitedGrudge | 1,649.5 | 3,009 |
-| 4 | HardGoByMajority | 2,080.7 | 5,001 |
-| 5 | GenerousTitForTat | 2,134.4 | 5,290 |
-| 6 | GoByMajority | 2,233.4 | 6,000 |
-| 7 | TwoTitsForTat | 2,262.9 | 8,004 |
-| 8 | AlwaysDefect | 2,347.7 | 3,000 |
-| 9 | Spite | 2,361.1 | 8,327 |
-| 10 | TitForTat | 2,507.8 | 6,003 |
-| 11 | Pavlov | 2,545.8 | 7,500 |
-| 12 | Prober | 2,819.2 | 5,994 |
-| 13 | Joss | 2,957.9 | 4,800 |
-| 14 | Rtft | 3,384.1 | 5,286 |
-| 15 | Mistrust | 3,466.8 | 6,000 |
-| 16 | AlwaysCooperate | 3,646.1 | 12,000 |
-| 17 | PerKind | 4,080.8 | 5,997 |
-| 18 | Random | 4,159.8 | 7,581 |
-| 19 | PerNasty | 4,506.9 | 9,003 |
-| 20 | Upset | 5,187.8 | 12,000 |
+| 1 | Punisher (a.k.a. GRIM/Trigger) | 1,463.8 | 3,009 |
+| 2 | Tasaki | 1,476.0 | 3,036 |
+| 3 | LimitedGrudge | 1,618.5 | 3,009 |
+| 4 | GradualTitForTat | 1,960.8 | 5,007 |
+| 5 | HardGoByMajority | 2,029.2 | 5,001 |
+| 6 | GoByMajority | 2,174.7 | 6,000 |
+| 7 | TwoTitsForTat (a.k.a. TFTT) | 2,202.8 | 8,004 |
+| 8 | AlwaysDefect | 2,295.3 | 3,000 |
+| 9 | Spite | 2,296.3 | 8,327 |
+| 10 | TitForTat | 2,436.0 | 6,003 |
+| 11 | Pavlov | 2,472.1 | 7,500 |
+| 12 | GenerousTitForTat | 2,554.3 | 8,922 |
+| 13 | Prober | 2,722.7 | 5,994 |
+| 14 | Joss | 2,845.8 | 4,800 |
+| 15 | Rtft | 3,268.2 | 5,286 |
+| 16 | Mistrust | 3,339.3 | 6,000 |
+| 17 | AlwaysCooperate | 3,520.0 | 12,000 |
+| 18 | PerKind | 3,990.6 | 5,997 |
+| 19 | Random | 4,042.1 | 7,581 |
+| 20 | PerNasty | 4,394.8 | 9,003 |
+| 21 | Upset | 5,025.5 | 12,000 |
 
 ## Observations
 
-- **Conditional punishment dominates the top**: Punisher (never
-  forgives), Tasaki (condemns after an observation phase) and
-  LimitedGrudge (3-round grudge) occupy the three best average slots.
-  In a field as hostile as this one, cooperating first and punishing
-  reliably beats pure niceness.
-- **Tasaki** is the only strategy that adapts: it plays TitForTat while
-  it cannot yet judge the opponent, then condemns unreliable ones. Its
-  worst case (3,036) is barely above AlwaysDefect's perfect 3,000 —
-  strong evidence that "nice first, adapt later" is a sound meta-strategy.
+- **Conditional punishment dominates the top**: Punisher (GRIM), Tasaki
+  (adaptive) and LimitedGrudge occupy the three best average slots. In a
+  field as hostile as this one, cooperating first and punishing reliably
+  beats pure niceness.
+- **GradualTitForTat** enters at rank 4: escalating-but-apologising
+  retaliation is a strong compromise between TFT's niceness and
+  GRIM's rigidity, and it beats both of its parents' extremes.
+- **GenerousTitForTat fell from rank 5 to 12** after its forgiveness
+  probability was corrected from an arbitrary 10% to the canonical
+  payoff-derived g = 2/3: forgiving two thirds of all betrayals is too
+  kind for this hostile field, and it now suffers the full 8,922 months
+  against AlwaysDefect.
 - **Windowed memory pays off**: HardGoByMajority (last 5 moves, majority)
-  clearly beats lifetime GoByMajority (2,080.7 vs 2,233.4), and Joss
-  posts the best worst case among reactive strategies (4,800).
+  clearly beats lifetime GoByMajority, and Joss posts the best worst case
+  among reactive strategies (4,800).
 - **Upset** (anti-mirror) is the worst strategy: it cooperates into every
   defection and serves the full 12,000-month maximum against
   AlwaysDefect.
-- **AlwaysCooperate** improved from 4,200 to 3,646 average months only
-  because the field grew — the new strategies punish each other more,
-  sparing the eternal cooperator somewhat.
 - Mutual games among the reactive strategies converge to exactly 1,000
   months: both prisoners alternately exploit and retaliate to a stable
   rhythm.
@@ -118,22 +122,27 @@ Average months per matchup across all 20 opponents (seed 42):
 | AlwaysDefectPrisoner | PerNastyPrisoner |
 | MistrustPrisoner | AlwaysCooperatePrisoner |
 | MistrustPrisoner | TwoTitsForTatPrisoner |
+| GradualTitForTatPrisoner | TitForTatPrisoner |
 | TitForTatPrisoner | PavlovPrisoner |
 | SpitePrisoner | HardGoByMajorityPrisoner |
 | TasakiPrisoner | GoByMajorityPrisoner |
+| GradualTitForTatPrisoner | TwoTitsForTatPrisoner |
 | PunisherPrisoner | TwoTitsForTatPrisoner |
 | GenerousTitForTatPrisoner | TitForTatPrisoner |
 | TasakiPrisoner | SpitePrisoner |
 | SpitePrisoner | TasakiPrisoner |
+| SpitePrisoner | GradualTitForTatPrisoner |
 | PavlovPrisoner | AlwaysCooperatePrisoner |
 | GenerousTitForTatPrisoner | TwoTitsForTatPrisoner |
 | AlwaysCooperatePrisoner | TwoTitsForTatPrisoner |
 | TitForTatPrisoner | TwoTitsForTatPrisoner |
 | HardGoByMajorityPrisoner | SpitePrisoner |
+| GradualTitForTatPrisoner | TasakiPrisoner |
 | SpitePrisoner | PunisherPrisoner |
 | LimitedGrudgePrisoner | SpitePrisoner |
 | HardGoByMajorityPrisoner | PavlovPrisoner |
 | GoByMajorityPrisoner | PavlovPrisoner |
+| GradualTitForTatPrisoner | GenerousTitForTatPrisoner |
 | TitForTatPrisoner | SpitePrisoner |
 | HardGoByMajorityPrisoner | TitForTatPrisoner |
 | TwoTitsForTatPrisoner | SpitePrisoner |
@@ -141,11 +150,14 @@ Average months per matchup across all 20 opponents (seed 42):
 | TwoTitsForTatPrisoner | TitForTatPrisoner |
 | TitForTatPrisoner | TitForTatPrisoner |
 | TwoTitsForTatPrisoner | TwoTitsForTatPrisoner |
+| GradualTitForTatPrisoner | SpitePrisoner |
 | PunisherPrisoner | HardGoByMajorityPrisoner |
+| GenerousTitForTatPrisoner | GradualTitForTatPrisoner |
 | LimitedGrudgePrisoner | TasakiPrisoner |
 | PavlovPrisoner | TwoTitsForTatPrisoner |
 | HardGoByMajorityPrisoner | AlwaysCooperatePrisoner |
 | LimitedGrudgePrisoner | GenerousTitForTatPrisoner |
+| TitForTatPrisoner | GradualTitForTatPrisoner |
 | HardGoByMajorityPrisoner | PunisherPrisoner |
 | PunisherPrisoner | SpitePrisoner |
 | GoByMajorityPrisoner | PunisherPrisoner |
@@ -153,9 +165,12 @@ Average months per matchup across all 20 opponents (seed 42):
 | TasakiPrisoner | TwoTitsForTatPrisoner |
 | GenerousTitForTatPrisoner | AlwaysCooperatePrisoner |
 | GoByMajorityPrisoner | HardGoByMajorityPrisoner |
+| PunisherPrisoner | GradualTitForTatPrisoner |
 | PunisherPrisoner | TitForTatPrisoner |
 | PunisherPrisoner | GenerousTitForTatPrisoner |
+| GradualTitForTatPrisoner | GradualTitForTatPrisoner |
 | HardGoByMajorityPrisoner | LimitedGrudgePrisoner |
+| GoByMajorityPrisoner | GradualTitForTatPrisoner |
 | AlwaysCooperatePrisoner | PavlovPrisoner |
 | TasakiPrisoner | PunisherPrisoner |
 | PavlovPrisoner | SpitePrisoner |
@@ -164,10 +179,12 @@ Average months per matchup across all 20 opponents (seed 42):
 | LimitedGrudgePrisoner | GoByMajorityPrisoner |
 | TasakiPrisoner | PavlovPrisoner |
 | TasakiPrisoner | LimitedGrudgePrisoner |
+| GradualTitForTatPrisoner | HardGoByMajorityPrisoner |
 | PavlovPrisoner | GenerousTitForTatPrisoner |
 | SpitePrisoner | TwoTitsForTatPrisoner |
 | PunisherPrisoner | PavlovPrisoner |
 | PavlovPrisoner | PavlovPrisoner |
+| GradualTitForTatPrisoner | AlwaysCooperatePrisoner |
 | HardGoByMajorityPrisoner | GoByMajorityPrisoner |
 | GoByMajorityPrisoner | GenerousTitForTatPrisoner |
 | AlwaysCooperatePrisoner | GenerousTitForTatPrisoner |
@@ -187,6 +204,7 @@ Average months per matchup across all 20 opponents (seed 42):
 | GoByMajorityPrisoner | TwoTitsForTatPrisoner |
 | GoByMajorityPrisoner | GoByMajorityPrisoner |
 | PavlovPrisoner | TasakiPrisoner |
+| HardGoByMajorityPrisoner | GradualTitForTatPrisoner |
 | HardGoByMajorityPrisoner | HardGoByMajorityPrisoner |
 | TitForTatPrisoner | LimitedGrudgePrisoner |
 | TitForTatPrisoner | AlwaysCooperatePrisoner |
@@ -201,11 +219,17 @@ Average months per matchup across all 20 opponents (seed 42):
 | SpitePrisoner | TitForTatPrisoner |
 | LimitedGrudgePrisoner | HardGoByMajorityPrisoner |
 | TasakiPrisoner | AlwaysCooperatePrisoner |
+| GradualTitForTatPrisoner | LimitedGrudgePrisoner |
+| LimitedGrudgePrisoner | GradualTitForTatPrisoner |
 | HardGoByMajorityPrisoner | TasakiPrisoner |
 | GenerousTitForTatPrisoner | GoByMajorityPrisoner |
+| GradualTitForTatPrisoner | PavlovPrisoner |
+| PavlovPrisoner | GradualTitForTatPrisoner |
 | PunisherPrisoner | LimitedGrudgePrisoner |
 | SpitePrisoner | SpitePrisoner |
+| AlwaysCooperatePrisoner | GradualTitForTatPrisoner |
 | TwoTitsForTatPrisoner | LimitedGrudgePrisoner |
+| GradualTitForTatPrisoner | GoByMajorityPrisoner |
 | SpitePrisoner | GoByMajorityPrisoner |
 | AlwaysCooperatePrisoner | HardGoByMajorityPrisoner |
 | PunisherPrisoner | PunisherPrisoner |
@@ -217,6 +241,7 @@ Average months per matchup across all 20 opponents (seed 42):
 | PavlovPrisoner | GoByMajorityPrisoner |
 | SpitePrisoner | PavlovPrisoner |
 | PunisherPrisoner | TasakiPrisoner |
+| GradualTitForTatPrisoner | PunisherPrisoner |
 | TitForTatPrisoner | PunisherPrisoner |
 | GoByMajorityPrisoner | TitForTatPrisoner |
 | GenerousTitForTatPrisoner | TasakiPrisoner |
@@ -224,6 +249,7 @@ Average months per matchup across all 20 opponents (seed 42):
 | TasakiPrisoner | HardGoByMajorityPrisoner |
 | SpitePrisoner | AlwaysCooperatePrisoner |
 | GoByMajorityPrisoner | SpitePrisoner |
+| TasakiPrisoner | GradualTitForTatPrisoner |
 | SpitePrisoner | GenerousTitForTatPrisoner |
 | LimitedGrudgePrisoner | LimitedGrudgePrisoner |
 | PunisherPrisoner | AlwaysCooperatePrisoner |
@@ -238,25 +264,32 @@ Average months per matchup across all 20 opponents (seed 42):
 | AlwaysCooperatePrisoner | TasakiPrisoner |
 | TitForTatPrisoner | TasakiPrisoner |
 | PunisherPrisoner | GoByMajorityPrisoner |
+| TwoTitsForTatPrisoner | GradualTitForTatPrisoner |
 | TasakiPrisoner | TasakiPrisoner |
 | ProberPrisoner | PavlovPrisoner |
 | ProberPrisoner | ProberPrisoner |
 | ProberPrisoner | TwoTitsForTatPrisoner |
+| MistrustPrisoner | GradualTitForTatPrisoner |
 | MistrustPrisoner | SpitePrisoner |
 | LimitedGrudgePrisoner | PerNastyPrisoner |
 | PunisherPrisoner | PerNastyPrisoner |
 | TwoTitsForTatPrisoner | MistrustPrisoner |
 | ProberPrisoner | SpitePrisoner |
 | AlwaysCooperatePrisoner | MistrustPrisoner |
+| ProberPrisoner | GenerousTitForTatPrisoner |
+| ProberPrisoner | GradualTitForTatPrisoner |
 | PavlovPrisoner | ProberPrisoner |
+| MistrustPrisoner | GenerousTitForTatPrisoner |
 | SpitePrisoner | MistrustPrisoner |
+| GradualTitForTatPrisoner | MistrustPrisoner |
+| GradualTitForTatPrisoner | ProberPrisoner |
 | SpitePrisoner | ProberPrisoner |
+| GenerousTitForTatPrisoner | ProberPrisoner |
+| AlwaysDefectPrisoner | GenerousTitForTatPrisoner |
+| GenerousTitForTatPrisoner | MistrustPrisoner |
 | TwoTitsForTatPrisoner | ProberPrisoner |
 | TasakiPrisoner | PerNastyPrisoner |
-| ProberPrisoner | GenerousTitForTatPrisoner |
-| MistrustPrisoner | GenerousTitForTatPrisoner |
-| GenerousTitForTatPrisoner | ProberPrisoner |
-| GenerousTitForTatPrisoner | MistrustPrisoner |
+| JossPrisoner | GenerousTitForTatPrisoner |
 | RtftPrisoner | HardGoByMajorityPrisoner |
 | RandomPrisoner | SpitePrisoner |
 | PerKindPrisoner | PavlovPrisoner |
@@ -267,12 +300,17 @@ Average months per matchup across all 20 opponents (seed 42):
 | PunisherPrisoner | RandomPrisoner |
 | AlwaysDefectPrisoner | PavlovPrisoner |
 | TasakiPrisoner | RandomPrisoner |
+| UpsetPrisoner | GenerousTitForTatPrisoner |
+| RtftPrisoner | GenerousTitForTatPrisoner |
 | PerNastyPrisoner | PerNastyPrisoner |
 | JossPrisoner | HardGoByMajorityPrisoner |
+| RandomPrisoner | GenerousTitForTatPrisoner |
 | SpitePrisoner | JossPrisoner |
 | GoByMajorityPrisoner | JossPrisoner |
 | AlwaysCooperatePrisoner | JossPrisoner |
 | TwoTitsForTatPrisoner | JossPrisoner |
+| PerNastyPrisoner | GenerousTitForTatPrisoner |
+| PerKindPrisoner | GenerousTitForTatPrisoner |
 | RandomPrisoner | RandomPrisoner |
 | RtftPrisoner | RtftPrisoner |
 | UpsetPrisoner | UpsetPrisoner |
@@ -283,6 +321,7 @@ Average months per matchup across all 20 opponents (seed 42):
 | LimitedGrudgePrisoner | PerKindPrisoner |
 | TasakiPrisoner | PerKindPrisoner |
 | LimitedGrudgePrisoner | RandomPrisoner |
+| GenerousTitForTatPrisoner | JossPrisoner |
 | RandomPrisoner | TwoTitsForTatPrisoner |
 | AlwaysDefectPrisoner | RtftPrisoner |
 | HardGoByMajorityPrisoner | JossPrisoner |
@@ -290,12 +329,14 @@ Average months per matchup across all 20 opponents (seed 42):
 | PunisherPrisoner | RtftPrisoner |
 | TasakiPrisoner | RtftPrisoner |
 | PerKindPrisoner | PerKindPrisoner |
+| RtftPrisoner | GradualTitForTatPrisoner |
 | UpsetPrisoner | SpitePrisoner |
 | LimitedGrudgePrisoner | UpsetPrisoner |
-| AlwaysDefectPrisoner | GenerousTitForTatPrisoner |
 | PavlovPrisoner | PerNastyPrisoner |
+| JossPrisoner | GradualTitForTatPrisoner |
 | RandomPrisoner | GoByMajorityPrisoner |
 | RandomPrisoner | PerNastyPrisoner |
+| GradualTitForTatPrisoner | JossPrisoner |
 | JossPrisoner | JossPrisoner |
 | PunisherPrisoner | JossPrisoner |
 | LimitedGrudgePrisoner | JossPrisoner |
@@ -310,6 +351,7 @@ Average months per matchup across all 20 opponents (seed 42):
 | AlwaysDefectPrisoner | TasakiPrisoner |
 | AlwaysDefectPrisoner | PunisherPrisoner |
 | AlwaysDefectPrisoner | HardGoByMajorityPrisoner |
+| AlwaysDefectPrisoner | GradualTitForTatPrisoner |
 | AlwaysDefectPrisoner | LimitedGrudgePrisoner |
 | AlwaysDefectPrisoner | GoByMajorityPrisoner |
 | AlwaysDefectPrisoner | SpitePrisoner |
@@ -340,6 +382,7 @@ Average months per matchup across all 20 opponents (seed 42):
 | SpitePrisoner | AlwaysDefectPrisoner |
 | JossPrisoner | AlwaysDefectPrisoner |
 | TitForTatPrisoner | AlwaysDefectPrisoner |
+| GradualTitForTatPrisoner | AlwaysDefectPrisoner |
 | TwoTitsForTatPrisoner | AlwaysDefectPrisoner |
 | ProberPrisoner | TasakiPrisoner |
 | TasakiPrisoner | ProberPrisoner |
@@ -353,25 +396,21 @@ Average months per matchup across all 20 opponents (seed 42):
 | UpsetPrisoner | TwoTitsForTatPrisoner |
 | JossPrisoner | TitForTatPrisoner |
 | TitForTatPrisoner | JossPrisoner |
-| RtftPrisoner | GenerousTitForTatPrisoner |
 | MistrustPrisoner | RtftPrisoner |
 | TitForTatPrisoner | RtftPrisoner |
 | RtftPrisoner | TitForTatPrisoner |
 | RtftPrisoner | MistrustPrisoner |
-| GenerousTitForTatPrisoner | RtftPrisoner |
-| JossPrisoner | GenerousTitForTatPrisoner |
+| GradualTitForTatPrisoner | RtftPrisoner |
 | RtftPrisoner | PerNastyPrisoner |
+| GenerousTitForTatPrisoner | RtftPrisoner |
 | HardGoByMajorityPrisoner | RtftPrisoner |
-| GenerousTitForTatPrisoner | AlwaysDefectPrisoner |
 | TwoTitsForTatPrisoner | RtftPrisoner |
 | AlwaysCooperatePrisoner | RtftPrisoner |
 | SpitePrisoner | RtftPrisoner |
 | GoByMajorityPrisoner | RtftPrisoner |
 | UpsetPrisoner | RandomPrisoner |
-| UpsetPrisoner | GenerousTitForTatPrisoner |
+| RandomPrisoner | GradualTitForTatPrisoner |
 | JossPrisoner | UpsetPrisoner |
-| RandomPrisoner | GenerousTitForTatPrisoner |
-| GenerousTitForTatPrisoner | JossPrisoner |
 | PavlovPrisoner | RandomPrisoner |
 | PavlovPrisoner | RtftPrisoner |
 | JossPrisoner | RandomPrisoner |
@@ -379,16 +418,17 @@ Average months per matchup across all 20 opponents (seed 42):
 | RandomPrisoner | UpsetPrisoner |
 | PerKindPrisoner | PerNastyPrisoner |
 | PerKindPrisoner | TwoTitsForTatPrisoner |
+| GradualTitForTatPrisoner | UpsetPrisoner |
 | UpsetPrisoner | TitForTatPrisoner |
 | UpsetPrisoner | MistrustPrisoner |
 | TitForTatPrisoner | UpsetPrisoner |
 | MistrustPrisoner | UpsetPrisoner |
+| UpsetPrisoner | GradualTitForTatPrisoner |
 | HardGoByMajorityPrisoner | RandomPrisoner |
 | RandomPrisoner | HardGoByMajorityPrisoner |
 | RtftPrisoner | RandomPrisoner |
 | RtftPrisoner | UpsetPrisoner |
 | PerKindPrisoner | RtftPrisoner |
-| PerNastyPrisoner | GenerousTitForTatPrisoner |
 | RandomPrisoner | TitForTatPrisoner |
 | ProberPrisoner | RandomPrisoner |
 | RandomPrisoner | ProberPrisoner |
@@ -399,22 +439,23 @@ Average months per matchup across all 20 opponents (seed 42):
 | JossPrisoner | PerNastyPrisoner |
 | UpsetPrisoner | JossPrisoner |
 | RandomPrisoner | RtftPrisoner |
-| GenerousTitForTatPrisoner | UpsetPrisoner |
 | RtftPrisoner | PavlovPrisoner |
-| GenerousTitForTatPrisoner | RandomPrisoner |
 | ProberPrisoner | PerNastyPrisoner |
 | MistrustPrisoner | PerNastyPrisoner |
 | TitForTatPrisoner | PerNastyPrisoner |
+| GradualTitForTatPrisoner | PerNastyPrisoner |
 | PerNastyPrisoner | TitForTatPrisoner |
+| PerNastyPrisoner | GradualTitForTatPrisoner |
 | PerNastyPrisoner | MistrustPrisoner |
 | PerNastyPrisoner | ProberPrisoner |
-| GenerousTitForTatPrisoner | PerNastyPrisoner |
+| GradualTitForTatPrisoner | RandomPrisoner |
 | RandomPrisoner | JossPrisoner |
 | JossPrisoner | RtftPrisoner |
 | ProberPrisoner | RtftPrisoner |
 | RtftPrisoner | ProberPrisoner |
 | PerNastyPrisoner | RtftPrisoner |
 | RtftPrisoner | JossPrisoner |
+| GenerousTitForTatPrisoner | PerNastyPrisoner |
 | UpsetPrisoner | GoByMajorityPrisoner |
 | GoByMajorityPrisoner | PerNastyPrisoner |
 | HardGoByMajorityPrisoner | PerNastyPrisoner |
@@ -424,13 +465,13 @@ Average months per matchup across all 20 opponents (seed 42):
 | GoByMajorityPrisoner | UpsetPrisoner |
 | PerNastyPrisoner | JossPrisoner |
 | JossPrisoner | PavlovPrisoner |
-| PerKindPrisoner | GenerousTitForTatPrisoner |
 | PerNastyPrisoner | RandomPrisoner |
 | GoByMajorityPrisoner | RandomPrisoner |
 | JossPrisoner | PerKindPrisoner |
 | PerNastyPrisoner | PavlovPrisoner |
 | PerKindPrisoner | ProberPrisoner |
 | UpsetPrisoner | HardGoByMajorityPrisoner |
+| PerKindPrisoner | GradualTitForTatPrisoner |
 | MistrustPrisoner | PavlovPrisoner |
 | PerKindPrisoner | TitForTatPrisoner |
 | PerKindPrisoner | MistrustPrisoner |
@@ -438,6 +479,7 @@ Average months per matchup across all 20 opponents (seed 42):
 | ProberPrisoner | PerKindPrisoner |
 | HardGoByMajorityPrisoner | UpsetPrisoner |
 | TitForTatPrisoner | PerKindPrisoner |
+| GradualTitForTatPrisoner | PerKindPrisoner |
 | PavlovPrisoner | MistrustPrisoner |
 | PavlovPrisoner | JossPrisoner |
 | PerKindPrisoner | JossPrisoner |
@@ -447,13 +489,13 @@ Average months per matchup across all 20 opponents (seed 42):
 | RtftPrisoner | PunisherPrisoner |
 | RtftPrisoner | LimitedGrudgePrisoner |
 | RtftPrisoner | AlwaysDefectPrisoner |
-| GenerousTitForTatPrisoner | PerKindPrisoner |
 | PavlovPrisoner | UpsetPrisoner |
 | PerNastyPrisoner | UpsetPrisoner |
 | UpsetPrisoner | PerKindPrisoner |
 | PavlovPrisoner | PerKindPrisoner |
 | TwoTitsForTatPrisoner | RandomPrisoner |
 | TwoTitsForTatPrisoner | UpsetPrisoner |
+| GenerousTitForTatPrisoner | RandomPrisoner |
 | SpitePrisoner | RandomPrisoner |
 | PerKindPrisoner | TasakiPrisoner |
 | ProberPrisoner | TitForTatPrisoner |
@@ -473,6 +515,8 @@ Average months per matchup across all 20 opponents (seed 42):
 | UpsetPrisoner | LimitedGrudgePrisoner |
 | SpitePrisoner | UpsetPrisoner |
 | RandomPrisoner | LimitedGrudgePrisoner |
+| GenerousTitForTatPrisoner | PerKindPrisoner |
+| GenerousTitForTatPrisoner | UpsetPrisoner |
 | PavlovPrisoner | AlwaysDefectPrisoner |
 | RandomPrisoner | TasakiPrisoner |
 | RandomPrisoner | PunisherPrisoner |
@@ -482,6 +526,7 @@ Average months per matchup across all 20 opponents (seed 42):
 | SpitePrisoner | PerKindPrisoner |
 | AlwaysCooperatePrisoner | PerKindPrisoner |
 | PerNastyPrisoner | TasakiPrisoner |
+| GenerousTitForTatPrisoner | AlwaysDefectPrisoner |
 | PerNastyPrisoner | LimitedGrudgePrisoner |
 | PerNastyPrisoner | PunisherPrisoner |
 | PerNastyPrisoner | AlwaysDefectPrisoner |

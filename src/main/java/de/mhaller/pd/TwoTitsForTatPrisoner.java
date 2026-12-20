@@ -1,8 +1,18 @@
 package de.mhaller.pd;
 
 /**
- * Two Tits for Tat (TFT2, Nowak): like {@link TitForTatPrisoner}, but it
- * retaliates only after the opponent has defected <em>twice</em> in a row.
+ * Two Tits for Tat as commonly used in the literature (Nowak), known as
+ * <em>Tit for Two Tats</em> (TFTT) in the strategy taxonomy of the
+ * Stanford Encyclopedia of Philosophy: like {@link TitForTatPrisoner}, but
+ * it retaliates only after the opponent has defected <em>twice</em> in a
+ * row.
+ *
+ * <p>
+ * Note the naming trap: the SEP table also lists a different strategy,
+ * <em>TTFT</em> ("Two Tits for Tat"), which <em>doubles its retaliation</em>
+ * by defecting twice after being defected against. This class implements
+ * the tolerant TFTT, not the doubled TTFT.
+ * </p>
  *
  * <p>
  * The extra tolerance filters out noise and accidental defections: a

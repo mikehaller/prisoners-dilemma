@@ -37,7 +37,8 @@ import java.util.concurrent.atomic.AtomicInteger;
  * Strategies in this run: AlwaysCooperate, AlwaysDefect, Random,
  * TitForTat, Mistrust, Spite, Pavlov, Prober, PerKind, PerNasty,
  * GoByMajority, Punisher, TwoTitsForTat, Tasaki, HardGoByMajority, Joss,
- * RTFT, GenerousTitForTat, Upset and LimitedGrudge. See
+ * RTFT, GenerousTitForTat, Upset, LimitedGrudge and
+ * GradualTitForTat. See
  * {@code docs/BENCHMARK.md} for documented results.
  * </p>
  *
@@ -80,6 +81,7 @@ public class BenchmarkTest {
 		strategies.add(GenerousTitForTatPrisoner.class);
 		strategies.add(UpsetPrisoner.class);
 		strategies.add(LimitedGrudgePrisoner.class);
+		strategies.add(GradualTitForTatPrisoner.class);
 
 		Map<Object, AtomicInteger> sentences = new HashMap<Object, AtomicInteger>();
 

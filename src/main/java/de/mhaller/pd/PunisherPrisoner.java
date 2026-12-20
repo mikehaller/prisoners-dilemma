@@ -5,6 +5,13 @@ package de.mhaller.pd;
  * defects for the rest of the game afterwards.
  *
  * <p>
+ * This is the strategy known in the literature as <em>GRIM</em> or
+ * <em>Trigger</em> (see the Stanford Encyclopedia of Philosophy's strategy
+ * table): cooperate until betrayed once, then defect for the rest of the
+ * game.
+ * </p>
+ *
+ * <p>
  * The original version of this strategy additionally tried to return to
  * cooperation whenever {@code myScore > opponentScore}. That logic was
  * never compilable (the fields did not exist) and is fundamentally

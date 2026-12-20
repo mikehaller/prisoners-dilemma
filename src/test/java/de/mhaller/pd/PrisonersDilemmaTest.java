@@ -296,14 +296,17 @@ public class PrisonersDilemmaTest {
 	/**
 	 * Verifies the statistical behaviour of a
 	 * {@link GenerousTitForTatPrisoner}: certain retaliation is softened by
-	 * an unearned cooperation rate close to
-	 * {@link GenerousTitForTatPrisoner#FORGIVENESS_PROBABILITY}.
+	 * an unearned cooperation rate close to the payoff-derived
+	 * {@link GenerousTitForTatPrisoner#FORGIVENESS_PROBABILITY} (2/3).
 	 *
 	 * @throws Exception
 	 *             unexpected
 	 */
 	@Test
 	public void testGenerousTitForTatPrisoner() throws Exception {
+		assertEquals(2.0 / 3.0,
+				GenerousTitForTatPrisoner.FORGIVENESS_PROBABILITY, 1e-9);
+
 		Prisoner p = new GenerousTitForTatPrisoner();
 
 		p.tellOpponentsResult(Answer.Cooperate);
@@ -319,9 +322,83 @@ public class PrisonersDilemmaTest {
 			p.tellOpponentsResult(Answer.Defect);
 		}
 		assertTrue("unearned cooperation rate too low: " + cooperations,
-				cooperations > rounds * 0.05);
+				cooperations > rounds * 0.6);
 		assertTrue("unearned cooperation rate too high: " + cooperations,
-				cooperations < rounds * 0.15);
+				cooperations < rounds * 0.73);
+	}
+
+	/**
+	 * Verifies the gradual behaviour of a {@link GradualTitForTatPrisoner}:
+	 * a single betrayal is answered with a one-round punishment string
+	 * followed by two apology rounds; continued defection extends the
+	 * string.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testGradualTitForTatPrisoner() throws Exception {
+		Prisoner p = new GradualTitForTatPrisoner();
+
+		// Round 1: cooperative opening.
+		assertEquals(Answer.Cooperate, p.choice());
+
+		// A single betrayal is answered with exactly one defection ...
+		p.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, p.choice());
+
+		// ... followed by two apology rounds.
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+		p.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, p.choice());
+
+		// Continued defection grows the string: after two consecutive
+		// betrayals the punishment lasts two rounds.
+		Prisoner q = new GradualTitForTatPrisoner();
+		q.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, q.choice()); // string starts (length 1)
+		q.tellOpponentsResult(Answer.Defect);
+		assertEquals(Answer.Defect, q.choice()); // extended to length 2
+		q.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, q.choice()); // apology 1
+		q.tellOpponentsResult(Answer.Cooperate);
+		assertEquals(Answer.Cooperate, q.choice()); // apology 2
+	}
+
+	/**
+	 * Verifies the statistical behaviour of a
+	 * {@link ProbabilityCooperatorPrisoner} and the validation of its
+	 * probability.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test
+	public void testProbabilityCooperatorPrisoner() throws Exception {
+		Prisoner p = new ProbabilityCooperatorPrisoner(0.75);
+
+		int cooperations = 0;
+		int rounds = 10000;
+		for (int i = 0; i < rounds; i++) {
+			if (p.choice() == Answer.Cooperate)
+				cooperations++;
+		}
+		assertTrue("cooperation rate too low: " + cooperations,
+				cooperations > rounds * 0.72);
+		assertTrue("cooperation rate too high: " + cooperations,
+				cooperations < rounds * 0.78);
+	}
+
+	/**
+	 * Verifies that an out-of-range probability is rejected.
+	 *
+	 * @throws Exception
+	 *             unexpected
+	 */
+	@Test(expected = IllegalArgumentException.class)
+	public void testProbabilityCooperatorInvalid() throws Exception {
+		new ProbabilityCooperatorPrisoner(1.5);
 	}
 
 	/**
