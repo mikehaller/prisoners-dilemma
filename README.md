@@ -15,6 +15,9 @@ sentence matrix (1/3/0/12 months) and its mapping to the standard
 T, R, P, S notation is documented in
 [docs/payoff-matrix.md](docs/payoff-matrix.md).
 
+![The Prisoner's Dilemma: payoff matrix — how jail sentences (months) map
+to tournament points (T, R, P, S)](docs/payoff-matrix.jpg)
+
 ## Strategies Implemented
 
 The repository implements 38 strategies. The five top scorers of the
