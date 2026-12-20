@@ -95,47 +95,64 @@ Unit tests (game rules and strategy behaviour):
 mvn test
 ```
 
-The strategy benchmark is not a JUnit test; it is a runner with a
-`main` method that plays every strategy against every other strategy for
-1,000 rounds each:
+The command line application is `de.mhaller.pd.cli.Cli`; after
+`mvn package` the built jar is executable:
 
 ```sh
-java -Dpd.seed=42 -cp target/classes:target/test-classes de.mhaller.pd.BenchmarkTest
+java -jar target/prisoners-dilemma-0.1.0.jar --help
 ```
 
-Pass `-Dpd.seed=<long>` for reproducible results. Documented results of
-the last seeded run can be found in [docs/BENCHMARK.md](docs/BENCHMARK.md).
+Global options `-h`/`--help`, `-v`/`--verbose` and `--version` are
+accepted before the command; the app prints its name and version at
+startup. All commands are reproducible: the default seed is 42 and can
+be changed with `--seed`. Three commands are available:
+
+```sh
+# round-robin benchmark: every strategy vs. every other strategy,
+# 1,000 rounds per matchup (see docs/BENCHMARK.md)
+java -jar target/prisoners-dilemma-0.1.0.jar benchmark --rounds 1000
+
+# group-based tournament (see docs/tournament.md)
+java -jar target/prisoners-dilemma-0.1.0.jar tournament --preset demo
+
+# head-to-head duel of two strategies, verbose round transcript
+java -jar target/prisoners-dilemma-0.1.0.jar -v simulate TitForTat Pavlov --rounds 100
+```
+
+Each command has its own options (`<command> --help`). Documented
+results of the benchmark can be found in
+[docs/BENCHMARK.md](docs/BENCHMARK.md).
 
 ## Tournament
 
 The group-based tournament harness (see
 [docs/tournament.md](docs/tournament.md)) implements the spec in
-`src/test/java/de/mhaller/pd/tournament/`: groups of 2-5 prisoners with
+`src/main/java/de/mhaller/pd/tournament/`: groups of 2-5 prisoners with
 fixed strategies, cross-group pairwise games of ~200 iterations, the
 optional modifiers *Unknown Endgame*, *Noise*, *Evolutionary
 Elimination* and *Same-Strategy Exclusion*, sudden-death tie-breakers,
-individual podium and group winner. The demo run (all modifiers active)
-is `de.mhaller.pd.tournament.DemoTournament`:
+individual podium and group winner.
+
+Two group presets are registered by `de.mhaller.pd.tournament.Groups`:
+`demo` (six groups of classic strategies) and `kinship` (six groups
+centred on the group-based, Southampton tradition strategies —
+Handshake, Fortress3, Fortress4, CollectiveStrategy and Southampton —
+alongside classic strategies):
 
 ```sh
-mvn test-compile
-java -Dpd.seed=42 -cp target/classes:target/test-classes \
-     de.mhaller.pd.tournament.DemoTournament
+# demo lineup with all modifiers active
+java -jar target/prisoners-dilemma-0.1.0.jar tournament --preset demo \
+     --noise 0.05 --endgame --elimination --exclusion
+
+# kinship lineup, no modifiers (rule 2.1 default configuration)
+java -jar target/prisoners-dilemma-0.1.0.jar tournament --preset kinship
 ```
 
-A second runner, `de.mhaller.pd.tournament.GroupStrategyTournament`,
-registers the group-based (Southampton tradition) strategies —
-Handshake, Fortress3, Fortress4, CollectiveStrategy and Southampton —
-alongside classic strategies, with **no modifiers** (fixed
+The kinship preset runs without modifiers by default: fixed
 200-iteration games, no noise, no elimination, no same-strategy
-exclusion). Without noise and with fresh instances per game, every
+exclusion. Without noise and with fresh instances per game, every
 round is deterministic and the round scores repeat; the winner is
 decided purely by the final group scores.
-
-```sh
-java -Dpd.seed=42 -cp target/classes:target/test-classes \
-     de.mhaller.pd.tournament.GroupStrategyTournament
-```
 
 ## License
 

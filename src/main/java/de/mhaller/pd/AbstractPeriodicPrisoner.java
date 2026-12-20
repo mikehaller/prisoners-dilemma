@@ -27,6 +27,10 @@ public abstract class AbstractPeriodicPrisoner extends AbstractPrisoner {
 	 */
 	protected abstract void fill(Queue<Answer> answers);
 
+	/**
+	 * Creates a prisoner with an empty answer cycle; subclasses provide
+	 * the period of the cycle via {@link #fill(Queue)} on first use.
+	 */
 	public AbstractPeriodicPrisoner() {
 		super();
 	}

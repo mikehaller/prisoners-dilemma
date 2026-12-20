@@ -1,7 +1,8 @@
 # Benchmark Results
 
 Game-theory benchmark of the iterated Prisoner's Dilemma strategies
-implemented in this project, run by `de.mhaller.pd.BenchmarkTest`.
+implemented in this project, run by the `benchmark` command of the
+command line interface (`de.mhaller.pd.cli.Cli`).
 
 ## Methodology
 
@@ -25,7 +26,7 @@ implemented in this project, run by `de.mhaller.pd.BenchmarkTest`.
 
   ```sh
   mvn package
-  java -Dpd.seed=42 -cp target/classes:target/test-classes de.mhaller.pd.BenchmarkTest
+  java -jar target/prisoners-dilemma-0.1.0.jar benchmark --seed 42
   ```
 
 ## Strategies in this run (37)

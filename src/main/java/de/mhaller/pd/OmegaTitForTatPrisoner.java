@@ -12,7 +12,7 @@ package de.mhaller.pd;
  * <ul>
  * <li><b>Randomness</b>: every change of the opponent's move (compared
  * to its previous move) increases the randomness counter. Once the
- * counter exceeds {@link #RANDOMNESS_THRESHOLD}, the opponent is
+ * counter exceeds {@link #DEFAULT_RANDOMNESS_THRESHOLD}, the opponent is
  * considered random and this prisoner plays {@link AlwaysDefectPrisoner}
  * from then on.</li>
  * <li><b>Deadlock</b>: a round of mutual defection is a deadlock. After
