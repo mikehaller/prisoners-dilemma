@@ -103,6 +103,20 @@ java -Dpd.seed=42 -cp target/classes:target/test-classes \
      de.mhaller.pd.tournament.DemoTournament
 ```
 
+A second runner, `de.mhaller.pd.tournament.GroupStrategyTournament`,
+registers the group-based (Southampton tradition) strategies —
+Handshake, Fortress3, Fortress4, CollectiveStrategy and Southampton —
+alongside classic strategies, with **no modifiers** (fixed
+200-iteration games, no noise, no elimination, no same-strategy
+exclusion). Without noise and with fresh instances per game, every
+round is deterministic and the round scores repeat; the winner is
+decided purely by the final group scores.
+
+```sh
+java -Dpd.seed=42 -cp target/classes:target/test-classes \
+     de.mhaller.pd.tournament.GroupStrategyTournament
+```
+
 ## License
 
 Apache License 2.0 — see [LICENSE](LICENSE).
