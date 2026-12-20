@@ -1,7 +1,9 @@
 > **Historical note:** This project grew out of game-theory experiments
-> from 20+ years ago and is published as-is, in the hope that it is
-> still useful for learning and research. Contributions and new
-> strategies are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
+> from 20+ years ago. It has since been revived and is actively
+> developed as an open-source project (see
+> [History](#history)); it remains a useful playground for learning
+> and research. Contributions and new strategies are welcome — see
+> [CONTRIBUTING.md](CONTRIBUTING.md).
 
 # Prisoner's Dilemma
 
