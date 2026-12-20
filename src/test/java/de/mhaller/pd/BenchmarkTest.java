@@ -12,7 +12,7 @@ public class BenchmarkTest {
 
 	public static void main(String[] args) throws Exception {
 		List<Class<? extends Prisoner>> strategies = new ArrayList<Class<? extends Prisoner>>();
-//		strategies.add(AlwaysCooperatePrisoner.class);
+		strategies.add(AlwaysCooperatePrisoner.class);
 		strategies.add(AlwaysDefectPrisoner.class);
 		strategies.add(RandomPrisoner.class);
 		strategies.add(TitForTatPrisoner.class);
