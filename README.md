@@ -14,6 +14,10 @@ and no math required — see
 
 ## Strategies Implemented
 
+Every strategy is documented in detail (tactic, when it's best,
+benchmark performance, best and worst opponents) in the
+[strategy index](docs/strategies/README.md).
+
 | Strategy | Behavior |
 |----------|----------|
 | `AlwaysCooperate` | Always stays silent (AllC) |
